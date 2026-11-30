@@ -7,11 +7,11 @@ https://marketplace.atlassian.com/apps/1219169/bulk-linker?hosting=cloud&tab=ove
 https://marketplace.atlassian.com/apps/2974674253/assets-analytics-custom-dashboards-reporting-for-jira
 https://marketplace.atlassian.com/apps/1235944/intelligent-user-manager-ium-for-confluence-cloud?hosting=cloud&tab=overview
 https://marketplace.atlassian.com/apps/1225449/intelligent-user-manager-ium-for-jira?hosting=cloud&tab=overview
-https://acorns.com/
-https://apps.apple.com/us/app/acorns-invest-spare-change/id883324671
-https://graphql.acorns.com
-https://play.google.com/store/apps/details?id=com.acorns.android&hl=en_US&gl=US
-https://www.pixpay.fr/
+█████████████
+██████████████
+██████████████████████████
+██████████████████
+██████████████████████
 https://marketplace.atlassian.com/apps/1219205/scrumpy-planning-poker-for-jira?hosting=cloud&tab=overview
 ████████████████
 ████████████████████
@@ -363,7 +363,7 @@ https://marketplace.atlassian.com/apps/1212035/edit-custom-field-values?hosting=
 https://marketplace.atlassian.com/apps/1211675/git-for-confluence?hosting=cloud&tab=overview
 https://marketplace.atlassian.com/apps/1229840/visualizer-for-confluence-markdown-plantuml-mermaid-erd?hosting=cloud&tab=overview
 https://marketplace.atlassian.com/apps/792203801/frank-not-your-regular-hr-solution?hosting=cloud&tab=overview
-AXIS OS
+AXIS OS 13
 https://play.google.com/store/apps/details?id=com.backblaze.android&hl=en_US&gl=US
 https://apps.apple.com/us/app/backblaze/id628638330
 Mac Personal Backup Clients
@@ -1204,15 +1204,15 @@ docs.launchdarkly.com
 https://launchdarkly.com/docs
 https://github.com/electroneum/electroneum/
 https://legacy-blockexplorer.electroneum.com
-█████████████████████████████████████████
-█████████████████
-███████████████████████████████████████████████████████
-█████████████████████████████████
-█████████████████████████████
-███████████████████████████
-█████████████████████████████████████████████████████████
-█████████████████████████████████████████████████████████████████████
-██████████████████████████████
+https://manager.trial.lsk.lightspeed.app/
+https://mylightspeed.app
+https://hq.breadcrumb.com/hq/restaurants/bounty-cafe-2/
+https://developers.retail.lightspeed.app
+https://payment-connectors.vendhq.com/
+https://store.retail.lightspeed.app
+https://apps.apple.com/us/app/ecwid-ecommerce/id626731456
+https://play.google.com/store/apps/details?id=com.ecwid.android&pli=1
+https://app.ecwid.com/api/v3/
 proxy-production.lime.bike
 web-message.lime.bike
 web-message-high.lime.bike

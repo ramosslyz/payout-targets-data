@@ -1883,15 +1883,12 @@ account.krisp.ai
 analytics.krisp.ai
 api.krisp.ai
 app.krisp.ai
-download.krisp.ai
 help-jp.krisp.ai
 help.krisp.ai
 https://download.krisp.ai/mac
 https://download.krisp.ai/win
 krisp.ai
 resources.krisp.ai
-teams.krisp.ai
-upld.krisp.ai
 Whatnot: Shop, Sell, Connect
 api.whatnot.com
 auction-service.whatnot.com
@@ -2144,7 +2141,6 @@ www.fuzemeeting.com
 641062073
 835599320
 Other Asset (Campaigns)
-academy-outbound-ads.tiktok.com
 ads.tiktok.com
 affiliate-id.tokopedia.com
 business.tiktok.com
@@ -2293,12 +2289,10 @@ support.cs.money
 wiki.cs.money
 H5G/Agency
 Managed OpenClaw
-agents.hostinger.com
 ai-builder.hostinger.com
 builder.hostinger.com
 cpanel.hostinger.com
 ecommerce.hostinger.com
-horizons.hostinger.com
 hostinger.com
 hpanel.hostinger.com
 mail.hostinger.com
@@ -3486,6 +3480,11 @@ www.semrush.com
 com.quora.android
 com.quora.app.mobile
 http://poe.com
+Brave Browser Desktop
+Brave websites
+com.brave.browser
+com.brave.ios.browser
+https://github.com/brave/*, https://github.com/brave-intl/*
 Burp Collaborator
 Burp Suite DAST
 Burp Suite Pro/Community

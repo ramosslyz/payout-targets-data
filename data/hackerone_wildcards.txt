@@ -567,14 +567,9 @@ www.paypal-*.com
 *.skypicker.com
 *.enjinusercontent.com
 *.berush.com
-*.myinsights.io
 *.prowly.com
-*.scatec.io
-*.sellzone.com
 *.semrush.com
 *.semrush.net
-*.seoab.io
-*.seoquake.com
 *.quora.com
 *.scopely.com
 *.scopely.io
