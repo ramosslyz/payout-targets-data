@@ -2611,14 +2611,11 @@ api-polygon-tokens.polygon.technology/
 api-sandbox.gocardless.com
 api-staging.airtable.com
 api-uat-bugbounty.nonprod.syfe.com
-api-wallet-sandbox.venly.io
-api-wallet.venly.io
 api.23andme.com
 api.8x8.com
 api.adm.cloud.com
 api.airbnb.com
 api.anthropic.com
-api.arkane.network
 api.atg.se
 api.authy.com
 api.binance.com
@@ -3585,10 +3582,8 @@ configure.mini.de
 confluence.hyattdev.com
 connect-sandbox.gocardless.com
 connect.8x8.com
-connect.arkane.network 
 connect.posti.fi
 connect.secure.wellsfargo.com
-connect.venly.io
 connectedapps.dev
 console.anthropic.com
 console.circle.com
@@ -7322,7 +7317,6 @@ login-qa.nba.com
 login-qa.wnba.com
 login-uat.nba.com
 login-uat.wnba.com
-login.arkane.network
 login.cm.com
 login.coupang.com
 login.databricks.com
@@ -7340,7 +7334,6 @@ login.rei.com
 login.remitly.com
 login.starbucks.co.jp
 login.swapcard.com
-login.venly.io
 login.wnba.com
 login.www.vaxvacationaccess.com
 logiq.logitech.io
@@ -8590,7 +8583,6 @@ vttp.nba.com
 vwcm.visa.com
 vœux.vinci.com
 wallet.tg
-wallet.venly.io
 walletbot.me
 wallets.api.playstation.com
 wallettg.com

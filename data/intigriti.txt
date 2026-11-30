@@ -622,14 +622,6 @@ Brand Sites
 myaccount.vtm.be
 vtm.be/vtmgo
 vtmgo.be
-api-wallet.venly.io
-api.arkane.network
-connect.arkane.network 
-connect.venly.io
-login.arkane.network
-login.venly.io
-wallet.venly.io
-api-wallet-sandbox.venly.io
 www.watsons.com.hk
 www10.watsons.com.hk
 Watsons Hong Kong Android
