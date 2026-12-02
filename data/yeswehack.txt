@@ -46,8 +46,7 @@ mgs-gw.m.dana.id
 https://apps.apple.com/fr/app/decathlon-shopping/id1168607403
 https://play.google.com/store/apps/details?id=com.decathlon.app
 https://(navigate|engage|checkout|internal|cached-api|api).shoppingapp.decathlon.com/*
-https://www.decathlon.(fr|ch|co.uk|it|nl|de|pt|es|be|pl|cz|ca)/
-https://www.decathlon.(hu|ro|com.tr)/
+https://www.decathlon.(fr|ch|co.uk|it|nl|de|pt|es|be|pl|cz|ca|at|cl|co|ie|sk|mx|hu|ro|com.tr)/
 https://bounty-nodejs.datashield.co
 https://bounty-fastly.datashield.co
 https://bounty-nginx.datashield.co

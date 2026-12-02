@@ -297,6 +297,7 @@
 *.contactallerg(y|ie).uzleuven.be
 *.contentsquare.com
 *.corp.mongodb.com*
+*.corporatetools.com
 *.cp.dyson.com
 *.creditkarma.ca
 *.creditkarma.co.uk
@@ -413,6 +414,7 @@
 *.epam.com
 *.epicgames.com
 *.epicgames.dev
+*.epik.com
 *.es.io
 *.estccdn.com
 *.eternal.com
@@ -906,6 +908,7 @@
 *.onduo.com/
 *.onegraph.com
 *.onevasco.com
+*.onlineaccount.net
 *.openai.com
 *.openai.org
 *.openvela.com
@@ -1599,6 +1602,7 @@
 1541949985
 1552455423
 1558129454
+1565428192
 1570215232
 1579372261
 1579530451
@@ -1799,6 +1803,7 @@
 284971959
 288429040
 297606951
+2fa-enroll.corporatetools.com
 2kleague-dev.nba.com
 2kleague-qa.nba.com
 2kleague.nba.com
@@ -2582,6 +2587,8 @@ Grammarly Desktop for macOS
 Grammarly for Microsoft Word
 GraphQL API (bugbounty-test-<bugcrowd-name>.atlassian.net/gateway/api/graphql)
 Grepolis
+Grok Bot Desktop
+Grok Bot Mobile
 Gutenberg
 H5G
 H5G/Agency
@@ -3531,13 +3538,16 @@ accountoffers.wellsfargo.com
 accounts.cloud.com
 accounts.cloud.databricks.com
 accounts.creditkarma.com
+accounts.epik.com
 accounts.evernote.com
 accounts.firefox.com
 accounts.insightly.com
 accounts.khealth.com
 accounts.logi.com
+accounts.northwestregisteredagent.com
 accounts.pixiv.net
 accounts.reddit.com
+accounts.registeredagentsinc.com
 accounts.shopify.com
 accounts.snapchat.com
 accounts.stage.evernote.com
@@ -3559,6 +3569,7 @@ adb.nba.com
 addons.allizom.org
 adelta.be
 adm.cloud.com
+adm.epik.com
 admin-catalog-bsp.data.gov
 admin-portal.api-xperience.com
 admin-resolve.8x8.com
@@ -3636,6 +3647,8 @@ alipayhk.com
 all systemd (except out of scope)
 all-inclusive.marriott.com
 allstar-dev.nba.com
+alpha.kc.epik.com
+alpha2.kc.epik.com
 alternativa.film
 am.developer.monespacesante.fr
 am.editeur.preprod.monespacesante.fr
@@ -3669,6 +3682,7 @@ api*.netflix.com
 api-*.soundcloud.com
 api-accpt.portofantwerp.com
 api-accpt.portofantwerpbruges.com
+api-authed.epik.com
 api-dashboard.search.brave.com
 api-dashboard.web3auth.io
 api-eu.floqast.app
@@ -3691,6 +3705,7 @@ api-wallet.web3auth.io
 api.23andme.com
 api.8x8.com
 api.adm.cloud.com
+api.agentprocessing.com
 api.airbnb.com
 api.alasco.de
 api.amazonalexa.com/*
@@ -3714,6 +3729,7 @@ api.codacy.com
 api.coinbase.com
 api.coindcx.com
 api.coinmarketcap.com
+api.corporatetools.com
 api.coupangeats.com
 api.coupangstreaming.com
 api.creditkarma.com
@@ -3751,6 +3767,7 @@ api.dyson.se
 api.dysoncanada.ca
 api.editeur.preprod.monespacesante.fr
 api.emea.gravity.porsche.com
+api.epik.com
 api.etoro.com
 api.evernote.com
 api.excalls.mobi
@@ -4078,6 +4095,7 @@ ath-cf.euce1.indriverapp.com
 ath-gw-cf.*.aws.indriverapp.com
 ath-gw-cf.euce1.indriverapp.com
 ath-gw-scf.euce1.indriverapp.com
+ats.corporatetools.com
 auction-service.whatnot.com
 auroratechaward.com
 aus5.mozilla.org
@@ -4188,6 +4206,7 @@ belgium.tomorrowland.com
 benefit.porsche-design.com
 bestfiends.com
 beta-cloud.acronis.com
+beta.kc.epik.com
 bettrfinancing.com
 bf-cf.latam-co.saea1.aws.indriverapp.com
 bf-gw-cf.latam-pe.saea1.aws.indriverapp.com
@@ -4273,6 +4292,8 @@ bugcrowd-*your-own-instance*.cloud.mattermost.com/
 bugcrowd-pam-###.oktapreview.com
 bugcrowd-pam-###.pam.oktapreview.com
 bugzilla.mozilla.org
+builder-api.corporatetools.com
+builder.corporatetools.com
 builder.hostinger.com
 building-blocks.com
 builds.soundtrackyourbrand.com
@@ -4371,6 +4392,7 @@ cart-front-api.tw.coupang.com
 cart.coupang.com
 cart.starbucks.co.jp
 cart.tw.coupang.com
+cartographer.corporatetools.com
 cas-cf.*.aws.indriverapp.com
 cas-cf.euce1.indriverapp.com
 cas-gw-cf.euce1.indriverapp.com
@@ -4425,8 +4447,10 @@ chameleon
 channel-portal.homes-and-villas.marriott.com
 channelstore.roku.com/details/48061/vhx
 charts.etoro.com
+chat-agent.corporatetools.com
 chat-api.swapcard.com/graphql
 chat.booking.com
+chat.corporatetools.com
 chat.eu-east-1.indriverapp.com
 chat.x.com
 chatdate.app
@@ -4637,6 +4661,7 @@ com.coloros.pictorial
 com.coloros.video
 com.coloros.wallet
 com.compass.compass
+com.corporatetools.phoneservice
 com.creditkarma.mobile
 com.creditkarma.mobile.international
 com.dashlane
@@ -4953,6 +4978,8 @@ comic-indies.pixiv.net
 comic.pixiv.net
 commerce.coinbase.com
 commercemarketplace.adobe.com
+comms-email-webhooks.corporatetools.com
+comms-livechat.corporatetools.com
 community-tc.services.mozilla.com
 community.8x8.com
 community.databricks.com
@@ -4974,6 +5001,7 @@ competitive.fortnite.com
 components.stag.tomorrowland.com
 components.tomorrowland.com
 coms.ryadom.kz
+con-troll.epik.com
 concierge.clearme.com
 config.cic-bug-bounty.auth0app.com
 configurator.porsche.com
@@ -5040,6 +5068,7 @@ core-api.deriv.com
 core-api.nba.com
 core.yoti.com
 coronavirus.nba.com
+corp-appointment-scheduling.com
 corp-dev.nba.com
 corp.badoo.com
 corp.nba.com
@@ -5077,10 +5106,14 @@ cs.money
 csmessenger.coupang.com
 csp-pci.prod.codebig2.net
 css-tricks.com
+ct-frontend.corporatetools.com
+ct-reports.corporatetools.com
 ct.deriv.com
 ct.ninjakiwi.com
 ctf.hacker101.com
 ctr.a.exodus.io
+cursor.com
+cursor.sh
 custody.coinbase.com
 customer-academy.databricks.com
 customer-sessions.arkoselabs.com
@@ -5151,6 +5184,7 @@ dashboard.razorpay.com
 dashboard.unico.app
 dashboard.web3auth.io
 dashboard.xoswap.com
+data-map-client-docs.corporatetools.com
 data-test.nba.com
 data.mail.yahoo.com
 data.ninjakiwi.com
@@ -5185,6 +5219,7 @@ delaware.gleague.nba.com
 delen/id1064839588
 delivery-webview.indrive.com
 delta.app
+delta.kc.epik.com
 demo.arkoselabs.com
 demo.cloud.databricks.com
 demo.dynamic.xyz
@@ -5260,6 +5295,8 @@ digitaloceanpartners.com
 digitaloceanstatus.com
 digitaloceantest.com
 digitalspecs.portofantwerpbruges.com
+digitalwallets.corporatetools.com
+dipswitch.corporatetools.com
 direct-demo.currencycloud.com
 direct.playstation.com
 discover.23andme.com
@@ -5274,6 +5311,7 @@ dns0.optus.net.au
 dns1.optus.net.au
 do.co
 doaction.org
+docs-userapi.epik.com
 docs.anthropic.com
 docs.api.enterprise.uphold.com
 docs.databricks.com
@@ -5382,6 +5420,7 @@ em9457.team.bitstamp.net
 emag.vinci.com
 emails.judge.me
 emarketer.com
+embed.securepay.onlineaccount-payments.com
 embed.tumblr.com
 embed.vhx.tv
 embedded.passkeys.foundation
@@ -5393,7 +5432,9 @@ enrollment.monitormyidentity.com
 enterpriseenrollment.bitstamp.net
 enterpriseregistration.bitstamp.net
 epaper.welt.de
+epik.com
 epptool-ctld.verisign-grs.com (EPP service; DNS related)
+epsilon.kc.epik.com
 erie-dev.gleague.nba.com
 erie-qa.gleague.nba.com
 erie.gleague.nba.com
@@ -5405,7 +5446,9 @@ es-cf.*.aws.indriverapp.com
 es-gw-cf.*.aws.indriverapp.com
 es-gw-cf.euce1.indriverapp.com
 es.porsche.com
+escrow.epik.com
 eshop.bpost.be
+esign.corporatetools.com
 essentials.vinci.com
 essentiel.vinci.com
 esupplier.marriott.com
@@ -5577,6 +5620,7 @@ g2-gw-scf.sa.apse1.aws.indriverapp.com
 gamenotes.nba.com
 gaming.logicool.co.jp
 gamma.grab.co
+gamma.kc.epik.com
 gamma.redoxstage.com
 gammacademy.be
 gammalokaal.nl
@@ -6795,6 +6839,7 @@ https://ebctest.cybersource.com/reporting
 https://ebctest.cybersource.com/riskui
 https://ebctest.cybersource.com/saconfig
 https://ebctest.cybersource.com/sms
+https://ebctest.cybersource.com/sps/v1/seller
 https://ebctest.cybersource.com/tech-partner-integration
 https://ebctest.cybersource.com/tms
 https://ebctest.cybersource.com/tss
@@ -9704,6 +9749,7 @@ https://www.decathlon.(co.uk|it|nl|de|pt|es)/
 https://www.decathlon.(co.uk|it|nl|de|pt|es|be)/
 https://www.decathlon.(fr|ch|co.uk|it|nl|de|pt|es|be)/
 https://www.decathlon.(fr|ch|co.uk|it|nl|de|pt|es|be|pl|cz|ca)/
+https://www.decathlon.(fr|ch|co.uk|it|nl|de|pt|es|be|pl|cz|ca|at|cl|co|ie|sk|mx|hu|ro|com.tr)/
 https://www.decathlon.(hu|pl|ro|cz|com.tr)/
 https://www.decathlon.(hu|ro|com.tr)/
 https://www.definitivetechnology.com
@@ -9913,6 +9959,7 @@ https://www.myvitamins.com/
 https://www.namejet.com/
 https://www.networksolutions.com
 https://www.nintendo.com/us/store/products/rec-room-switch/
+https://www.northwestregisteredagent.com/get-a-free-account
 https://www.npmjs.com/package/@8x8/pui-partner-comm
 https://www.npmjs.com/package/@airtable/mcp-cli
 https://www.npmjs.com/package/@exodus/errors
@@ -10179,6 +10226,7 @@ iRobot Roomba™ 505
 iRobot Roomba™ 705
 ia.tvg.com
 iam.atg.se
+iam.corporatetools.com
 iam.postikuori.posti.fi
 iam.twilio.com
 iamapp.postikuori.posti.fi
@@ -10188,23 +10236,31 @@ ic3-cf.euce1.indriverapp.com
 ic3-gw-cf.euce1.indriverapp.com
 ic3-gw-scf.euce1.indriverapp.com
 ic3.*.indriverapp.com
+icarus-callbacks.corporatetools.com
+icarus-public.corporatetools.com
 ichnaea.netflix.com
 icl-cf.*.aws.indriverapp.com
 icl-cf.euce1.indriverapp.com
 icl-gw-cf.euce1.indriverapp.com
 icl-gw-scf.euce1.indriverapp.com
 icl-scf.euce1.indriverapp.com
+id-1.epik.com
+id-2.epik.com
 id-watsonsbesti.com
 id.avtoelon.uz
+id.corporatetools.com
 id.coupang.com
+id.epik.com
 id.heytap.com
 id.kolesa.kz
 id.logi.com
 id.nba.com
+id.northwestregisteredagent.com
 id.oppo.com
 id.portswigger.net
 id.posti.fi
 id.recordedfuture.com
+id.registeredagentsinc.com
 id.stg.inspectorio.com
 id.superhuman.com
 id.tw.coupang.com
@@ -10293,6 +10349,7 @@ indicative-pricing.taxi.booking.com
 indrive.com
 induss.eu
 indussiibis.water-link.be
+industry-insights-api.corporatetools.com
 inference.do-ai.run
 infinite.visa.fr
 influencers.tw.coupang.com
@@ -10466,6 +10523,8 @@ launch.playcanvas.com
 launchpad.37signals.com
 lawmanager.marriott.com
 learningmanagerstage4.adobe.com
+legal-api.corporatetools.com
+legal-portal.corporatetools.com
 lego.me
 lemon8-api.tiktokv.us
 lemonaidhealth.com
@@ -10604,6 +10663,7 @@ m.krisha.kz
 m.reddit.com
 m.trendyol.com
 m.tw.coupang.com
+m1.corporatetools.com
 mUSD Stablecoin
 macOS app
 maestro.8x8.cloud
@@ -10682,6 +10742,7 @@ mcdalerts.nba.com
 mch*.indriverapp.com
 mcp.8x8.com
 mcp.faraday.ai
+mcp.northwestregisteredagent.com
 mcp.staging.airtable.com
 mcp.stripe.com
 mds.marriott.com
@@ -10728,6 +10789,7 @@ mediaspace.kaltura.com
 medical.23andme.com
 meechum.netflix.com
 meesho.io
+meet2.corporatetools.com
 meetings.hyatt.com
 meetings.nba.com
 meetiobook.com
@@ -10803,6 +10865,7 @@ mipartnerprivileges.marriott.com
 mirc.uzleuven.be
 mix-dev.monash.edu/*
 mix-qat.monash.edu/*
+mobile-messaging-api.corporatetools.com
 mobile-prod.tvg.com
 mobile.clearme.com
 mobile.nexuzhealth.be
@@ -10855,6 +10918,7 @@ my.bpost.be
 my.clearme.com
 my.coupang.com
 my.cyberidlock.com
+my.epik.com
 my.eurid.eu
 my.exness.com
 my.loanbuilder.com
@@ -10907,6 +10971,7 @@ mystics-qa2.wnba.com
 mystics.wnba.com
 myvu.visauniversity.com
 nadex.com
+nameliquidate.com
 nb-cf.euce1.indriverapp.com
 nba-ar-app.nba.com
 nba.com
@@ -11044,8 +11109,13 @@ no.kolonial.tienda
 northernarizona-dev.gleague.nba.com
 northernarizona-qa.gleague.nba.com
 northernarizona.gleague.nba.com
+northwestregisteredagent.com
 notes.services.box.com
 notification-front-web.tw.coupang.com
+notifications-coverage.corporatetools.com
+notifications-docs.corporatetools.com
+notifications-gem.corporatetools.com
+notifications.corporatetools.com
 notify.twilio.com
 notion.id
 notula-accpt.portofantwerpbruges.com
@@ -11413,6 +11483,7 @@ profile-photos-us-east-2.hackerone-user-content.com
 profile-photos.hackerone-user-content.com
 profile.playstation.com
 profile.segment.com
+profiler.corporatetools.com
 profiler.firefox.com
 profiles-api.datacamp.com
 projects.datacamp.com
@@ -11457,6 +11528,9 @@ pzsf.de
 qa.stats.nba.com
 qm-*.8x8.com
 questionsexualite.fr
+quickpay.corporatetools.com
+quickpay.northwestregisteredagent.com
+quickpay.registeredagentsinc.com
 quickstamp-gb.bpost.be
 qwantjunior.com
 r.etoro.com
@@ -11479,6 +11553,9 @@ rates.rewire.com
 rc-cf.africa.afso1.aws.indriverapp.com
 rc-gw-cf.*.aws.indriverapp.com
 rc-gw-scf.sa.apse1.aws.indriverapp.com
+rdap-whois.epik.com
+rdap.epik.com
+rdapd.epik.com
 rea-group.com
 reach.hostinger.com
 read.amazon.com
@@ -11511,6 +11588,8 @@ register-accpt.portofantwerp.com
 register-accpt.portofantwerpbruges.com
 register.bpost.be
 register.capital.com
+registeredagentsinc.com
+registrar.epik.com
 registre.notebleue.pro
 registry.gitlab.com
 registry.service.api.platform.here.com
@@ -11666,6 +11745,7 @@ scan.clearme.com
 scan.nextcloud.com
 scan.snapchat.com
 scapegoat.hyatt.com
+scout.corporatetools.com
 scp.watsons.com.tr
 scpapi.watsons.com.tr
 screenshot-proxy.netlify.app
@@ -11684,6 +11764,7 @@ secure.newegg.ca
 secure.plaid.com
 secure.tumblr.com
 secure.unico.io
+securepay.onlineaccount-payments.com
 secureui.starbucks.com
 securite.monespacesante.fr
 securitytrails.com
@@ -11876,6 +11957,8 @@ ssu.myconnect.com.au/signup/get-connected
 st*.indriverapp.com
 stage.landmarkcinemas.com
 stage.taskcluster.nonprod.cloudops.mozgcp.net
+stageline-api.corporatetools.com
+stageline.corporatetools.com
 staging-app.bany.dev
 staging.airtable.com
 staging.hosted.mender.io
@@ -11887,6 +11970,8 @@ starling-ttp.lemon8-app.us
 start.khealth.com
 static*.twilio.com
 static.apps.nextcloud.com
+static.corporatetools.com
+static.onlineaccount.net
 station.veriff.com
 stationapi.veriff.com
 stats-dev.gleague.nba.com
@@ -12003,6 +12088,7 @@ sur-gw-scf.euce1.indriverapp.com
 survey.vinci.com
 survey.visa.com
 surveyserver.nextcloud.com
+suspended.epik.com
 sustentabilidadmercadolibre.com/
 svn.notebleue.pro
 svtselb.tasheer.com
@@ -12110,6 +12196,8 @@ tnt.posti.com
 tock.18f.gov
 todentaminen.posti.fi
 todo.notebleue.pro
+tokenizer.onlineaccount.net
+tokenizertest.corporatetools.com
 tokens.grammarly.com
 tomoe.bykea.net
 toolsforhumanity.com
@@ -12202,12 +12290,20 @@ usercontent.koho.ca
 userprofile-acc.landmarkcinemas.com
 userprofile-ui.landmarkcinemas.com
 users-api.truelayer.com
+usersapiv2.epik.com
 uwa.mobilevikings.be
 uz.avtoelon
 v0.app
 v0.dev
 v1. kidswebservices.com
 v1staging.kidswebservices.com 
+v2-api-docs.corporatetools.com
+v2-api.corporatetools.com/
+v2-beta.corporatetools.com
+v2-chat.corporatetools.com
+v2-legal.corporatetools.com
+v2-workflows-public.corporatetools.com
+v2.corporatetools.com
 vacation.marriott.com
 vacations.travelimpressions.com
 vacations.united.com
@@ -12410,6 +12506,10 @@ wordpress.com
 wordpressfoundation.org
 work-staging.8x8.com
 work.8x8.com
+workflows-frontend-livechat.corporatetools.com
+workflows-livechat.corporatetools.com
+workflows-qa.corporatetools.com
+workflows.corporatetools.com
 workflows.semrush.com
 world.hey.com
 world.hyatt.com
@@ -12442,6 +12542,7 @@ www.4njbets.com
 www.abritel.fr
 www.ad.nl
 www.ad.nl/abonnementen
+www.agentprocessing.com
 www.airbnb.com
 www.algolia.com
 www.am.monespacesante.fr
@@ -12491,6 +12592,7 @@ www.cm.com
 www.coinhako.com
 www.coinspot.com.au
 www.compass.com
+www.corporatetools.com
 www.counter-strike.net
 www.coupang.com
 www.coupangeats.com
@@ -12563,6 +12665,7 @@ www.editeur.am.monespacesante.fr
 www.editeur.api.monespacesante.fr
 www.elastic.co
 www.elvetino.ch
+www.epik.com
 www.etoro.com
 www.evernote.com
 www.expedia-aarp.com
@@ -12702,6 +12805,7 @@ www.mz.visa.com
 www.nba.com
 www.netflix.com
 www.omise.co
+www.onlineaccount.net
 www.onsexprime.fr
 www.onthewaterfrontfestival.com
 www.opn.ooo
@@ -12736,6 +12840,7 @@ www.quip.com
 www.qwant.com
 www.recordedfuture.com
 www.redoxengine.com
+www.registeredagentsinc.com
 www.ritzcarlton.com/
 www.rockstargames.com
 www.royalarena.dk

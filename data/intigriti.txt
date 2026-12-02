@@ -8,23 +8,6 @@ www.ad.nl
 www.ad.nl/abonnementen
 Firmware: Mali Command Stream Frontend (CSF) Firmware
 Software: Mali GPU Kernel Driver
-newsos.com
-politico.eu
-adtechnology.axelspringer.com
-bild.de
-welt.de
-epaper.welt.de
-cancellation.prod.ps.welt.de
-digital.welt.de
-signin.auth.welt.de
-m.bild.de
-go.welt.de
-meinkonto.bild.de
-18.184.198.198, 18.185.214.59, 18.194.109.179, 3.121.117.72, 3.121.138.10, 3.121.138.128, 3.121.138.134, 3.121.138.170, 3.121.138.33, 3.121.138.43, 3.124.248.208, 35.156.137.39
-dealer.prod.ps.axelspringer.de/purchases/*
-editorial.one
-technik.autobild.de
-technik.beta.autobild.de
 www.bmw-motorrad.de
 www.bmw.de
 www.mini.de
@@ -423,6 +406,17 @@ forms.mobilevikings.be
 co.uk.getmondo
 www.monzo.com
 monzo.com
+ new CDI-based architecture
+All Other NVIDIA Container Toolkit Assets
+libNVVM API
+Nsight Systems
+NVIDIA Nsight Developer Tools
+NVRTC library
+CUDA Libraries
+NVCC
+nvJitLink APIs
+CUDA Runtime APIs
+CUDA Driver APIs
 https://platform.nexo.com/api/1/create_recurring_payment
 https://platform.nexo.com/api/1/exchange_order
 https://platform.nexo.com/api/1/exchange_request_quote
@@ -594,6 +588,8 @@ SimScale API
 SimScale Platform
 SimScale Forum
 SimScale Website
+https://apps.apple.com/cz/app/my%C5%A1koda/id1632202810
+cz.skodaauto.myskoda
 Social Deal IOS APP
 www.socialdeal.nl/blog/
 https://www.spontaan.nl/
@@ -667,33 +663,6 @@ shop.trouw.nl
 webwinkel.trouw.nl
 www.trouw.nl
 www.trouw.nl/abonnementen
-autodiscover.uzleuven.be
-ecrf.uzleuven.be
-extranet-asa.uzleuven.be
-extranet.uzleuven.be
-liquidfiles.uzleuven.be
-mx1.uzleuven.be
-mx2.uzleuven.be
-pcrstudioruzb.uzleuven.be
-prddsplunkhf.uzleuven.be
-sts.uzleuven.be
-www.uzleuven.be
-193.58.149.121,193.58.149.98,193.58.149.82,193.58.149.101,193.58.149.107,193.58.149.108,193.58.149.111
-wp5-truststroke.uzleuven.be
-cardsonline.azdiest.be
-liquidfilestest.uzleuven.be
-random.uzleuven.be/random/
-teststs.uzleuven.be
-w1.uzleuven.be
-cardsonlinetst.azdiest.be
-*dev.uzleuven.be
-files.uzleuven.be
-kumulus.uzleuven.be
-mijnacc.uzleuven.be
-mirc.uzleuven.be
-prddnighting01.uzleuven.be
-w1.uzleuven.be/random
-ziekenhuisschool.be
 API's
 Sockets
 Mobile Applications
@@ -814,40 +783,6 @@ www.moneyback.com.hk
 Moneyback Android
 Moneyback iOS
 mapi.moneyback.com.hk
-7 News
-apis.mail.yahoo.com
-data.mail.yahoo.com
-Gemini
-Low Cost Access
-Identity Services
-onepush.query.yahoo.com
-Other (Misc)
-proddata.xobni.yahoo.com
-Social Media Accounts
-TW eCommerce: Auctions
-TW eCommerce: Shopping
-TW eCommerce: Used Car
-TW Media: Front Page
-TW Media: News
-TW Media: Stock
-Yahoo Calendar
-Yahoo Finance
-Yahoo HK News
-Yahoo Mail
-Yahoo News
-Yahoo Search
-Yahoo Sports: Best Ball
-Yahoo Sports: Daily Fantasy
-Yahoo Sports: Editorial
-Yahoo Sports: Fantasy Games
-Yahoo Sports: Fantasy Slate/PicknWin
-Yahoo Sports: Fantasy Sports
-Yahoo Sports: Fantasy Wallet
-Yahoo Sports: Mobile
-Yahoo Video
-Yahoo Weather
-Yahoo! (Misc)
-yimg.com
 hub.vznkul.be/* 
 hub.vznkul.be/services/interhub/InterHubService
 hub.vznkul.be/services/intrahub/IntraHubService
