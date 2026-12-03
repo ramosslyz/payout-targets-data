@@ -1,6 +1,10 @@
 https://github.com/omacom/omarchy
 d-you Wallet Android Test
 d-you Wallet iOS Test
+https://pid-provider.bundesdruckerei.de/
+https://pidp-tsl.pid-provider.bundesdruckerei.de/
+https://pidp-tsl.preprod.pid-provider.bundesdruckerei.de/
+https://preprod.pid-provider.bundesdruckerei.de/
 https://wallet-backend-sandbox.apps.sandbox.nwb.youniqx.com/status-lists
 https://wallet-backend-sandbox.apps.sandbox.nwb.youniqx.com/v1/mdvm
 https://wallet-backend-sandbox.apps.sandbox.nwb.youniqx.com/v1/pns
@@ -4169,12 +4173,15 @@ https://gitlab.com/gitlab-org/gitlab-shell
 https://gitlab.com/gitlab-org/gitlab-vscode-extension
 registry.gitlab.com
 Grok Bot Desktop
-Grok Bot Mobile
+Grok Build Desktop
 X Pixel Helper (Chrome Extension)
 accounts.x.ai
 ai.x.GrokApp
 ai.x.grok
+ai.x.grok.bot
 chat.x.com
+co.anysphere.cursor
+co.anysphere.sand
 com.atebits.Tweetie2
 com.twitter.android
 console.x.ai
@@ -4185,6 +4192,7 @@ grok.com
 grokipedia.com
 money.x.com
 pscp.tv
+spacexsi.com
 t.co
 x.ai
 x.com

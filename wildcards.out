@@ -22,7 +22,6 @@
 *.8x8testa.com
 *.8x8testb.com
 *.a.exodus.io
-*.acbpost.be
 *.acc-pub.mobilevikings.be
 *.acc.mobilevikings.be
 *.acceptance.cloud.8x8.com
@@ -102,6 +101,8 @@
 *.arloxcld.com
 *.artifactory.marriott.com
 *.artstation.com
+*.as-nmt.de
+*.asadcdn.com
 *.asana.biz
 *.assurancewireless.com
 *.atairbnb.com
@@ -111,6 +112,8 @@
 *.atspotify.com
 *.audible.(TLD)
 *.audicagame.com
+*.auth.bild.de
+*.autobild.de
 *.avecspotify.com
 *.ayco.com
 *.backblazeb2.com
@@ -127,6 +130,9 @@
 *.betfair.se
 *.betsharedservices.io
 *.betviewapi.com
+*.bild.de
+*.bild.design
+*.bild.tv
 *.bingoblitz.com
 *.bionic.ai
 *.bitdefender.com
@@ -143,8 +149,6 @@
 *.boozt.com
 *.booztlet.com
 *.boredapeyachtclub.com
-*.bpost.be
-*.bpost.cloud
 *.braintree-api.com
 *.braintree.tools
 *.braintreegateway.com
@@ -160,6 +164,7 @@
 *.bybit.tr
 *.bykea.net
 *.byspotify.com
+*.bz-berlin.de
 *.caesarsgames.com
 *.call-control.ie
 *.canva-apps.cn
@@ -203,6 +208,7 @@
 *.cognitiveperformer.com
 *.coinbase-corp.com
 *.coinbase.com
+*.computerbild.de
 *.consumer.worldcoin.org
 *.corporatetools.com
 *.cp.dyson.com
@@ -266,6 +272,7 @@
 *.easy.ac
 *.edition.in
 *.eero.com
+*.ein-herz-fuer-kinder.de
 *.ela.st
 *.elastic.co
 *.elastic.dev
@@ -325,6 +332,7 @@
 *.fareharbor.engineering
 *.feednews.com
 *.fetlife.com
+*.fitbook.de
 *.flickr.com
 *.flipkey.com
 *.floqast.app
@@ -346,6 +354,7 @@
 *.gamma.be/*
 *.gamma.nl/*
 *.gateway.marriott.com
+*.germany.politico.eu
 *.gesundheitsverbund.at
 *.getdbt.com
 *.gethypr.com
@@ -399,6 +408,7 @@
 *.hellofax.com
 *.hellosign.com
 *.helloworks.com
+*.hey.bild.de
 *.hey.com
 *.hhc247.org
 *.hicloudcam.com
@@ -476,16 +486,9 @@
 *.khealth.com
 *.kibana.wtf
 *.kiln.it
-*.kinepolis.be
-*.kinepolis.ch
-*.kinepolis.com
-*.kinepolis.fr
-*.kinepolis.lu
-*.kinepolis.nl
 *.kiwi.com
 *.klaviyo-dev.com/*
 *.klaviyomsv.com/*
-*.klubcinema.fr
 *.korta.is
 *.kortathjonustan.is
 *.krisp.ai
@@ -493,8 +496,6 @@
 *.kruidvat.nl
 *.kruidvatkids.nl
 *.labs.8x8.com
-*.landmarkcinemas.com
-*.landmarkglobal-group.com
 *.lemonsqueezy.com
 *.libelle.nl
 *.link.co
@@ -538,7 +539,6 @@
 *.maxbet.ro
 *.mclead.com.au
 *.mediatonic.co.uk
-*.megatix.be  
 *.melonapp.com
 *.meraki.com
 *.mercadolibre.cl
@@ -581,7 +581,6 @@
 *.miui.cn
 *.miui.com
 *.miwifi.com
-*.mjrtheatres.com
 *.mlstatic.com
 *.mmcdn.com
 *.mmwebc.dev
@@ -606,6 +605,7 @@
 *.mworld.com
 *.myfitnesspal.com
 *.myharmony.com
+*.myhomebook.de
 *.myklpages.com/*
 *.myseek.xyz
 *.mysqueezebox.com
@@ -660,6 +660,7 @@
 *.operationstechnology.io
 *.opr.news
 *.opsgenie.com
+*.optimuscards.com
 *.optus.com.au
 *.origindigital-pac.com.au
 *.osite99.com
@@ -689,6 +690,8 @@
 *.personio.de
 *.personio.tools
 *.personiowhistleblowing.com
+*.petbook-magazine.com/
+*.petbook.de
 *.piaservers.com
 *.piaservers.net
 *.pinterest.com Web Apps
@@ -847,9 +850,12 @@
 *.soundon.global
 *.soyoustart.com
 *.spiketrap.io
+*.sportbild.de
 *.sportinglife.com
 *.spotify.com
 *.spotify.net
+*.spring-media.de
+*.springtools.de
 *.srvcs.tumblr.com
 *.stadtwien.onmicrosoft.com
 *.stag.tomorrowland.com
@@ -859,12 +865,12 @@
 *.staging.cloud.8x8.com
 *.staging.travix.com
 *.statuspage.io
-*.stbpost.be
 *.steamstatic.com
 *.streamlabs.com
 *.streamlabscharity.com
 *.stripchat.com
 *.stripe.com
+*.stylebook.de
 *.super.xyz
 *.superbet.com
 *.superbet.gr
@@ -877,6 +883,7 @@
 *.swaps.xyz
 *.swisspass.ch
 *.teams.cloudflare.com
+*.techbook.de
 *.telenor.se
 *.telenorinpli.se
 *.tesla.cn
@@ -902,10 +909,12 @@
 *.tomorrowland.com
 *.tools.thefork.tech
 *.toolsforhumanity.com
+*.topperpay.com
 *.tospotify.com
 *.trac.wordpress.org, *.svn.wordpress.org, *.git.wordpress.org
 *.trainpal.com,*.mytrainpal.com
 *.transferwise.com
+*.travelbook.de
 *.travix.com
 *.travix.io
 *.trekpleister.nl
@@ -939,6 +948,7 @@
 *.unreal-agents.jitsi.net
 *.unrealengine.com
 *.unrealtournament.com
+*.uphold.com
 *.uscc.com
 *.uscc.net
 *.uscellular.com
@@ -991,6 +1001,7 @@
 *.weareone.world
 *.wellsfargo.com
 *.wellsfargoadvisors.com
+*.welt.de
 *.werkenbijgamma.be
 *.werkenbijgamma.nl
 *.werkenbijkarwei.nl
@@ -1001,6 +1012,7 @@
 *.wien.gv.at
 *.wienkav.at
 *.wise.com
+*.wissen-sie-mehr.de
 *.withairbnb.com
 *.withbuddies.com
 *.withspotify.com

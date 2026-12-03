@@ -2589,6 +2589,7 @@ GraphQL API (bugbounty-test-<bugcrowd-name>.atlassian.net/gateway/api/graphql)
 Grepolis
 Grok Bot Desktop
 Grok Bot Mobile
+Grok Build Desktop
 Gutenberg
 H5G
 H5G/Agency
@@ -3620,6 +3621,7 @@ ai.kanghealth
 ai.portswigger.net
 ai.x.GrokApp
 ai.x.grok
+ai.x.grok.bot
 aiassistant.stage.vismaonline.com
 aiq-prod.codebig2.net
 air.com.bitrhymes.bingo
@@ -4526,6 +4528,8 @@ co-gw-scf.sa.apse1.aws.indriverapp.com
 co-in-cf.mena.meso1.aws.indriverapp.com
 co-in-gw-cf.*.aws.indriverapp.com
 co-in-gw-scf.sa.apse1.aws.indriverapp.com
+co.anysphere.cursor
+co.anysphere.sand
 co.mona.android
 co.tide
 co.tide.tideplatform.in
@@ -8889,6 +8893,9 @@ https://ph.employer.seek.com
 https://ph.employer.staging.seek.com
 https://phoenix-catalog.pnimedia.com/
 https://php-rce.cloudflare.app/
+https://pid-provider.bundesdruckerei.de/
+https://pidp-tsl.pid-provider.bundesdruckerei.de/
+https://pidp-tsl.preprod.pid-provider.bundesdruckerei.de/
 https://pinepg.in
 https://pinepg.in/
 https://pinepgconsole.in:9099
@@ -9154,6 +9161,7 @@ https://powerpak.com
 https://pprd.cybermalveillance.gouv.fr
 https://preprod-datahub.xelians.fr/
 https://preprod-xam.xelians.fr/
+https://preprod.pid-provider.bundesdruckerei.de/
 https://priceless.com/golf/
 https://printerdriver.posti.com/
 https://privacy.blismedia.com
@@ -11912,6 +11920,7 @@ southbay-qa.gleague.nba.com
 southbay.gleague.nba.com
 sp1y1tpaf1.execute-api.eu-west-1.amazonaws.com
 spaces.pm
+spacexsi.com
 spark.fareharbor.com
 sparks-dev.wnba.com
 sparks-qa.wnba.com

@@ -257,9 +257,6 @@ api.pub1.infomaniak.cloud
 api.pub2.infomaniak.cloud
 s3.gva2.infomaniak.cloud
 s3.gva1.infomaniak.cloud
-https://yeswehack.staging.komoju.com
-https://doc.komoju.com/docs/fields-overview
-https://multipay.staging.komoju-dev.com
 Crown Jewel Heist
 Kiteworks Core
 Email Protection Gateway (EPG)
