@@ -68,6 +68,20 @@ unified.cloudways.com
 www.cloudways.com
 css-tricks.com
 Any related DPG media domain
+profiles-api.datacamp.com
+app.datacamp.com/certification
+app.datacamp.com/groups
+app.datacamp.com/learn
+assessment-api.datacamp.com
+assessment-v2.datacamp.com 
+assessment.datacamp.com
+campus.datacamp.com
+com.datacamp
+https://apps.apple.com/au/app/datacamp-learn-data-science/id1263413087
+practice.datacamp.com
+projects.datacamp.com
+www.datacamp.com
+www.datacamp.com/datalab
 myaccount.demorgen.be
 www.demorgen.be
 www.demorgen.be/abonnementen
@@ -409,6 +423,17 @@ forms.mobilevikings.be
 co.uk.getmondo
 www.monzo.com
 monzo.com
+ new CDI-based architecture
+All Other NVIDIA Container Toolkit Assets
+libNVVM API
+Nsight Systems
+NVIDIA Nsight Developer Tools
+NVRTC library
+CUDA Libraries
+NVCC
+nvJitLink APIs
+CUDA Runtime APIs
+CUDA Driver APIs
 https://platform.nexo.com/api/1/create_recurring_payment
 https://platform.nexo.com/api/1/exchange_order
 https://platform.nexo.com/api/1/exchange_request_quote
@@ -655,30 +680,6 @@ shop.trouw.nl
 webwinkel.trouw.nl
 www.trouw.nl
 www.trouw.nl/abonnementen
-portal.enterprise.uphold.com
-api.portal.enterprise.uphold.com 
-Uphold: Buy BTC, ETH and 360+
-Uphold: Buy BTC, ETH and 300+
-wallet-sandbox.uphold.com
-api-sandbox.uphold.com
-docs.uphold.com
-api-sandbox.uphold.com/graphql
-app.sandbox.topperpay.com
-api.sandbox.topperpay.com
-graphql.sandbox.topperpay.com/graphql
-docs.topperpay.com
-www.topperpay.com
-https://api.enterprise.sandbox.uphold.com/widgets
-https://api.enterprise.sandbox.uphold.com/trading
-https://api.enterprise.sandbox.uphold.com/market-pulse
-https://api.enterprise.sandbox.uphold.com/kyc-connector
-https://api.enterprise.sandbox.uphold.com/core
-https://api.enterprise.sandbox.uphold.com/topper
-uatcms.optimuscards.com
-docs.optimuscards.com
-www.optimuscards.com
-github.com/uphold/*
-www.uphold.com
 API's
 Sockets
 Mobile Applications
