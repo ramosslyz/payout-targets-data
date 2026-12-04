@@ -25,6 +25,10 @@ app*.hubspot.com
 *.verilyme.com/
 *.varonis.com
 *.varonis.io
+*.klarna.com
+*.klarna.net
+*.klarnacdn.net
+*.pricerunner.com
 *.nflxext.com
 *.nflximg.net
 *.nflxso.net
@@ -611,8 +615,6 @@ www.paypal-*.com
 *.tstaging.com
 *.tstaging.tools
 *.fetlife.com
-*.algolia.net
-*.algolianet.com
 *.grab-sure.com
 *.grab.co
 *.grab.com

@@ -979,6 +979,10 @@ downloads.varonis.com
 licensemgmt.varonis.com
 my.varonis.com
 support.varonis.com
+Klarna Android App (com.myklarnamobile)
+Klarna iOS App (com.klarna.app)
+Merchant Portal
+app.klarna.com
 [Unico] Liveness Bypass
 api.humantoken.unico.app
 backend-sdk.prod.private.unico.run
@@ -1766,6 +1770,7 @@ https://etherscan.io/address/0xD168CFbBE260D48cd119497a9a2eE8482080C5E7
 https://etherscan.io/address/0xD76f5Faf6888e24D9F04Bf92a0c8B921FE4390e0
 https://etherscan.io/address/0xdcC340132740AD57E9Fc90C9BD08B00dBbc87986
 https://kyc.ripio.com/
+https://platform.ripio.com/
 https://worldscan.org/address/0xDe7Ec97CFDeE9F20f9d256F4a0A0d694479fa2E0
 sandbox-b2b.ripio.com
 trade.ripio.com
@@ -2281,15 +2286,6 @@ gasstation.polygon.technology/
 portal.polygon.technology
 staking-api.polygon.technology
 staking.polygon.technology
-accounts.insightly.com
-crm.na1.insightly.com
-http://api.insightly.com/v3.1/
-http://api.na1.insightly.com/v3.1/
-login.insightly.com
-marketing.na1.insightly.com
-mobileapi.insightly.com
-mobileapi.na1.insightly.com
-outlook.insightly.com
 Figma Atlassian App
 Figma Desktop App
 Figma Slack App
@@ -2580,6 +2576,7 @@ auth0.gocardless.com
 bankaccountdata.gocardless.com
 connect-sandbox.gocardless.com
 docs.gocardless.com
+gc4x-api-sandbox.gocardless.com
 http://sso-demo.gocardless-staging.io
 https://github.com/gocardless
 https://ob-sandbox.gocardless.io
@@ -2589,6 +2586,7 @@ ob.gocardless.com
 pay-sandbox.gocardless.com
 payer-details-sandbox.gocardless.com
 www.gocardless.com
+xero-sandbox.gocardless.com
 194.90.151.192/28
 194.90.25.80/29
 194.90.89.165/32
@@ -3849,8 +3847,6 @@ smarttrader.deriv.com
 com.tinder
 fetlife.com
 fetlifemail.com
-dashboard.algolia.com
-www.algolia.com
 1142114207
 1257641454
 1343620481
@@ -4188,6 +4184,7 @@ console.x.ai
 console.x.com
 cursor.com
 cursor.sh
+grok-build-cli
 grok.com
 grokipedia.com
 money.x.com
