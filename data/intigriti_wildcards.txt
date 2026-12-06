@@ -99,8 +99,6 @@ sks-*.exo.io
 *.acc.mobilevikings.be
 *.dev-pub.mobilevikings.be
 *.dev.mobilevikings.be
-*.monzo.com
-*.prod-ffs.io
 *.nexuzhealth.*
 *.app.personio-dev.com
 *.app.personio.com
