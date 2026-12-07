@@ -100,6 +100,9 @@ sks-*.exo.io
 *.dev-pub.mobilevikings.be
 *.dev.mobilevikings.be
 *.nexuzhealth.*
+*.ninjakiwi.me
+*.nkstatic.com
+*.souparea.com
 *.app.personio-dev.com
 *.app.personio.com
 *.personio-internal.de

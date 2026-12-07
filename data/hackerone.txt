@@ -1,6 +1,7 @@
 https://github.com/omacom/omarchy
 d-you Wallet Android Test
 d-you Wallet iOS Test
+eudi-hub.gov.de
 https://pid-provider.bundesdruckerei.de/
 https://pidp-tsl.pid-provider.bundesdruckerei.de/
 https://pidp-tsl.preprod.pid-provider.bundesdruckerei.de/
@@ -958,9 +959,13 @@ https://github.com/circlefin/evm-cctp-contracts
 https://github.com/circlefin/evm-cpn-contracts
 https://github.com/circlefin/evm-gateway-contracts
 https://github.com/circlefin/evm-xreserve-contracts
+https://github.com/circlefin/fee-orchestrator-contracts
+https://github.com/circlefin/hyperevm-circle-contracts
 https://github.com/circlefin/noble-fiattokenfactory
+https://github.com/circlefin/seizure-registry-contracts
 https://github.com/circlefin/solana-cctp-contracts
 https://github.com/circlefin/solana-gateway-contracts
+https://github.com/circlefin/sponsored-cctp-extension-contracts
 https://github.com/circlefin/stablecoin-aptos
 https://github.com/circlefin/stablecoin-canton
 https://github.com/circlefin/stablecoin-evm
@@ -1734,7 +1739,6 @@ MongoDB Atlas
 MongoDB Atlas Agent Engine 
 MongoDB Atlas Agent Engine CLI and First Party Libraries
 MongoDB Connectors
-MongoDB IntelliJ Plugin
 MongoDB MCP Server
 MongoDB Owned GitHub Repositories
 MongoDB Partner Integrations
@@ -2830,10 +2834,16 @@ www.mercadolibre.com.py
 www.mercadolibre.com.sv
 www.mercadolivre.com
 www.mercadopago.com.ec
+ Other Urban Company properties and passive findings on non-production hosts
 1032480595
 982922982
+Native: Urban Company smart appliances (smart locks, RO water purifiers, smart ACs)
+Tier 1
+Tier 2
+Tier 3
 com.urbanclap.provider
 com.urbanclap.urbanclap
+partner.urbancompany.com
 www.urbanclap.com
 www.urbancompany.com
 674258465
@@ -3583,6 +3593,11 @@ www.semrush.com
 com.quora.android
 com.quora.app.mobile
 http://poe.com
+Brave Browser Desktop
+Brave websites
+com.brave.browser
+com.brave.ios.browser
+https://github.com/brave/*, https://github.com/brave-intl/*
 Burp Collaborator
 Burp Suite DAST
 Burp Suite Pro/Community
@@ -3934,7 +3949,6 @@ assets.airbnb.com
 callbacks.airbnb.com
 com.airbnb.android
 com.airbnb.app
-com.luxuryretreats.ios
 m.airbnb.com
 next.airbnb.com
 one.airbnb.com

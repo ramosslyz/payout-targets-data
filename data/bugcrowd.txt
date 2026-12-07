@@ -869,25 +869,6 @@ https://marketplace.atlassian.com/apps/1220137/portfolio-by-herocoders-structure
 https://marketplace.atlassian.com/apps/1211562/checklists-for-jira-enterprise-by-herocoders?tab=overview&hosting=cloud
 https://www.hostgator.com.br/
 https://financeiro.hostgator.com.br
-HPE Aruba Networking Wireless - AOS-10.7 and above Gateways (GW)
-HPE Aruba Networking Wireless - AOS-10.7 and above Access Points (AP)
-HPE Aruba Networking Central - New UI (see Scope Details)
-ArubaOS-CX Switches
-HPE Aruba Networking Wireless - AOS-8 Controllers
-HPE Aruba Networking Wireless - AOS-8 Instant AP (IAP)
-HPE Aruba Networking Wireless - AOS-10.4 Gateways (GW)
-HPE Aruba Networking Wireless - AOS-10.4 Access Points (AP)
-HPE Aruba Networking ClearPass Policy Manager
-HPE Aruba Networking EdgeConnect SD-WAN Orchestrator
-HPE Networking Instant On APs and supporting backend infrastructure
-HPE Aruba Networking Fabric Composer
-HPE Aruba Networking NetEdit
-HPE Aruba Networking Private 5G
-HPE Aruba Networking SSE
-HPE Aruba Networking VIA
-Aruba AirWave AMP
-Aruba InstantOn Switches
-Aruba User Experience Insight Sensors
 https://www.cultbeauty.co.uk/
 https://www.lookfantastic.com/
 https://www.myprotein.com/

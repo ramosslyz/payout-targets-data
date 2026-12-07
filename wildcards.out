@@ -179,7 +179,6 @@
 *.cb.dev
 *.cbhq.net
 *.cceng.8x8.com
-*.central.arubanetworks.com
 *.certinia.com
 *.chalet.8x8.com
 *.chalet.8x8.com/ws/v1
@@ -625,7 +624,9 @@
 *.nflxso.net
 *.nflxvideo.net
 *.nic.eu
+*.ninjakiwi.me
 *.niumba.com
+*.nkstatic.com
 *.nmfn.com
 *.nml.com
 *.nnip.com
@@ -847,6 +848,7 @@
 *.sonyentertainmentnetwork.com
 *.soundcloud.org
 *.soundon.global
+*.souparea.com
 *.soyoustart.com
 *.spiketrap.io
 *.sportbild.de
