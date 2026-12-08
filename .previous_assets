@@ -16,6 +16,7 @@
  com.citymapper.app.release
  https://api-*exoscale.com/v2
  https://github.com/0xPolygon/proof-generation-api
+ https://github.com/vercel-labs/**
  idp-contact.nexuzhealth.be
  login-test.portofantwerpbruges.com/
  mix.monash.edu 
@@ -10766,6 +10767,7 @@ mcp.faraday.ai
 mcp.northwestregisteredagent.com
 mcp.staging.airtable.com
 mcp.stripe.com
+mcp.truelayer.com
 mds.marriott.com
 mds.voiapp.io
 media-log.coupang.com
