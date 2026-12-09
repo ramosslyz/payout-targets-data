@@ -582,15 +582,6 @@ Cisco Meraki MS Switches
 Cisco Meraki MR Access Points
 Cisco Meraki MV Smart Cameras
 Cisco Meraki MG Fixed Wireless Access Devices
-Cisco Meraki Systems Manager
-Cisco Meraki Dashboard Mobile Application (iOS and Android)
-Cisco Campus Gateways
-Cisco Catalyst 9200L Series Switches (Cloud-Managed)
-Cisco Meraki MX & Z Series Security Appliances (Including vMX)
-Cisco Meraki MS Switches
-Cisco Meraki MR Access Points
-Cisco Meraki MV Smart Cameras
-Cisco Meraki MG Fixed Wireless Access Devices
 https://www.wien.gv.at
 https://www.gesundheitsverbund.at
 https://www.akhwien.at
@@ -1334,6 +1325,11 @@ https://apps.apple.com/in/app/mall-of-egypt-official-app/id1441905105
 https://apps.apple.com/in/app/mall-of-egypt-official-app/id1441905105
 https://apps.apple.com/in/app/city-centres/id1448471823
 https://play.google.com/store/apps/details?id=com.belongi.citycenter&hl=en_IN
+https://marketplace.atlassian.com/apps/1211022/?hosting=datacenter&tab=overview
+https://marketplace.atlassian.com/apps/1211022/?hosting=cloud
+https://marketplace.atlassian.com/apps/1211022/links-hierarchy-jira-agile?hosting=server&tab=overview
+https://marketplace.atlassian.com/apps/1211642/subversion-alm-for-the-enterprise?hosting=datacenter&tab=overview
+https://marketplace.atlassian.com/apps/1211642/subversion-alm-for-the-enterprise?hosting=server&tab=overview
 https://marketplace.atlassian.com/apps/1211376/jenkins-integration-for-jira?hosting=datacenter&tab=overview
 https://marketplace.atlassian.com/apps/1211376/jenkins-integration-for-jira?hosting=server&tab=overview
 https://marketplace.atlassian.com/apps/1211376/jenkins-integration-for-jira?hosting=cloud&tab=overview

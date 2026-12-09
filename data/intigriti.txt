@@ -355,16 +355,6 @@ media.marionnaud.sk
 app.marionnaud.sk
 api.marionnaud.sk
 campaign.marionnaud.sk
-mobilevikings.be
-api.unleashed.be
-uwa.mobilevikings.be
-jimmobile.be
-vpn.mobilevikings.be
-mgm.mobilevikings.be
-vikingco.be
-vikingdeals.be
-vikinglab.be
-forms.mobilevikings.be
 https://platform.nexo.com/api/1/create_recurring_payment
 https://platform.nexo.com/api/1/exchange_order
 https://platform.nexo.com/api/1/exchange_request_quote
@@ -561,37 +551,6 @@ shop.trouw.nl
 webwinkel.trouw.nl
 www.trouw.nl
 www.trouw.nl/abonnementen
-api.truelayer[-sandbox].com
-api.mtls.truelayer[-sandbox].com
-auth.truelayer[-sandbox].com
-auth.mtls.truelayer[-sandbox].com
-app.truelayer[-sandbox].com
-login-api.truelayer[-sandbox].com
-login.truelayer[-sandbox].com
-onboarding-api.truelayer.com
-pay-api.truelayer[-sandbox].com
-pay.truelayer[-sandbox].com
-paydirect.truelayer[-sandbox].com
-payment.truelayer[-sandbox].com
-payments-experience-api.truelayer[-sandbox].com
-user-authentication-api.truelayer[-sandbox].com
-users-api.truelayer.com
-C# SDK
-console-backend.truelayer[-sandbox].com
-console.truelayer[-sandbox].com
-sftp.reports.truelayer.com
-Java SDK
-PHP SDK
-TrueLayer for Magento (Magento plugin)
-shopify-admin.truelayer.com
-shop-pay-app-api.truelayer.com
-truelayer-signing
-webhooks.truelayer[-sandbox].com
-mcp.truelayer.com
-iOS SDK
-React Native SDK
-Web SDK
-Rust SDK
 API's
 Sockets
 Mobile Applications

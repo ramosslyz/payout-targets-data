@@ -32,9 +32,6 @@ Any other *.atlassian.com or *.atl-paas.net domain that cannot be exploited dire
 *.meraki.com
 *.ikarem.io
 *.network-auth.com
-*.meraki.com
-*.ikarem.io
-*.network-auth.com
 *.wien.gv.at
 *.magwien.gv.at
 *.gesundheitsverbund.at

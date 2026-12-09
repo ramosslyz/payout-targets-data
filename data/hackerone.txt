@@ -687,10 +687,6 @@ hoop.nba.com
 hoopsfortroops.nba.com
 huddle.nba.com
 id.nba.com
-identity-dev.nba.com
-identity-ng.nba.com
-identity-ping.nba.com
-identity-qa.nba.com
 identity-server-dev.nba.com
 identity-server-ping-dev.nba.com
 identity-server-ping-qa.nba.com
@@ -699,9 +695,6 @@ identity-server-ping.nba.com
 identity-server-qa.nba.com
 identity-server-uat.nba.com
 identity-server.nba.com
-identity-uat.nba.com
-identity.nba.com
-identity.wnba.com
 ignite-dev.gleague.nba.com
 ignite-qa.gleague.nba.com
 ignite.gleague.nba.com
