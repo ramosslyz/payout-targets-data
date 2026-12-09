@@ -1489,6 +1489,8 @@ https://marketplace.atlassian.com/apps/1233491/google-chat-for-jira?tab=overview
 https://marketplace.atlassian.com/apps/1236139/capybara-github-azure-devops-for-jira-service-management?hosting=cloud&tab=overview
 https://market.android.com/details?id=com.myfitnesspal.android&rdid=com.myfitnesspal.android
 https://apps.apple.com/us/app/myfitnesspal-calorie-counter/id341232718
+https://blog.myfitnesspal.com
+https://news.myfitnesspal.com
 https://app.navan.com
 https://marketplace.atlassian.com/apps/1222843/aio-tests-for-jira?hosting=cloud&tab=overview
 https://marketplace.atlassian.com/apps/1219230/advanced-portal-reports-for-service-desk?hosting=cloud&tab=overview
@@ -2624,6 +2626,9 @@ Upwork - Messages
 Upwork - Mobile Application IOS
 Upwork - Mobile Application Android
 Upwork - api.upwork.com/graphql
+https://mcp.upwork.com/mcp
+https://mcp.upwork.com/register
+https://upwork.com/api/v3/oauth2/token
 https://api.usaa.com/
 https://api-a.usaa.com
 https://b2bapi-a.usaa.com

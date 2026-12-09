@@ -80,6 +80,7 @@ test*.redoxengine.com
 *.napoleoncasino.be
 *.napoleondice.be
 *.napoleongames.be
+*.napoleongames.ro
 *.napoleonsports.be
 *.super.xyz
 *.superbet.com

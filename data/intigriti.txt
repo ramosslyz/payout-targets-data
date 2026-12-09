@@ -142,6 +142,10 @@ https://portal.exoscale.com/
  https://api-*exoscale.com/v2
 https://www.exoscale.com/
 https://community.exoscale.com/
+service.fing.com
+app.fing.com
+Fing desktop
+www.fing.com*
 https://over.fluvius.be
 www.fluvius.be   
 www-a.fluvius.be  
@@ -222,6 +226,47 @@ gammacademy.be
 karwei-promotiepunt.nl
 gammalokaal.nl
 nl.gamma.verf
+booking.mjrtheatres.com
+extras.landmarkcinemas.com
+identityserver.landmarkcinemas.com
+kinepolis.megatix.be
+luxfilmfestfilms.megatix.be
+luxfilmfestproducts.megatix.be
+luxfilmfesttickets.megatix.be
+movieapi.kinepolis.megatix.be
+tickets.kinepolis.be
+tickets.kinepolis.ch
+tickets.kinepolis.es
+tickets.kinepolis.fr
+tickets.kinepolis.lu
+tickets.kinepolis.nl
+userprofile-ui.landmarkcinemas.com
+www.kinepolis.be 
+www.kinepolis.ch 
+www.kinepolis.com 
+www.kinepolis.es 
+www.kinepolis.fr 
+www.kinepolis.lu 
+www.kinepolis.nl 
+www.landmarkcinemas.com
+www.mjrtheatres.com
+business.kinepolis.be
+business.kinepolis.lu
+business.kinepolis.nl
+com.inthepocket.kinepolis
+extras-acc.landmarkcinemas.com
+https://movieclub-int.kinepolis.com
+https://movienow-int.kinepolis.be/admin
+https://shop-acc.kinepolis.be/
+identityserver-acc.landmarkcinemas.com
+kinepolis-studio.be
+kinepolis/id368204284
+nz.co.vista.android.movie.mjrtheatres
+stage.landmarkcinemas.com
+userprofile-acc.landmarkcinemas.com
+www.kinepolis.biz
+522089287
+egaming.kinepolis.es
 www.kruidvat.nl
 www.kruidvat.be
 Kruidvat BE iOS
@@ -355,6 +400,27 @@ media.marionnaud.sk
 app.marionnaud.sk
 api.marionnaud.sk
 campaign.marionnaud.sk
+mobilevikings.be
+api.unleashed.be
+uwa.mobilevikings.be
+jimmobile.be
+vpn.mobilevikings.be
+mgm.mobilevikings.be
+vikingco.be
+vikingdeals.be
+vikinglab.be
+forms.mobilevikings.be
+ new CDI-based architecture
+All Other NVIDIA Container Toolkit Assets
+libNVVM API
+Nsight Systems
+NVIDIA Nsight Developer Tools
+NVRTC library
+CUDA Libraries
+NVCC
+nvJitLink APIs
+CUDA Runtime APIs
+CUDA Driver APIs
 https://platform.nexo.com/api/1/create_recurring_payment
 https://platform.nexo.com/api/1/exchange_order
 https://platform.nexo.com/api/1/exchange_request_quote
@@ -478,14 +544,18 @@ SimScale Forum
 SimScale Website
 https://apps.apple.com/cz/app/my%C5%A1koda/id1632202810
 cz.skodaauto.myskoda
+www.socialdeal.nl
 Social Deal IOS APP
+https://partner.socialdeal.nl/
+http://partner.socialdeal.de/
+http://affiliate.socialdeal.nl/
 www.socialdeal.nl/blog/
-https://www.spontaan.nl/
 app.nl.socialdeal
 http://socialdeal.nl/inspirations/bluemonday/
+https://www.socialdeal.nl/blog/den-bosch/beste-restaurants-c8f0769e7b/
+https://www.spontaan.nl/
 http://www.whynot.com/
 https://www.socialdeal.nl/orderlist/5e834ae0bed5c/63d772e2ed277/
-www.socialdeal.nl
 www.superdrug.com
 Superdrug iOS
 Superdrug Android
@@ -551,6 +621,61 @@ shop.trouw.nl
 webwinkel.trouw.nl
 www.trouw.nl
 www.trouw.nl/abonnementen
+api.truelayer[-sandbox].com
+api.mtls.truelayer[-sandbox].com
+auth.truelayer[-sandbox].com
+auth.mtls.truelayer[-sandbox].com
+app.truelayer[-sandbox].com
+login-api.truelayer[-sandbox].com
+login.truelayer[-sandbox].com
+onboarding-api.truelayer.com
+pay-api.truelayer[-sandbox].com
+pay.truelayer[-sandbox].com
+paydirect.truelayer[-sandbox].com
+payment.truelayer[-sandbox].com
+payments-experience-api.truelayer[-sandbox].com
+user-authentication-api.truelayer[-sandbox].com
+users-api.truelayer.com
+C# SDK
+console-backend.truelayer[-sandbox].com
+console.truelayer[-sandbox].com
+sftp.reports.truelayer.com
+Java SDK
+PHP SDK
+TrueLayer for Magento (Magento plugin)
+shopify-admin.truelayer.com
+shop-pay-app-api.truelayer.com
+truelayer-signing
+webhooks.truelayer[-sandbox].com
+mcp.truelayer.com
+iOS SDK
+React Native SDK
+Web SDK
+Rust SDK
+portal.enterprise.uphold.com
+api.portal.enterprise.uphold.com 
+Uphold: Buy BTC, ETH and 360+
+Uphold: Buy BTC, ETH and 300+
+wallet-sandbox.uphold.com
+api-sandbox.uphold.com
+docs.uphold.com
+api-sandbox.uphold.com/graphql
+app.sandbox.topperpay.com
+api.sandbox.topperpay.com
+graphql.sandbox.topperpay.com/graphql
+docs.topperpay.com
+www.topperpay.com
+https://api.enterprise.sandbox.uphold.com/widgets
+https://api.enterprise.sandbox.uphold.com/trading
+https://api.enterprise.sandbox.uphold.com/market-pulse
+https://api.enterprise.sandbox.uphold.com/kyc-connector
+https://api.enterprise.sandbox.uphold.com/core
+https://api.enterprise.sandbox.uphold.com/topper
+uatcms.optimuscards.com
+docs.optimuscards.com
+www.optimuscards.com
+github.com/uphold/*
+www.uphold.com
 API's
 Sockets
 Mobile Applications
@@ -564,6 +689,16 @@ Brand Sites
 myaccount.vtm.be
 vtm.be/vtmgo
 vtmgo.be
+https://app.getflywheel.com
+https://getflywheel.com
+https://my.wpengine.com
+https://payments.wpengine.com
+https://wpengine.com
+WP Engine-developed WordPress Plugins and Themes
+https://makeshift.film
+https://studiopress.blog
+https://torquemag.io
+https://velocitize.com
 www.watsons.com.hk
 www10.watsons.com.hk
 Watsons Hong Kong Android
@@ -671,12 +806,6 @@ www.moneyback.com.hk
 Moneyback Android
 Moneyback iOS
 mapi.moneyback.com.hk
-hub.vznkul.be/* 
-hub.vznkul.be/services/interhub/InterHubService
-hub.vznkul.be/services/intrahub/IntraHubService
-hubacc.vznkul.be/*
-hubacc.vznkul.be/services/acceptance/interhub/InterHubService
-hubacc.vznkul.be/services/acceptance/intrahub/IntraHubService
 www.intigriti.com
 https://vpn.intigriti.rocks/*
 https://metabase.pwn.intigriti.rocks/

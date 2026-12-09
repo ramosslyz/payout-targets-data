@@ -436,9 +436,6 @@ vaccination-info-service.fr
 professionnels.vaccination-info-service.fr
 www.vivre-avec-la-chaleur.fr
 www.tabac-info-service.fr
-https://my.sogexia.com
-https://play.google.com/store/apps/details?id=io.gonative.android.xjndrq&hl=fr
-itmss://apps.apple.com/us/app/id1510360750?ign-mscache=1
 api.swapcard.com
 chat-api.swapcard.com/graphql
 developer.swapcard.com/event-admin/graphql
