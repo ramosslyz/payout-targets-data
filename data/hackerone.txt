@@ -1087,6 +1087,7 @@ tomoe.bykea.net
 API & SDKs
 Claude Code
 Claude Desktop Extensions and Claude.ai MCP servers
+Claude Duet
 Claude in Chrome
 Infrastructure & Internal Apps/Services
 Leaked Employee API Keys
@@ -1795,6 +1796,7 @@ https://apps.apple.com/us/app/compass-real-estate-homes/id692766504
 www.compass.com
 1565428192
 2fa-enroll.corporatetools.com
+Website Hosting platform (customer containers, shared database, host servers)
 accounts.epik.com
 accounts.northwestregisteredagent.com
 accounts.registeredagentsinc.com

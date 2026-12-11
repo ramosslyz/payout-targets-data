@@ -142,10 +142,6 @@ https://portal.exoscale.com/
  https://api-*exoscale.com/v2
 https://www.exoscale.com/
 https://community.exoscale.com/
-service.fing.com
-app.fing.com
-Fing desktop
-www.fing.com*
 https://over.fluvius.be
 www.fluvius.be   
 www-a.fluvius.be  
@@ -226,6 +222,47 @@ gammacademy.be
 karwei-promotiepunt.nl
 gammalokaal.nl
 nl.gamma.verf
+booking.mjrtheatres.com
+extras.landmarkcinemas.com
+identityserver.landmarkcinemas.com
+kinepolis.megatix.be
+luxfilmfestfilms.megatix.be
+luxfilmfestproducts.megatix.be
+luxfilmfesttickets.megatix.be
+movieapi.kinepolis.megatix.be
+tickets.kinepolis.be
+tickets.kinepolis.ch
+tickets.kinepolis.es
+tickets.kinepolis.fr
+tickets.kinepolis.lu
+tickets.kinepolis.nl
+userprofile-ui.landmarkcinemas.com
+www.kinepolis.be 
+www.kinepolis.ch 
+www.kinepolis.com 
+www.kinepolis.es 
+www.kinepolis.fr 
+www.kinepolis.lu 
+www.kinepolis.nl 
+www.landmarkcinemas.com
+www.mjrtheatres.com
+business.kinepolis.be
+business.kinepolis.lu
+business.kinepolis.nl
+com.inthepocket.kinepolis
+extras-acc.landmarkcinemas.com
+https://movieclub-int.kinepolis.com
+https://movienow-int.kinepolis.be/admin
+https://shop-acc.kinepolis.be/
+identityserver-acc.landmarkcinemas.com
+kinepolis-studio.be
+kinepolis/id368204284
+nz.co.vista.android.movie.mjrtheatres
+stage.landmarkcinemas.com
+userprofile-acc.landmarkcinemas.com
+www.kinepolis.biz
+522089287
+egaming.kinepolis.es
 www.kruidvat.nl
 www.kruidvat.be
 Kruidvat BE iOS
@@ -271,6 +308,16 @@ ecom-data.trekpleister.nl
 service.trekpleister.nl
 folder.trekpleister.nl
 www.prijsmepper.nl
+app.lansweeper.com
+fb.lansweeper.com
+edge.lansweeper.com
+api.lansweeper.com
+backoffice.lansweeper.com
+app.lansweeper.com/trial
+autoupdateapi.lansweeper.com
+docs.lansweeper.com
+login.lansweeper.com
+www.lansweeper.com
 www.libelle.nl
 https://github.com/buildonspark/spark
 https://app.uma.money
@@ -470,6 +517,56 @@ www.portofantwerpbruges.com
 erpx.unit4cloud.com/u4erx_pab_acp1
 erpx.unit4cloud.com/u4erx_pab_prev
 erpx.unit4cloud.com/u4erx_pab_prod
+rebl-ai-webchat-postikuori.azurewebsites.net
+api.postikuori.posti.fi
+cms.postikuori.posti.fi
+admin.postikuori.posti.fi
+iamapp.postikuori.posti.fi
+iam.postikuori.posti.fi
+etavarasto.posti.fi
+postikuori.posti.fi
+logout.id.posti.fi
+mfa.posti.fi
+id.posti.fi
+orgadmin-ext.prd.account.posticloud.fi
+developer.posti.com
+www.posti.se
+yritysmuutto.posti.fi
+410789057
+api.posti.fi
+auth-service.posti.fi
+cdn.posti.fi
+connect.posti.fi
+console.posti.com
+elma.elma.fi
+fi.itella.posti.android
+gateway.posti.fi
+https://kontakti.posti.fi
+https://my.account.posti.fi
+https://my.smartposti.ee/
+https://my.smartposti.lt
+https://my.smartposti.lv
+https://oma.posti.fi/
+https://printerdriver.posti.com/
+https://pro.posti.fi
+https://quicksight.aws.amazon.com
+https://shop.posti.fi
+https://tuleasiakkaaksi.posti.fi
+https://www.posti.fi
+https://www.smartposti.ee
+https://www.smartposti.lt
+https://www.smartposti.lv
+https://www.webproteus.com/lpro-web/login
+https://yrityksennoutopiste.posti.fi
+jakelu.posti.fi
+netposti.fi
+nextshipping.posti.fi
+partnerselfservice.posti.fi
+picc.posti.fi
+posti.com
+tnt.posti.com
+todentaminen.posti.fi
+yhteystietoni.posti.fi
 https://access.ripe.net
 https://github.com/RIPE-NCC/rpki-core
 https://github.com/RIPE-NCC/whois
@@ -498,12 +595,16 @@ www.transsicura.ch
 *transsicura.ch
 All other Web and mobile APPs owned by SBB 
 All other SBB owned IT assets
+staging.api.danalock.com
+Danalock Android
+Danalock IOS
+https://danalock.com/
+https://staging.airbnb.danalock.com/login
+https://api.danalock.com/swagger/index.html
 SimScale API
 SimScale Platform
 SimScale Forum
 SimScale Website
-https://apps.apple.com/cz/app/my%C5%A1koda/id1632202810
-cz.skodaauto.myskoda
 www.socialdeal.nl
 Social Deal IOS APP
 https://partner.socialdeal.nl/
@@ -581,6 +682,33 @@ shop.trouw.nl
 webwinkel.trouw.nl
 www.trouw.nl
 www.trouw.nl/abonnementen
+autodiscover.uzleuven.be
+ecrf.uzleuven.be
+extranet-asa.uzleuven.be
+extranet.uzleuven.be
+liquidfiles.uzleuven.be
+mx1.uzleuven.be
+mx2.uzleuven.be
+pcrstudioruzb.uzleuven.be
+prddsplunkhf.uzleuven.be
+sts.uzleuven.be
+www.uzleuven.be
+193.58.149.121,193.58.149.98,193.58.149.82,193.58.149.101,193.58.149.107,193.58.149.108,193.58.149.111
+wp5-truststroke.uzleuven.be
+cardsonline.azdiest.be
+liquidfilestest.uzleuven.be
+random.uzleuven.be/random/
+teststs.uzleuven.be
+w1.uzleuven.be
+cardsonlinetst.azdiest.be
+*dev.uzleuven.be
+files.uzleuven.be
+kumulus.uzleuven.be
+mijnacc.uzleuven.be
+mirc.uzleuven.be
+prddnighting01.uzleuven.be
+w1.uzleuven.be/random
+ziekenhuisschool.be
 portal.enterprise.uphold.com
 api.portal.enterprise.uphold.com 
 Uphold: Buy BTC, ETH and 360+
@@ -725,6 +853,12 @@ www.moneyback.com.hk
 Moneyback Android
 Moneyback iOS
 mapi.moneyback.com.hk
+hub.vznkul.be/* 
+hub.vznkul.be/services/interhub/InterHubService
+hub.vznkul.be/services/intrahub/IntraHubService
+hubacc.vznkul.be/*
+hubacc.vznkul.be/services/acceptance/interhub/InterHubService
+hubacc.vznkul.be/services/acceptance/intrahub/IntraHubService
 www.intigriti.com
 https://vpn.intigriti.rocks/*
 https://metabase.pwn.intigriti.rocks/
