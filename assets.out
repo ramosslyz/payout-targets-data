@@ -62,6 +62,9 @@
 *.akhwien.at
 *.aleenote.cn
 *.aleenote.com
+*.allegro.cz.allegrosandbox.pl
+*.allegro.pl.allegrosandbox.pl
+*.allegro.sk.allegrosandbox.pl
 *.amazon.ae
 *.amazon.ca
 *.amazon.cl
@@ -1852,7 +1855,6 @@ FindX6
 FindX6Pro
 FindX7
 FindX7Ultra
-Fing desktop
 Finicity - OBB (Open Banking Business Service) 
 Finicity Decisioning
 Finicity- Data Services
@@ -2268,7 +2270,6 @@ Skyscanner iOS app
 Slack Desktop Application
 Smart Contract: Solana - EQYRmLmkE7G7a2WQyojwrXg4SeguypCdnbm3ecncizsd
 Smart Contract: Solana mainnet - xoUSDq85Rjsb6SbUwJyreFgeWQvxdkT7R3c3g7s6p5Y
-Smokescreen Open Source Project
 Social Deal IOS APP
 Sockets
 Software
@@ -2296,7 +2297,6 @@ Streamlabs Desktop Application PC/MAC
 Stripe Apps
 Stripe Atlas
 Stripe Billing
-Stripe CLI
 Stripe Capital
 Stripe Checkout
 Stripe Climate
@@ -2308,12 +2308,12 @@ Stripe Financial Connections
 Stripe Identity
 Stripe Invoicing
 Stripe Issuing
-Stripe Open Source
 Stripe Organizations
 Stripe Payment Links
 Stripe Payments
 Stripe Projects
 Stripe Radar
+Stripe Retained Developer Tools
 Stripe Revenue Recognition
 Stripe SDKs
 Stripe Sigma
@@ -2322,6 +2322,7 @@ Stripe Terminal
 Stripe Treasury
 Stripe fiat-to-crypto onramp
 Stripe for Visual Studio Code
+Stripe-supported Connectors
 Subdomain Takeover
 Subdomain Takeover (SDTO)
 Subdomain takeover
@@ -2807,7 +2808,6 @@ app.drogas.lv
 app.expressmailguard.com
 app.faraday.ai
 app.files.com
-app.fing.com
 app.fizzy.do
 app.frontapp.com
 app.geneva-staging.chat
@@ -8261,7 +8261,6 @@ sems.nba.com
 sendgrid.com
 sensei.pixiv.net
 serverless.twilio.com
-service.fing.com
 service.iciparisxl.nl
 service.kruidvat.be
 service.kruidvat.nl
@@ -8934,7 +8933,6 @@ www.fareharbor.com
 www.fi.dyson.com
 www.figma.com
 www.files.com
-www.fing.com*
 www.fluvius.be   
 www.fondation-vinci.com
 www.forescout.com
