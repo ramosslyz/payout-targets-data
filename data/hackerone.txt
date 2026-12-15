@@ -1135,6 +1135,7 @@ https://ebctest.cybersource.com/boarding/v1/templates
 https://ebctest.cybersource.com/bos
 https://ebctest.cybersource.com/casemanagement
 https://ebctest.cybersource.com/cds/
+https://ebctest.cybersource.com/crm
 https://ebctest.cybersource.com/devicemanagement
 https://ebctest.cybersource.com/dmconfigapi
 https://ebctest.cybersource.com/epcapi
@@ -1291,6 +1292,7 @@ https://github.com/worldcoin/orb-relay-messages
 https://github.com/worldcoin/orb-rustzone
 https://github.com/worldcoin/orb-secure-element
 https://github.com/worldcoin/orb-software
+https://github.com/worldfnd/provekit
 https://play.google.com/store/apps/details?id=com.worldcoin
 toolsforhumanity.com
 world.org
@@ -1762,6 +1764,7 @@ trade.ripio.com
 Tier 1
 Tier 2
 com.deribit
+drb-projects.com
 insights.deribit.com
 pb.deribit.com
 test.deribit.com
@@ -2554,22 +2557,6 @@ prow.k8s.io
 com.coinspot.app
 https://www.coinspot.com.au/v2/api
 www.coinspot.com.au
-api-sandbox.gocardless.com
-auth0.gocardless.com
-bankaccountdata.gocardless.com
-connect-sandbox.gocardless.com
-docs.gocardless.com
-gc4x-api-sandbox.gocardless.com
-http://sso-demo.gocardless-staging.io
-https://github.com/gocardless
-https://ob-sandbox.gocardless.io
-manage-sandbox.gocardless.com
-oauth-sandbox.gocardless.com
-ob.gocardless.com
-pay-sandbox.gocardless.com
-payer-details-sandbox.gocardless.com
-www.gocardless.com
-xero-sandbox.gocardless.com
 194.90.151.192/28
 194.90.25.80/29
 194.90.89.165/32
@@ -3552,11 +3539,6 @@ tequila.kiwi.com
 www.kiwi.com
 https://github.com/discourse/discourse
 try.discourse.org
-Enjin Blockchain
-com.enjin.mobile.wallet
-com.enjin.mobile.wallet
-nft.io
-platform.enjin.io
 Nintendo Switch 2 Kernel / ARM® TrustZone®
 Nintendo Switch 2 Security controller known as PSC or Platform Security Controller (any component) / Security controller known as TSEC (bootROM only)
 Nintendo Switch 2 System Processes
@@ -3584,6 +3566,11 @@ www.semrush.com
 com.quora.android
 com.quora.app.mobile
 http://poe.com
+Brave Browser Desktop
+Brave websites
+com.brave.browser
+com.brave.ios.browser
+https://github.com/brave/*, https://github.com/brave-intl/*
 Burp Collaborator
 Burp Suite DAST
 Burp Suite Pro/Community

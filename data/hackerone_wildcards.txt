@@ -270,10 +270,6 @@ GenAI Apps under *.amazon.*
 *.a.exodus.io
 *.exodus.com
 *.exodus.io
-*.gocardless-cicd.io
-*.gocardless-lab.io
-*.gocardless.dev
-*.gocardless.io,*.gocardless-banking.io
 *.airstar-finance.com
 *.airstar.com
 *.airstarfinance.net
@@ -573,7 +569,6 @@ www.paypal-*.com
 *.lystit.com
 *.kiwi.com
 *.skypicker.com
-*.enjinusercontent.com
 *.berush.com
 *.prowly.com
 *.semrush.com

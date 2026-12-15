@@ -107,6 +107,8 @@
 *.apigatewayc.marriott.com
 *.apigwc.marriott.com
 *.app.asana.com
+*.app.personio-dev.com
+*.app.personio.com
 *.appmiral.com
 *.arc.io
 *.arlo.com (subdomains impacting production customer-facing services)
@@ -211,7 +213,6 @@
 *.cloud.vimeo.com
 *.cloudflare.com
 *.cloudflarepartners.com
-*.cloudways.com
 *.clovesoftware-dev.com
 *.clovesoftware.com
 *.cm.com
@@ -240,6 +241,8 @@
 *.dancecentral.com
 *.das.eu
 *.dash.ai
+*.data.api.platform.here.com
+*.datacamp.com
 *.dbt.com
 *.dbtlabs.com
 *.dcfgateway.marriott.com
@@ -259,7 +262,6 @@
 *.devicelock.com
 *.dflow.net
 *.dibz.co.uk
-*.digitalocean.com
 *.directverify.in
 *.district.in
 *.dns.eu
@@ -316,7 +318,6 @@
 *.emakina.nl 
 *.emakina.us
 *.employer.seek.com
-*.enjinusercontent.com
 *.enspotify.com
 *.eops.nl
 *.epam.com
@@ -378,10 +379,6 @@
 *.gitlab.org
 *.gitlap.com
 *.global-liquidity.gs.com
-*.gocardless-cicd.io
-*.gocardless-lab.io
-*.gocardless.dev
-*.gocardless.io,*.gocardless-banking.io
 *.goldman.com
 *.goldmanpfm.com
 *.goldmansachs.com
@@ -421,6 +418,8 @@
 *.hellofax.com
 *.hellosign.com
 *.helloworks.com
+*.here.com
+*.hereapi.com
 *.hey.bild.de
 *.hey.com
 *.hhc247.org
@@ -575,6 +574,7 @@
 *.mercadopago.com.mx
 *.mercadopago.com.pe
 *.mercadopago.com.uy
+*.metrics.platform.here.com
 *.metronome.com
 *.mevo.com
 *.mgbcareconnect.org
@@ -678,6 +678,7 @@
 *.operationstechnology.io
 *.opr.news
 *.opsgenie.com
+*.optimuscards.com
 *.optus.com.au
 *.origindigital-pac.com.au
 *.osite99.com
@@ -703,6 +704,10 @@
 *.paypalcorp.com
 *.pci.shopifyinc.com
 *.pennmedicine.connect-visit.com
+*.personio-internal.de
+*.personio.de
+*.personio.tools
+*.personiowhistleblowing.com
 *.petbook-magazine.com/
 *.petbook.de
 *.piaservers.com
@@ -711,6 +716,7 @@
 *.pipopay.com
 *.plannthat.com
 *.platacard.mx
+*.platform.here.com
 *.platformservices.io
 *.playstation.com
 *.playstation.net
@@ -791,6 +797,7 @@
 *.rocketleague.com
 *.rockstargames.com
 *.romwe.com
+*.router.hereapi.com
 *.rtbscale.com
 *.runnr.in
 *.s-cloud.net
@@ -807,6 +814,7 @@
 *.sbgtest.net
 *.sc-core.net
 *.sc-corp.net
+*.scbe.api.here.com
 *.scopely.com
 *.scopely.io
 *.sec-tunnel.com
@@ -887,6 +895,7 @@
 *.stripchat.com
 *.stripe.com
 *.stylebook.de
+*.subp-router.hereapi.com
 *.super.xyz
 *.superbet.com
 *.superbet.gr
@@ -925,6 +934,7 @@
 *.tomorrowland.com
 *.tools.thefork.tech
 *.toolsforhumanity.com
+*.topperpay.com
 *.tospotify.com
 *.trac.wordpress.org, *.svn.wordpress.org, *.git.wordpress.org
 *.trainpal.com,*.mytrainpal.com
@@ -963,6 +973,7 @@
 *.unreal-agents.jitsi.net
 *.unrealengine.com
 *.unrealtournament.com
+*.uphold.com
 *.uscc.com
 *.uscc.net
 *.uscellular.com
@@ -1198,7 +1209,6 @@
 1641486558
 1659883691
 167.187.0.0/16
-169.254.169.254
 172.24.250.128
 172.26.2.133
 172.26.39.9
@@ -1580,6 +1590,7 @@ All internet facing Sky Italy assets
 All internet facing Sky UK/ROI assets
 All other SBB owned IT assets
 All other Web and mobile APPs owned by SBB 
+All other related services owned by HERE
 All the Blockchain Infrastructure
 Amazon Subsidiaries (Please only actively test explicitly stated scope)
 AmpliFi
@@ -1667,6 +1678,8 @@ Box Drive
 Box Tools
 Braintree SDK
 Brand Sites
+Brave Browser Desktop
+Brave websites
 Broken Link
 Browser Isolation
 BuddyPress Core
@@ -1814,7 +1827,6 @@ EdgeMAX
 Elastic Credentials
 Elvenar
 Email Protection Gateway (EPG)
-Enjin Blockchain
 Eno® Browser Extension
 Enterprise Audio/Video
 Enterprise Edition Products and Tools
@@ -1914,6 +1926,8 @@ Grok Bot Desktop
 Grok Build Desktop
 Gutenberg
 H5G/Agency
+HERE WeGo Android
+HERE WeGo iOS
 HEY.app
 HEY.exe
 HYPR Workforce Access.app
@@ -2014,6 +2028,8 @@ LaunchDarkly Open Source SDKs
 Leaked Credentials and Secrets (Canva Employee/Contractor)
 Leaked Credentials and Secrets (Canva User)
 Leaked Employee API Keys
+Leaked Service Credentials
+Leaked/Compromised Employee Credentials
 Leaked/Сompromised Employee accounts
 Lens Studio
 Liberty 5 Pro Max D1204
@@ -2161,6 +2177,7 @@ Other Logitech Hardware/IoT
 Other Semrush Related Asset
 Other Spotify websites
 Other assets
+Other assets owned by Personio
 Other github.com/wordpress repos
 Other non-production infrastructure
 Other related e-commerce services
@@ -2384,6 +2401,8 @@ UniFi Wireless Access Points
 UniFi-Play
 University Platform
 UnrealEditorFortnite-Win64-Shipping.exe
+Uphold: Buy BTC, ETH and 300+
+Uphold: Buy BTC, ETH and 360+
 Upwork - Android Application
 Upwork - Marketplace Portal
 Upwork - Messages
@@ -2484,8 +2503,10 @@ access-sandbox.remitly.com
 access.remitly.com
 accommodations.booking.com
 account.acronis.com
+account.api.here.com
 account.booking.com
 account.box.com
+account.here.com
 account.krisp.ai
 account.ui.com
 accountinfodirect-snd.earlywarning.com
@@ -2573,7 +2594,6 @@ am.monespacesante.fr
 am.preprod.monespacesante.fr
 amazon.speech.sim
 amazonpayinsurance.in
-amd.digitalocean.com
 amp-nba-dev.nba.com
 amp-nba-stage.nba.com
 amp-nba.nba.com
@@ -2601,7 +2621,8 @@ api-gw-scf.sa.apse1.aws.indriverapp.com
 api-js.datadome.co
 api-partner.spotify.com
 api-polygon-tokens.polygon.technology/
-api-sandbox.gocardless.com
+api-sandbox.uphold.com
+api-sandbox.uphold.com/graphql
 api-staging.airtable.com
 api-uat-bugbounty.nonprod.syfe.com
 api.23andme.com
@@ -2619,7 +2640,6 @@ api.box.com
 api.chainabuse-staging.com
 api.circle.com
 api.cloudflare.com
-api.cloudways.com
 api.cm.com
 api.cmtelecom.com
 api.coinmarketcap.com
@@ -2632,7 +2652,6 @@ api.developer.monespacesante.fr
 api.dicey.com
 api.digital.delen.be 
 api.digital.delen.lu 
-api.digitalocean.com
 api.direct.playstation.com
 api.dmp.gouv.fr
 api.doppler.com
@@ -2706,6 +2725,7 @@ api.mergify.com
 api.monespacesante.fr
 api.moonpay.com
 api.moonx-dev.com
+api.naksha.here.com
 api.nba.com
 api.neon.opera.com/neon/pub
 api.neon.opera.com/neon/store
@@ -2714,7 +2734,10 @@ api.omise.co
 api.ort-one-pingone.com
 api.ovh.com
 api.paybox.sh
+api.personio-dev.com
+api.personio.com
 api.pns.hk
+api.portal.enterprise.uphold.com 
 api.portofantwerp.com
 api.portofantwerpbruges.com
 api.posti.fi
@@ -2734,6 +2757,7 @@ api.remitly.io
 api.robinhood.com
 api.row.pro
 api.ryadom.kz
+api.sandbox.topperpay.com
 api.savers.co.uk
 api.segment.io
 api.segmentapis.com
@@ -2790,6 +2814,9 @@ app.aikido.dev
 app.basecamp.com
 app.box.com
 app.circle.com
+app.datacamp.com/certification
+app.datacamp.com/groups
+app.datacamp.com/learn
 app.delen.be 
 app.delen.ch 
 app.delen.lu 
@@ -2832,6 +2859,7 @@ app.paybox.sh
 app.pharmacy.superdrug.com
 app.pullrequest.com
 app.rewire.to
+app.sandbox.topperpay.com
 app.savers.co.uk
 app.segment.com
 app.sendgrid.com
@@ -2875,6 +2903,9 @@ arrive-server.shopifycloud.com
 arsentomsky.indrive.com
 as.coupang.com
 askpeopleteam.visa.com
+assessment-api.datacamp.com
+assessment-v2.datacamp.com 
+assessment.datacamp.com
 assets.airbnb.com
 assets.hyatt.com
 assets.koho.ca
@@ -2915,7 +2946,6 @@ auth.privy.io
 auth.remitly.com
 auth.skypicker.com
 auth0.com	
-auth0.gocardless.com
 auth0.net
 authentication.clearme.com
 authentication.wolt.com
@@ -2940,7 +2970,6 @@ balance-api-front.eu-east-1.indriverapp.com
 balance-api.eu-east-1.indriverapp.com
 ballistic.com
 ballistic.com.br
-bankaccountdata.gocardless.com
 basecamp-setup.exe
 basecamp.rivian.com
 bbPress Core
@@ -3070,6 +3099,7 @@ campaign.theperfumeshop.com
 campaign.trekpleister.nl
 campaign.watsons.com.tr
 campaigns.theperfumeshop.com
+campus.datacamp.com
 cancellation.prod.ps.welt.de
 canton-dev.gleague.nba.com
 canton-qa.gleague.nba.com
@@ -3184,7 +3214,6 @@ client-api.arkoselabs.com
 client.dev
 clients.boursobank.com
 cloud.app.box.com
-cloud.digitalocean.com
 cloud.forescout.com
 cloud8.8x8.com
 cloudflareworkers.com
@@ -3294,6 +3323,8 @@ com.boozt
 com.boozt.app
 com.boozt.booztlet
 com.booztlet
+com.brave.browser
+com.brave.ios.browser
 com.bumble.app
 com.bumblebff.app
 com.bykea.pk
@@ -3314,6 +3345,7 @@ com.compass.compass
 com.corporatetools.phoneservice
 com.creditkarma.mobile
 com.creditkarma.mobile.international
+com.datacamp
 com.dd.doordash
 com.deribit
 com.dolap.android
@@ -3322,7 +3354,6 @@ com.dropbox.dash
 com.dyson.mobile.android
 com.eero.android
 com.einnovation.temu
-com.enjin.mobile.wallet
 com.evernote
 com.exness.android.pa
 com.fanduel.android.self
@@ -3590,7 +3621,6 @@ config.cic-bug-bounty.auth0app.com
 configure.bmw.de
 configure.mini.de
 confluence.hyattdev.com
-connect-sandbox.gocardless.com
 connect.8x8.com
 connect.posti.fi
 connect.secure.wellsfargo.com
@@ -3667,7 +3697,6 @@ crm.nextcloud.com
 cruises.priceline.com
 cs.money
 csmessenger.coupang.com
-css-tricks.com
 ct-frontend.corporatetools.com
 ct-reports.corporatetools.com
 ct.deriv.com
@@ -3791,7 +3820,6 @@ developer.unico.io
 developer.valvesoftware.com
 developer.visa.com
 developer.worldcoin.org
-developers.cloudways.com
 developers.pismo.io
 developers.reddit.com
 developers.tiktok.com
@@ -3808,10 +3836,6 @@ digili.s-cloud.fi
 digital.kruidvat.be
 digital.kruidvat.nl
 digital.welt.de
-digitaloceanmirrors.com
-digitaloceanpartners.com
-digitaloceanstatus.com
-digitaloceantest.com
 digitalspecs.portofantwerpbruges.com
 digitalwallets.corporatetools.com
 dipswitch.corporatetools.com
@@ -3823,16 +3847,17 @@ dk.royalarena.app
 dl.boxcloud.com
 dns0.optus.net.au
 dns1.optus.net.au
-do.co
 doaction.org
 docs-userapi.epik.com
 docs.anthropic.com
 docs.gitlab.com
-docs.gocardless.com
 docs.launchdarkly.com
 docs.nextcloud.com
+docs.optimuscards.com
 docs.redoxengine.com
 docs.superhuman.com
+docs.topperpay.com
+docs.uphold.com
 docsend.com
 docuflow.stg.inspectorio.com
 doordash.DoorDashConsumer
@@ -3842,6 +3867,7 @@ download.nextcloud.com
 downloads-global.3cx.com
 downloads.varonis.com
 dr-gw-cf.euce1.indriverapp.com
+drb-projects.com
 dream-dev.wnba.com
 dream-qa.wnba.com
 dream-qa2.wnba.com
@@ -4044,7 +4070,6 @@ gateway.skyscanner.net/*
 gateway.superhuman.com
 gatoradetrainingcenter.nba.com
 gc.watsons.com.tr
-gc4x-api-sandbox.gocardless.com
 geneva-staging.chat
 geofilters.snapchat.com
 getorigen.com
@@ -4060,6 +4085,7 @@ github.com/binary-com
 github.com/deriv-com
 github.com/kubernetes-csi
 github.com/kubernetes-retired
+github.com/uphold/*
 gitlab.com
 gldatacenter.nba.com
 gleague-dev.nba.com
@@ -4087,6 +4113,7 @@ grae.nba.com
 grandrapids-dev.gleague.nba.com
 grandrapids-qa.gleague.nba.com
 grandrapids.gleague.nba.com
+graphql.sandbox.topperpay.com/graphql
 gravatar.com
 green.nba.com
 greensboro-dev.gleague.nba.com
@@ -4104,14 +4131,12 @@ gvt-cf.euce1.indriverapp.com
 gvt-scf.euce1.indriverapp.com
 hackathon-photos-us-east-2.hackerone-user-content.com
 hackathon-photos.hackerone-user-content.com
-hackathon-tracker.digitalocean.com
 hackerone-ext-content.com
 hackerone-us-west-2-production-attachments.s3.us-west-2.amazonaws.com
 hackerone-user-content.com
 hackerone.com
 hackerone.live
 hackers_chosendomain.larksuite.com
-hacktoberfest.com
 harmonixmusic.com
 hc2services.com
 hc2tooling.com
@@ -4219,7 +4244,6 @@ http://play.google.com/store/apps/details?id=fr.doctolib.www
 http://poe.com
 http://secure-iphone-xml.booking.com/json/
 http://socialdeal.nl/inspirations/bluemonday/
-http://sso-demo.gocardless-staging.io
 http://t.me/wallet
 http://t.me/walt
 http://testnet.bybit.eu
@@ -4316,6 +4340,12 @@ https://api.datadome.co
 https://api.dbs.kape.com
 https://api.dts.kape.com
 https://api.enc.kape.com
+https://api.enterprise.sandbox.uphold.com/core
+https://api.enterprise.sandbox.uphold.com/kyc-connector
+https://api.enterprise.sandbox.uphold.com/market-pulse
+https://api.enterprise.sandbox.uphold.com/topper
+https://api.enterprise.sandbox.uphold.com/trading
+https://api.enterprise.sandbox.uphold.com/widgets
 https://api.expressvpn.com
 https://api.fishbowlapp.com/*
 https://api.fstr.rocks
@@ -4429,6 +4459,7 @@ https://apps.apple.com/app/thefork-restaurants-bookings/id424850908
 https://apps.apple.com/at/app/mediamarkt-%C3%B6sterreich/id583300669
 https://apps.apple.com/at/developer/stadt-wien/id858505368
 https://apps.apple.com/au/app/certsy/id1617796159
+https://apps.apple.com/au/app/datacamp-learn-data-science/id1263413087
 https://apps.apple.com/au/app/jora-jobs-job-search-work/id917565665
 https://apps.apple.com/au/app/monash-bsafe/id1462241951
 https://apps.apple.com/au/app/my-optus/id503716230
@@ -4723,6 +4754,7 @@ https://communities.epicgames.com
 https://community.etsy.com
 https://community.exoscale.com/
 https://community.oppo.com/
+https://community.personio.com
 https://communityin.oppo.com/
 https://company.vinted.com
 https://compulsoryunits.monash.edu/
@@ -4843,6 +4875,7 @@ https://ebctest.cybersource.com/boarding/v1/templates
 https://ebctest.cybersource.com/bos
 https://ebctest.cybersource.com/casemanagement
 https://ebctest.cybersource.com/cds/
+https://ebctest.cybersource.com/crm
 https://ebctest.cybersource.com/devicemanagement
 https://ebctest.cybersource.com/dmconfigapi
 https://ebctest.cybersource.com/epcapi
@@ -4996,6 +5029,7 @@ https://github.com/basecamp/once-campfire
 https://github.com/basecamp/trix
 https://github.com/basecamp/writebook
 https://github.com/better-auth/better-auth
+https://github.com/brave/*, https://github.com/brave-intl/*
 https://github.com/buildonspark/spark
 https://github.com/circlefin/aptos-cctp
 https://github.com/circlefin/arc-node
@@ -5030,10 +5064,6 @@ https://github.com/coinbase/*
 https://github.com/coinbase/cb-mpc
 https://github.com/coinbase/cb-mpc-go
 https://github.com/databricks/*
-https://github.com/digitalocean/do-agent
-https://github.com/digitalocean/doctl
-https://github.com/digitalocean/droplet-agent
-https://github.com/digitalocean/terraform-provider-digitalocean
 https://github.com/discourse/discourse
 https://github.com/electroneum/electroneum-sc/
 https://github.com/electroneum/electroneum/
@@ -5043,7 +5073,6 @@ https://github.com/fireblocks/mpc-lib
 https://github.com/freedomofpress/securedrop
 https://github.com/freedomofpress/securedrop-client
 https://github.com/freedomofpress/securedrop-workstation
-https://github.com/gocardless
 https://github.com/immutable/ts-immutable-sdk/tree/main/packages/passport/
 https://github.com/innocraft/
 https://github.com/jitsi
@@ -5193,6 +5222,7 @@ https://github.com/worldcoin/orb-relay-messages
 https://github.com/worldcoin/orb-rustzone
 https://github.com/worldcoin/orb-secure-element
 https://github.com/worldcoin/orb-software
+https://github.com/worldfnd/provekit
 https://gitlab.com/gitlab-org/gitaly
 https://gitlab.com/gitlab-org/gitlab
 https://gitlab.com/gitlab-org/gitlab-pages
@@ -5227,6 +5257,7 @@ https://hr.neogov.com
 https://hr.prosus.com/
 https://hu.harmanaudio.com
 https://hub.immutable.com/
+https://hug.personio.com
 https://hytale.com/
 https://hytale.dev/
 https://ibconnect.internetbrands.com
@@ -6149,7 +6180,6 @@ https://nvio.mx/
 https://nvoice.usaa.com/
 https://nw.ring.com/*
 https://oauth.ring.com/*
-https://ob-sandbox.gocardless.io
 https://octopus.com
 https://octopus.com/downloads
 https://odesli.co
@@ -6483,6 +6513,7 @@ https://screenplayer.20min.ch
 https://sdk-h1.unico.io/createprocess
 https://se.harmanaudio.com
 https://search-api.bookbeat.com
+https://sec-test-<intigriti handle>-<nn>.personio.de
 https://secumails.gesundheitsverbund.at
 https://secure-iphone-xml.booking.com/json/
 https://secure-signals-client-side-integ.uidapi.com/
@@ -6984,6 +7015,8 @@ https://www.pacsun.me/
 https://www.paddle.com
 https://www.partycasino.com
 https://www.partypoker.com
+https://www.personio.com/free-trial/
+https://www.personio.de/kostenlos-testen/
 https://www.pexels.com/
 https://www.pinelabs.ae
 https://www.pinelabs.com
@@ -7210,7 +7243,6 @@ indiaontrack.nba.com
 indicative-pricing.taxi.booking.com
 indrive.com
 industry-insights-api.corporatetools.com
-inference.do-ai.run
 influencers.tw.coupang.com
 infomaniak.events
 ingest.clairvoyance.indrive.tech
@@ -7224,6 +7256,7 @@ insights.twilio.com
 insuritly.com
 intelligence.twilio.com
 intensedebate.com
+interactive.data.api.platform.here.com
 intercity.indrive.com
 internal-api-drive-stream.larksuite.com
 internal-api-lark-api.larksuite.com
@@ -7348,6 +7381,7 @@ liquidfiles.nexuzhealth.com
 liquidfiles.uzleuven.be
 liquidfilestest.uzleuven.be
 lirportal.ripe.net
+listing.here.com
 lists.nextcloud.com
 live-backstage.tiktok.com
 live-service.whatnot.com
@@ -7440,7 +7474,6 @@ maine-qa.gleague.nba.com
 maine.gleague.nba.com
 maintenance.logitech.com
 manage-dev.nba.com
-manage-sandbox.gocardless.com
 manage-teams-dev.nba.com
 manage-teams-qa.nba.com
 manage-teams-uat.nba.com
@@ -7454,10 +7487,10 @@ manager.infomaniak.com/v3/*
 mangerbouger.fr
 map.8x8.com
 map.snapchat.com
+mapcreator.here.com
 mapi.moneyback.com.hk
 mark8.syfe.com
 marketing.fareharbor.com
-marketplace.digitalocean.com
 marketplace.gamemaker.io
 marketplace.tw.coupangcorp.com
 marketplace.twilio.com
@@ -7595,6 +7628,7 @@ mobile.s-pankki.fi
 mobileapi.lystit.com
 mobileapp.hyatt.com
 mobilevikings.be
+mobilitygraph.hereapi.com
 mod.reddit.com
 modefestival.com
 moments.marriottbonvoy.com
@@ -7763,7 +7797,6 @@ nextcloud/workflow_script
 nextshipping.posti.fi
 nf-cf.latam-mx.usea1.aws.indriverapp.com
 nf-of-cf.euce1.indriverapp.com
-nft.io
 nha-cf.euce1.indriverapp.com
 nha-gw-cf.euce1.indriverapp.com
 nha-gw-scf.euce1.indriverapp.com
@@ -7797,10 +7830,8 @@ numbers.twilio.com
 nummus.robinhood.com
 nvJitLink APIs
 nycbasketball.nba.com
-oauth-sandbox.gocardless.com
 oauth.deriv.com
 oauth.twilio.com
-ob.gocardless.com
 obs-sensors.iris.acceptance.forescoutcloud.net
 obs-sensors.iris.production.forescoutcloud.net
 ocijlbex1prd.marriott.com
@@ -7862,7 +7893,6 @@ pa-gw-scf.sa.apse1.aws.indriverapp.com
 pages.coupang.com
 pages.indriverapp.com
 pages.tw.coupang.com
-paperspace.com
 parse.ly
 partner-webhook.remitly.io
 partner.logitech.com
@@ -7883,7 +7913,6 @@ pastela.app
 pata.wnba.com
 patientgpt.pennmedicine.k-test.connect-visit.com
 pay-admin.exodus.io
-pay-sandbox.gocardless.com
 pay.8x8.com
 pay.coupang.com
 pay.exodus.io
@@ -7892,7 +7921,6 @@ pay.tokopediax.com
 pay.tw.coupang.com
 pay.wallet.tg
 paybridge.booking.com
-payer-details-sandbox.gocardless.com
 payment.backend-capital.com
 payment.coupang.com
 payment.coupangpay.com
@@ -7930,8 +7958,6 @@ plannerrequest.hyatt.com
 plata.co
 platform.8x8.com
 platform.8x8pilot.com
-platform.cloudways.com
-platform.enjin.io
 platform.remix.com
 platform.segmentapis.com
 play.google.com/store/apps/details?id=com.crowdstrike.falconmobile
@@ -7953,6 +7979,7 @@ politico.eu
 portal-api.coinmarketcap.com
 portal.23andme.com
 portal.arkoselabs.com
+portal.enterprise.uphold.com
 portal.myconnect.com.au
 portal.myconnect.com.au/new-connection
 portal.nextcloud.com
@@ -7974,6 +8001,7 @@ ppw.euce1.indriverapp.com
 pr-dev.nba.com
 pr-qa.nba.com
 pr.nba.com
+practice.datacamp.com
 prd-ring-web-us.prd.rings.solutions
 prd.iat.it.xvservice.net
 prddnighting01.uzleuven.be
@@ -8017,6 +8045,8 @@ profile-photos.hackerone-user-content.com
 profile.playstation.com
 profile.segment.com
 profiler.corporatetools.com
+profiles-api.datacamp.com
+projects.datacamp.com
 projects.nextcloud.com
 promo.tw.coupang.com
 prow.k8s.io
@@ -8091,6 +8121,7 @@ registeredagentsinc.com
 registrar.epik.com
 registre.notebleue.pro
 registry.gitlab.com
+registry.service.api.platform.here.com
 rei.com
 relay.playcanvas.com
 releasor.payworks.com/
@@ -8220,6 +8251,7 @@ scp.watsons.com.tr
 scpapi.watsons.com.tr
 scripts.developersites.com.au
 scrutiny.swiftfinancial.com
+search.hereapi.com
 secure-dfadmin.deriv.com
 secure-supply-xml.booking.com
 secure.booking.com
@@ -8273,12 +8305,10 @@ shop.coupang.com
 shop.coupangpay.com
 shop.dyson.co.za
 shop.dyson.tw
-shop.humo.be
 shop.infomaniak.com
 shop.judge.me
 shop.parool.nl
 shop.tiktok.com
-shop.trouw.nl
 shop.tw.coupang.com
 shop.whoop.com
 shop.wyndhamvacationownership.trisept.travel
@@ -8547,6 +8577,7 @@ trade.ripio.com
 tradingboard.boursobank.com
 training.ui.com
 transact.playstation.com
+transit.hereapi.com
 translate.badoo.com
 travel.crypto.com
 travelagents.marriott.com/
@@ -8577,6 +8608,7 @@ txf-cf.cis.euce1.aws.indriverapp.com
 txm-gw-cf.cis.euce1.aws.indriverapp.com
 uat-bugbounty.nonprod.syfe.com
 uat.marriott.com
+uatcms.optimuscards.com
 uber.com
 uber.marriott.com
 uc.8x8pilot.com
@@ -8584,7 +8616,6 @@ ui-assets.cloud.databricks.com
 uisp.com
 uk.forescout.cloud
 unifi.ui.com
-unified.cloudways.com
 university.marriott.com
 unreal-agents.8x8pilot.com
 updates.forescout.com
@@ -8629,6 +8660,7 @@ vault.omise.co
 vault2.faraday.ai
 vcc-*.8x8.com
 vcc-ce.8x8.com
+vector.hereapi.com
 vector.prd.iat.it.xvservice.net
 vercel.app
 vercel.com
@@ -8686,6 +8718,7 @@ vwcm.visa.com
 vœux.vinci.com
 w1.uzleuven.be
 w1.uzleuven.be/random
+wallet-sandbox.uphold.com
 wallet.tg
 walletbot.me
 wallets.api.playstation.com
@@ -8725,8 +8758,6 @@ webhooks.booking.com
 weblog.coupang.com
 webtask.run
 webtoolbox.notebleue.pro
-webwinkel.parool.nl
-webwinkel.trouw.nl
 wechat.api.marriott.com
 welcome.infomaniak.com
 welt.de
@@ -8836,7 +8867,6 @@ www.cheapcaribbean.com
 www.cheapflights.com
 www.checkfelix.com
 www.clearme.com
-www.cloudways.com
 www.cm.com
 www.coinspot.com.au
 www.compass.com
@@ -8849,12 +8879,13 @@ www.creditkarma.ca
 www.crowdstrike.com
 www.crowdstrike.org
 www.cybersource.com
+www.datacamp.com
+www.datacamp.com/datalab
 www.ddfcontent.com
 www.delen.bank
 www.delen.be/en 
 www.demorgen.be
 www.demorgen.be/abonnementen
-www.digitalocean.com
 www.doctolib.(fr|de|it)
 www.dolap.com
 www.doordash.com
@@ -8921,7 +8952,6 @@ www.geneva-staging.chat
 www.geneva-staging.com
 www.getaroom.com
 www.giving.marriott.com
-www.gocardless.com
 www.goodrx.com
 www.gr.dyson.com
 www.greenhouse.io
@@ -9001,6 +9031,7 @@ www.onlineaccount.net
 www.onsexprime.fr
 www.onthewaterfrontfestival.com
 www.opn.ooo
+www.optimuscards.com
 www.ovh.com
 www.pangleglobal.com
 www.parool.nl
@@ -9060,6 +9091,7 @@ www.tgoyemek.com
 www.theperfumeshop.com
 www.tink.com
 www.tomorrowland.com
+www.topperpay.com
 www.torfs.be
 www.torfs.nl
 www.tradepmr.com
@@ -9080,6 +9112,7 @@ www.tw.coupang.com
 www.udemy.com
 www.ultimateears.com
 www.universalorlandovacations.com
+www.uphold.com
 www.upwork.com/api 
 www.urbanclap.com
 www.urbancompany.com
@@ -9200,9 +9233,9 @@ x.ai
 x.com
 x.razorpay.com
 xadsacademy.com
-xero-sandbox.gocardless.com
 xlence.iciparisxl.nl
 xtramile.grabpay.com
+xyz.api.here.com
 yelptop100.com
 yhteystietoni.posti.fi
 you.23andme.com
