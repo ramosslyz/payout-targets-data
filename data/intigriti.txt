@@ -117,9 +117,30 @@ https://portal.exoscale.com/
  https://api-*exoscale.com/v2
 https://www.exoscale.com/
 https://community.exoscale.com/
+service.fing.com
+app.fing.com
+Fing desktop
+www.fing.com*
 https://over.fluvius.be
 www.fluvius.be   
 www-a.fluvius.be  
+HERE WeGo iOS
+HERE WeGo Android
+registry.service.api.platform.here.com
+search.hereapi.com
+transit.hereapi.com
+vector.hereapi.com
+mobilitygraph.hereapi.com
+account.api.here.com
+account.here.com
+listing.here.com
+mapcreator.here.com
+xyz.api.here.com
+api.naksha.here.com
+interactive.data.api.platform.here.com
+Leaked/Compromised Employee Credentials
+Leaked Service Credentials
+All other related services owned by HERE
 hln.be/inloggen
 hln.be/login
 hln.be/registreren
@@ -130,6 +151,13 @@ myaccount.parool.nl
 shop.parool.nl
 www.parool.nl
 www.parool.nl/abonnementen
+hpanel.hostinger.com
+builder.hostinger.com
+ecommerce.hostinger.com
+payments.hostinger.com
+reach.hostinger.com
+ai-builder.hostinger.com
+mail.hostinger.com
 https://www.kuleuven.be/sapredir/huisvesting
 humo.be/registreren
 myaccount.humo.be
@@ -422,6 +450,10 @@ idp-url.nexuzhealth.be
 media.nexuzhealth.be/patient/ 
 https://associatie.kuleuven.be/inschrijvingen/oli_login_50000050
 https://webwsp.aps.kuleuven.be/sap/bc/ui5_ui5/sap/zc_oi_appl/
+https://auth2.pdq.com/
+https://library.pdq.com/
+https://portal.pdq.com/
+https://app.pdq.com/
 api.personio-dev.com
 api.personio.com
 https://hug.personio.com
@@ -671,33 +703,6 @@ iOS SDK
 React Native SDK
 Web SDK
 Rust SDK
-autodiscover.uzleuven.be
-ecrf.uzleuven.be
-extranet-asa.uzleuven.be
-extranet.uzleuven.be
-liquidfiles.uzleuven.be
-mx1.uzleuven.be
-mx2.uzleuven.be
-pcrstudioruzb.uzleuven.be
-prddsplunkhf.uzleuven.be
-sts.uzleuven.be
-www.uzleuven.be
-193.58.149.121,193.58.149.98,193.58.149.82,193.58.149.101,193.58.149.107,193.58.149.108,193.58.149.111
-wp5-truststroke.uzleuven.be
-cardsonline.azdiest.be
-liquidfilestest.uzleuven.be
-random.uzleuven.be/random/
-teststs.uzleuven.be
-w1.uzleuven.be
-cardsonlinetst.azdiest.be
-*dev.uzleuven.be
-files.uzleuven.be
-kumulus.uzleuven.be
-mijnacc.uzleuven.be
-mirc.uzleuven.be
-prddnighting01.uzleuven.be
-w1.uzleuven.be/random
-ziekenhuisschool.be
 portal.enterprise.uphold.com
 api.portal.enterprise.uphold.com 
 Uphold: Buy BTC, ETH and 360+
@@ -735,6 +740,16 @@ Brand Sites
 myaccount.vtm.be
 vtm.be/vtmgo
 vtmgo.be
+https://app.getflywheel.com
+https://getflywheel.com
+https://my.wpengine.com
+https://payments.wpengine.com
+https://wpengine.com
+WP Engine-developed WordPress Plugins and Themes
+https://makeshift.film
+https://studiopress.blog
+https://torquemag.io
+https://velocitize.com
 www.watsons.com.hk
 www10.watsons.com.hk
 Watsons Hong Kong Android

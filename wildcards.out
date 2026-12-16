@@ -1,6 +1,8 @@
  *.rivian.com
 (*.post.ch:80|*.post.ch:443) AND 194.41.128.0/17
 *-api-*.acronis.com
+*. advancedcustomfields.com
+*. bettersearchreplace.com
 *. vfsevisa.id
 *.1debit.com
 *.3lateral.com
@@ -48,6 +50,9 @@
 *.akhwien.at
 *.aleenote.cn
 *.aleenote.com
+*.allegro.cz.allegrosandbox.pl
+*.allegro.pl.allegrosandbox.pl
+*.allegro.sk.allegrosandbox.pl
 *.amazon.ae
 *.amazon.ca
 *.amazon.cl
@@ -206,7 +211,6 @@
 *.coinbase.com
 *.computerbild.de
 *.consumer.worldcoin.org
-*.contactallerg(y|ie).uzleuven.be
 *.corporatetools.com
 *.cp.dyson.com
 *.creditkarma.ca
@@ -224,9 +228,11 @@
 *.dancecentral.com
 *.das.eu
 *.dash.ai
+*.data.api.platform.here.com
 *.dbt.com
 *.dbtlabs.com
 *.dcfgateway.marriott.com
+*.deliciousbrains.com
 *.dell.com/*
 *.delltechnologies.com/* 
 *.demo.bp.mortgagechoice.com.au
@@ -399,6 +405,8 @@
 *.hellofax.com
 *.hellosign.com
 *.helloworks.com
+*.here.com
+*.hereapi.com
 *.hey.bild.de
 *.hey.com
 *.hhc247.org
@@ -435,7 +443,6 @@
 *.iciparisxl.lu
 *.iciparisxl.nl
 *.id.realestate.com.au
-*.ikarem.io
 *.immedia-semi.com/*
 *.in2tel.ie
 *.indeed.net
@@ -496,13 +503,13 @@
 *.kruidvat.be
 *.kruidvat.nl
 *.kruidvatkids.nl
-*.kwsdose.be
 *.labs.8x8.com
 *.landmarkcinemas.com
 *.lemonsqueezy.com
 *.libelle.nl
 *.link.co
 *.linktree-extensions.com
+*.localwp.com
 *.logi.com
 *.logicool.co.jp
 *.logitech-channel-marketing.com
@@ -544,7 +551,6 @@
 *.mediatonic.co.uk
 *.megatix.be  
 *.melonapp.com
-*.meraki.com
 *.mercadolibre.cl
 *.mercadolibre.com
 *.mercadolibre.com.ar
@@ -562,6 +568,7 @@
 *.mercadopago.com.mx
 *.mercadopago.com.pe
 *.mercadopago.com.uy
+*.metrics.platform.here.com
 *.metronome.com
 *.mevo.com
 *.mgbcareconnect.org
@@ -580,7 +587,6 @@
 *.miot-spec.org
 *.mipay.com
 *.mipay.net
-*.mir.uzleuven.be
 *.mitt.vimla.se
 *.mittforetag.telenor.se
 *.miui.cn
@@ -621,7 +627,6 @@
 *.napoleongames.be
 *.napoleongames.ro
 *.napoleonsports.be
-*.network-auth.com
 *.newegg.ca
 *.newegg.com
 *.nextcapital.com
@@ -631,6 +636,7 @@
 *.nflxso.net
 *.nflxvideo.net
 *.nic.eu
+*.nitropack.io
 *.niumba.com
 *.nmfn.com
 *.nml.com
@@ -704,12 +710,12 @@
 *.pipopay.com
 *.plannthat.com
 *.platacard.mx
+*.platform.here.com
 *.platformservices.io
 *.playstation.com
 *.playstation.net
 *.playticorp.com
 *.playtika.com
-*.playuzleuven.be
 *.playwsop.com
 *.pns.hk
 *.points.com
@@ -784,6 +790,7 @@
 *.rocketleague.com
 *.rockstargames.com
 *.romwe.com
+*.router.hereapi.com
 *.rtbscale.com
 *.runnr.in
 *.s-cloud.net
@@ -800,6 +807,7 @@
 *.sbgtest.net
 *.sc-core.net
 *.sc-corp.net
+*.scbe.api.here.com
 *.scopely.com
 *.scopely.io
 *.sec-tunnel.com
@@ -879,7 +887,9 @@
 *.streamlabscharity.com
 *.stripchat.com
 *.stripe.com
+*.studiopress.com
 *.stylebook.de
+*.subp-router.hereapi.com
 *.super.xyz
 *.superbet.com
 *.superbet.gr
@@ -916,7 +926,6 @@
 *.tinderwebstaging.com
 *.tktnew.com
 *.tomorrowland.com
-*.tools.thefork.tech
 *.toolsforhumanity.com
 *.topperpay.com
 *.tospotify.com
@@ -965,7 +974,6 @@
 *.uscc.net
 *.uscellular.com
 *.uvahealthpcod.org
-*.uzleuven.*
 *.vacationhomerentals.com
 *.varonis.com
 *.varonis.io
@@ -1037,6 +1045,8 @@
 *.worldcoin-distributors.com
 *.worldcoin.dev
 *.worldcoin.org
+*.wpengine.io
+*.wpesvc.net
 *.x.ai
 *.x.com
 *.xiangkankeji.cn
@@ -1070,9 +1080,7 @@
 *.zomans.com
 *.zomato.com
 *dev*.arlo.com
-*idp*.uzleuven.be
 *qa*.arlo.com
-*stag*.uzleuven.be
 *test*.bykea.net
 3rd party services hosted at *.sophos.com
 Any associated *.atlassian.com or *.atl-paas.net domain that can be exploited DIRECTLY from the *.atlassian.net instance

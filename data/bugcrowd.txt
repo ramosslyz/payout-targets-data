@@ -13,7 +13,6 @@ https://marketplace.atlassian.com/apps/1225449/intelligent-user-manager-ium-for-
 ██████████████████
 ██████████████████████
 https://marketplace.atlassian.com/apps/1219205/scrumpy-planning-poker-for-jira?hosting=cloud&tab=overview
-https://marketplace.atlassian.com/apps/1219205/scrumpy-planning-poker-for-jira?hosting=cloud&tab=overview
 ████████████████
 ████████████████████
 ███████████████████
@@ -589,15 +588,18 @@ https://catering.chipotle.com
 https://services.chipotle.com
 https://apps.apple.com/us/app/chipotle-fresh-food/id327228455
 https://play.google.com/store/search?q=chipotle+mexican+grill&c=apps
-Cisco Meraki Systems Manager
-Cisco Meraki Dashboard Mobile Application (iOS and Android)
-Cisco Campus Gateways
-Cisco Catalyst 9200L Series Switches (Cloud-Managed)
-Cisco Meraki MX & Z Series Security Appliances (Including vMX)
-Cisco Meraki MS Switches
-Cisco Meraki MR Access Points
-Cisco Meraki MV Smart Cameras
-Cisco Meraki MG Fixed Wireless Access Devices
+████████████
+███████████
+████████████████████████████
+██████████████████
+███████████████████████████████████████████████████████████
+█████████████████████
+████████████████████████████████████████████████████
+██████████████████████████████████████████████████████████████
+████████████████████████
+█████████████████████████████
+█████████████████████████████
+█████████████████████████████████████████████
 https://www.wien.gv.at
 https://www.gesundheitsverbund.at
 https://www.akhwien.at
@@ -1071,6 +1073,10 @@ https://www.remove.bg
 https://www.designify.com
 https://www.kaleido.ai
 https://www.unscreen.com
+https://marketplace.atlassian.com/apps/1215262/k-sso-saml-sso-oauth-kerberos-user-management-for-bamboo?hosting=datacenter&tab=overview
+https://marketplace.atlassian.com/apps/1213019/k-sso-saml-sso-oauth-kerberos-user-management-for-bitbucket?hosting=datacenter
+https://marketplace.atlassian.com/apps/1212126/k-sso-saml-sso-oauth-kerberos-user-management-for-confluence?hosting=datacenter&tab=overview
+https://marketplace.atlassian.com/apps/1211923/k-sso-saml-sso-oauth-kerberos-user-management-for-jira?hosting=datacenter&tab=overview
 https://www.keepersecurity.com/download.html
 https://www.keepersecurity.com/download.html
 https://keepersecurity.com/vault
@@ -2454,22 +2460,23 @@ Any host verified to be owned by Tesla Motors Inc. (domains/IP space/etc.)
 https://play.google.com/store/apps/details?id=com.teslamotors.tesla&hl=en_US&gl=US
 Tesla Energy hardware you own
 Tesla vehicle hardware that you own
-https://manager.thefork.com
-https://apps.apple.com/app/thefork-manager-neo/id1295795281
-https://play.google.com/store/apps/details?id=com.lafourchette.tfm3
-https://widget.thefork.com
-https://api.thefork.io
-https://secure.thefork.com
-https://payment.lafourchette.com
-https://www.theforkmanager.com
-https://www.thefork.com
-https://apps.apple.com/app/thefork-restaurants-bookings/id424850908
-https://play.google.com/store/apps/details?id=com.lafourchette.lafourchette
-https://api.thefork.com
-https://api-ws.thefork.com
-https://m.thefork.com
-https://blog.thefork.com/
-https://www.restaurant-information.com
+████████████████████
+███████████████████████
+███████████████████████████
+██████████████████
+██████████████
+██████████████████
+████████████████████████
+████████████████████
+███████████████████████
+███████████████
+███████████████████
+███████████████████████
+██████████████████████████
+█████████████████████
+█████████████████████████
+████████████████████
+██████████████████████████████
 https://open.sincera.io
 https://desk.thetradedesk.com
 https://api.thetradedesk.com
