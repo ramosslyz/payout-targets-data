@@ -1,7 +1,4 @@
 *.ad.nl
-*.allegro.cz.allegrosandbox.pl
-*.allegro.pl.allegrosandbox.pl
-*.allegro.sk.allegrosandbox.pl
 *.asadcdn.com
 *.hey.bild.de
 *.auth.bild.de
@@ -35,7 +32,6 @@
 *.itcapital.io
 *.dpgmedia.be
 *.dpgmedia.nl
-*.datacamp.com
 *.demorgen.be
 *.volkskrant.nl
 *.docsend.com
@@ -57,14 +53,6 @@
 sos-*.exo.io
 sks-*.exo.io
 *.internal.exoscale.ch
-*.data.api.platform.here.com
-*.metrics.platform.here.com
-*.platform.here.com
-*.router.hereapi.com
-*.subp-router.hereapi.com
-*.hereapi.com
-*.scbe.api.here.com
-*.here.com
 *.hln.be
 *.parool.nl
 *.humo.be
@@ -155,6 +143,9 @@ sks-*.exo.io
 *.mir.uzleuven.be
 *idp*.uzleuven.be
 *stag*.uzleuven.be
+*.topperpay.com
+*.optimuscards.com
+*.uphold.com
 *.vtm.be
 *.vtmgo.be
 *.watsons.com.hk

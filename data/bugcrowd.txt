@@ -13,6 +13,7 @@ https://marketplace.atlassian.com/apps/1225449/intelligent-user-manager-ium-for-
 ██████████████████
 ██████████████████████
 https://marketplace.atlassian.com/apps/1219205/scrumpy-planning-poker-for-jira?hosting=cloud&tab=overview
+https://marketplace.atlassian.com/apps/1219205/scrumpy-planning-poker-for-jira?hosting=cloud&tab=overview
 ████████████████
 ████████████████████
 ███████████████████
@@ -1070,10 +1071,6 @@ https://www.remove.bg
 https://www.designify.com
 https://www.kaleido.ai
 https://www.unscreen.com
-https://marketplace.atlassian.com/apps/1215262/k-sso-saml-sso-oauth-kerberos-user-management-for-bamboo?hosting=datacenter&tab=overview
-https://marketplace.atlassian.com/apps/1213019/k-sso-saml-sso-oauth-kerberos-user-management-for-bitbucket?hosting=datacenter
-https://marketplace.atlassian.com/apps/1212126/k-sso-saml-sso-oauth-kerberos-user-management-for-confluence?hosting=datacenter&tab=overview
-https://marketplace.atlassian.com/apps/1211923/k-sso-saml-sso-oauth-kerberos-user-management-for-jira?hosting=datacenter&tab=overview
 https://www.keepersecurity.com/download.html
 https://www.keepersecurity.com/download.html
 https://keepersecurity.com/vault
@@ -1263,10 +1260,6 @@ http://www.lululemon.co.kr/
 https://www.lululemon.co.nz/
 https://www.lululemon.co.uk/
 https://www.crateandbarrel.me
-https://api-prod.thatconceptstore.com/
-https://apps.apple.com/app/id1503045795
-https://play.google.com/store/apps/details?id=com.maf.thatandroid
-https://thatconceptstore.com
 https://www.cb2.ae/en
 https://www.allsaints.me/
 https://www.lululemon.me
@@ -2734,6 +2727,7 @@ https://ems.it.vinted.com
 https://qnrs.vintedgo.com
 https://aim-marketplace.vinted.com
 https://gemstash-integrations.vintedgo.com
+███████████████
 https://www.vwfs.de
 https://www.vwfs.de/
 https://www.vwfs.pl
