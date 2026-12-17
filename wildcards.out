@@ -391,7 +391,6 @@
 *.gs.com
 *.gs.de
 *.gsam.com
-*.gspublishing.com
 *.gsselect.com
 *.gtld-servers.net (DNS service; DNS related)
 *.hackerone-ext-content.com
@@ -622,9 +621,7 @@
 *.nflxso.net
 *.nflxvideo.net
 *.nic.eu
-*.ninjakiwi.me
 *.niumba.com
-*.nkstatic.com
 *.nmfn.com
 *.nml.com
 *.nnip.com
@@ -757,11 +754,6 @@
 *.reckoproduction.com
 *.reckostaging.com
 *.reclaim.ai
-*.reddit.com
-*.redditblog.com
-*.reddithelp.com
-*.redditinc.com
-*.redditmedia.com
 *.redecor.com
 *.registry.eu
 *.rekap.8x8.com
@@ -844,15 +836,12 @@
 *.slotomania.com
 *.smartcontract.com
 *.smartline.com.au
-*.snooguts.net
 *.sol-data.com
 *.solarcity.com
 *.sonyentertainmentnetwork.com
 *.soundcloud.org
 *.soundon.global
-*.souparea.com
 *.soyoustart.com
-*.spiketrap.io
 *.sportbild.de
 *.sportinglife.com
 *.spotify.com

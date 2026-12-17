@@ -313,13 +313,6 @@ GenAI Apps under *.amazon.*
 *.xunkids.com
 *.youpin.cn
 *.zmifi.com
-*.reddit.com
-*.redditblog.com
-*.reddithelp.com
-*.redditinc.com
-*.redditmedia.com
-*.snooguts.net
-*.spiketrap.io
 *.earlywarning.com
 *.zelle.com
 *.zellepay.com
@@ -509,7 +502,6 @@ www.paypal-*.com
 *.gs.com
 *.gs.de
 *.gsam.com
-*.gspublishing.com
 *.gsselect.com
 *.honestdollar.com
 *.marcus.co.uk
