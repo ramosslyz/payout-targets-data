@@ -637,7 +637,9 @@
 *.nflxso.net
 *.nflxvideo.net
 *.nic.eu
+*.ninjakiwi.me
 *.niumba.com
+*.nkstatic.com
 *.nmfn.com
 *.nml.com
 *.nnip.com
@@ -863,6 +865,7 @@
 *.sonyentertainmentnetwork.com
 *.soundcloud.org
 *.soundon.global
+*.souparea.com
 *.soyoustart.com
 *.spiketrap.io
 *.sportbild.de
@@ -1759,8 +1762,6 @@ Customer Connected Domain
 Customer Portal
 CyberGhost VPN servers
 DRM (Digital Rights Management) System
-Danalock Android
-Danalock IOS
 Data Loss Prevention (DLP)
 Data Protection Program
 Data.lime.bike 
@@ -2554,6 +2555,7 @@ airtable.js SDK (https://www.npmjs.com/package/airtable)
 ak-static-dev.nba.com
 akismet.com
 alert.logitech.com
+alerts.ninjakiwi.com
 alfred.syfe.com
 allstar-dev.nba.com
 alpha.kc.epik.com
@@ -2571,6 +2573,7 @@ amp-nba.nba.com
 amp.reddit.com
 analytics-*.8x8.com
 analytics.krisp.ai
+analytics.ninjakiwi.com
 analytics.pinelabs.com
 anduril.com
 anfcorp.com
@@ -2701,6 +2704,7 @@ api.nba.com
 api.neon.opera.com/neon/pub
 api.neon.opera.com/neon/store
 api.neon.opera.com/pub
+api.ninjakiwi.com
 api.omise.co
 api.ort-one-pingone.com
 api.ovh.com
@@ -2936,6 +2940,7 @@ ballistic.com
 ballistic.com.br
 basecamp-setup.exe
 basecamp.rivian.com
+battles.tv
 bbPress Core
 bc-cf.latam-co.saea1.aws.indriverapp.com
 bc-gw-cf.latam-pe.saea1.aws.indriverapp.com
@@ -3002,6 +3007,7 @@ booking.beachbound.com
 booking.cheapcaribbean.com
 booking.com
 bookingholdings-coe.com
+boomer2.ninjakiwi.com
 boost.vinci.com
 booth.pm
 bpa2.marriott.com
@@ -3658,6 +3664,7 @@ csmessenger.coupang.com
 ct-frontend.corporatetools.com
 ct-reports.corporatetools.com
 ct.deriv.com
+ct.ninjakiwi.com
 ctf.hacker101.com
 ctr.a.exodus.io
 cursor.com
@@ -3714,6 +3721,7 @@ dashboard.razorpay.com
 dashboard.unico.app
 data-map-client-docs.corporatetools.com
 data-test.nba.com
+data.ninjakiwi.com
 databricks.com
 datapod-1-100-druid-ingest.development.forescoutcloud.net
 datapod-1-100-druid-ingest.testing.forescoutcloud.net
@@ -4087,6 +4095,7 @@ gs://faraday-secret
 gs://fdy-production-sdk-uploads
 gt-gw-cf-0.cis.euce1.aws.indriverapp.com
 gt-gw-scf.sa.apse1.aws.indriverapp.com
+guts.ninjakiwi.com
 gvt-cf.euce1.indriverapp.com
 gvt-scf.euce1.indriverapp.com
 hackathon-photos-us-east-2.hackerone-user-content.com
@@ -4298,7 +4307,6 @@ https://api.canva.com
 https://api.classdojo.com
 https://api.cloudinary.com
 https://api.cyberghostvpn.com
-https://api.danalock.com/swagger/index.html
 https://api.datadome.co
 https://api.dbs.kape.com
 https://api.dts.kape.com
@@ -4765,7 +4773,6 @@ https://customerportal.winconnect.com.au/login
 https://customers.us1.fga.dev/
 https://d1.utv.usaa.com
 https://d2.utv.usaa.com
-https://danalock.com/
 https://dash.zoop.com.br/
 https://dashboard-101.moengage.com
 https://dashboard.fga.dev/
@@ -6563,7 +6570,6 @@ https://staff.monash
 https://staging-api.bany.dev/
 https://staging-login.vistarmedia.com
 https://staging-trafficking.vistarmedia.com
-https://staging.airbnb.danalock.com/login
 https://staging.claytonapp.com
 https://staging.claytonapp.com/api
 https://staging.gearset.com/
@@ -7674,6 +7680,8 @@ myanmar.visa.com
 myconnect.com.au
 mynexuz.be
 mynexuzhealth/id1459856321
+mynk-dash.ninjakiwi.com
+mynk.ninjakiwi.com
 myself.coupang.com
 myself.tw.coupang.com
 mystics-dev.wnba.com
@@ -7790,6 +7798,8 @@ nha-cf.euce1.indriverapp.com
 nha-gw-cf.euce1.indriverapp.com
 nha-gw-scf.euce1.indriverapp.com
 niantic.kidswebservices.com
+ninja.kiwi
+ninjakiwi.com
 nl.gamma.app.android
 nl.gamma.verf
 nl.karwei.app.android
@@ -8391,7 +8401,6 @@ stageline-api.corporatetools.com
 stageline.corporatetools.com
 staging-app.bany.dev
 staging.airtable.com
-staging.api.danalock.com
 staging.kidswebservices.com
 staging.magisto.com
 staking-api.polygon.technology
