@@ -11,7 +11,6 @@
  idp-contact.nexuzhealth.be
  login-test.portofantwerpbruges.com/
  mix.monash.edu 
- new CDI-based architecture
 (*.post.ch:80|*.post.ch:443) AND 194.41.128.0/17
 (se|fi|uk).bingo.com
 *-api-*.acronis.com
@@ -1563,7 +1562,6 @@ All Chime Assets
 All In Scope Targets
 All Motorola Devices running Android 13 and above. 
 All Other BitMEX Assets
-All Other NVIDIA Container Toolkit Assets
 All internet facing Sky DACH assets
 All internet facing Sky Italy assets 
 All internet facing Sky UK/ROI assets
@@ -1675,9 +1673,6 @@ COUPANG LIVE CREATOR (AOS)
 COUPANG LIVE CREATOR (IOS)
 COUPANG PLAY (AOS)
 COUPANG PLAY (IOS)
-CUDA Driver APIs
-CUDA Libraries
-CUDA Runtime APIs
 Canva (Android)
 Canva (Chrome Extension)
 Canva (iOS)
@@ -1899,7 +1894,6 @@ HelloFax.com
 HelloSign.com
 Hilton Franchised Properties
 Hilton Third Party Applications - *.hilton.com
-Host GPU visibility or state from containers granted GPU access
 HubSpot Android Mobile App
 HubSpot Sales Office 365 add-in
 HubSpot iOS Mobile App
@@ -2066,9 +2060,6 @@ Munkisrv Open Source Project
 NARZO 80 Lite 4G
 NARZO 80 Pro 5G
 NARZO 80x 5G
-NVCC
-NVIDIA Nsight Developer Tools
-NVRTC library
 Naasapi.optus.com.au
 Narzo 80 lite 5G
 Native: Urban Company smart appliances (smart locks, RO water purifiers, smart ACs)
@@ -2096,7 +2087,6 @@ Notion Desktop App
 Notion Frontend
 Notion Integrations
 Notion MCP
-Nsight Systems
 OKX Android APK
 OKX Wallet Chrome Extension
 OKX Wallet Edge Add-ons
@@ -6732,6 +6722,7 @@ https://www.akhwien.at
 https://www.allsaints.me/
 https://www.amazonpay.in/*
 https://www.arlo.com
+https://www.arrowfilms.com
 https://www.assurancewireless.com
 https://www.atlassian.com/enterprise/data-center/bitbucket
 https://www.atlassian.com/enterprise/data-center/confluence
@@ -6789,6 +6780,7 @@ https://www.coral.co.uk/en/games
 https://www.crateandbarrel.me
 https://www.creditkarma.com/reviews/
 https://www.creditkarma.com/savings
+https://www.cultbeauty.co.uk/
 https://www.currencycloud.com/
 https://www.cyberghostvpn.com/en_US/apps/linux-vpn
 https://www.cyberghostvpn.com/en_US/apps/macos-vpn
@@ -6895,6 +6887,7 @@ https://www.letspaylater.ph
 https://www.lexicon.com
 https://www.li.me/
 https://www.logitech.com/blog
+https://www.lookfantastic.com/
 https://www.loom.com/
 https://www.loom.com/download
 https://www.lululemon.co.jp/
@@ -6911,11 +6904,13 @@ https://www.majidalfuttaimproperties.com/en
 https://www.mallofegypt.com/en
 https://www.mallofoman.net/en
 https://www.malloftheemirates.com/en
+https://www.mankind.co.uk/
 https://www.mastercard.ch/de-ch.html
 https://www.mastercard.ch/fr-ch.html
 https://www.mastercard.com.au/en-au.html
 https://www.mastercard.nl/nl-nl.html
 https://www.mastercard.us/en-us.html
+https://www.matalan.co.uk
 https://www.mdedge.com
 https://www.mediamarkt.at
 https://www.mediamarkt.be
@@ -6934,7 +6929,9 @@ https://www.monash.edu
 https://www.monashprofessional.edu.au/
 https://www.mycitycentrealbarsha.com/
 https://www.myntra.com
+https://www.myprotein.com/
 https://www.myvisacardportal.com/enbd/en_ae/landing/
+https://www.myvitamins.com/
 https://www.namejet.com/
 https://www.networksolutions.com
 https://www.northwestregisteredagent.com/get-a-free-account
@@ -7326,7 +7323,6 @@ legal-api.corporatetools.com
 legal-portal.corporatetools.com
 lego.me
 leonard.vinci.com
-libNVVM API
 liberty-dev.wnba.com
 liberty-qa.wnba.com
 liberty-qa2.wnba.com
@@ -7782,7 +7778,6 @@ ns1.optusnet.com.au
 ns2.optusnet.com.au
 numbers.twilio.com
 nummus.robinhood.com
-nvJitLink APIs
 nycbasketball.nba.com
 oauth.deriv.com
 oauth.twilio.com
