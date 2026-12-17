@@ -117,10 +117,6 @@ https://portal.exoscale.com/
  https://api-*exoscale.com/v2
 https://www.exoscale.com/
 https://community.exoscale.com/
-service.fing.com
-app.fing.com
-Fing desktop
-www.fing.com*
 https://over.fluvius.be
 www.fluvius.be   
 www-a.fluvius.be  
@@ -310,7 +306,6 @@ service.trekpleister.nl
 folder.trekpleister.nl
 www.prijsmepper.nl
 www.libelle.nl
-https://github.com/buildonspark/spark
 https://app.uma.money
 https://link.uma.me
 https://api.lightspark.com
@@ -672,37 +667,6 @@ Any related Torfs domain
 myaccount.trouw.nl
 www.trouw.nl
 www.trouw.nl/abonnementen
-api.truelayer[-sandbox].com
-api.mtls.truelayer[-sandbox].com
-auth.truelayer[-sandbox].com
-auth.mtls.truelayer[-sandbox].com
-app.truelayer[-sandbox].com
-login-api.truelayer[-sandbox].com
-login.truelayer[-sandbox].com
-onboarding-api.truelayer.com
-pay-api.truelayer[-sandbox].com
-pay.truelayer[-sandbox].com
-paydirect.truelayer[-sandbox].com
-payment.truelayer[-sandbox].com
-payments-experience-api.truelayer[-sandbox].com
-user-authentication-api.truelayer[-sandbox].com
-users-api.truelayer.com
-C# SDK
-console-backend.truelayer[-sandbox].com
-console.truelayer[-sandbox].com
-sftp.reports.truelayer.com
-Java SDK
-PHP SDK
-TrueLayer for Magento (Magento plugin)
-shopify-admin.truelayer.com
-shop-pay-app-api.truelayer.com
-truelayer-signing
-webhooks.truelayer[-sandbox].com
-mcp.truelayer.com
-iOS SDK
-React Native SDK
-Web SDK
-Rust SDK
 portal.enterprise.uphold.com
 api.portal.enterprise.uphold.com 
 Uphold: Buy BTC, ETH and 360+
@@ -740,16 +704,6 @@ Brand Sites
 myaccount.vtm.be
 vtm.be/vtmgo
 vtmgo.be
-https://app.getflywheel.com
-https://getflywheel.com
-https://my.wpengine.com
-https://payments.wpengine.com
-https://wpengine.com
-WP Engine-developed WordPress Plugins and Themes
-https://makeshift.film
-https://studiopress.blog
-https://torquemag.io
-https://velocitize.com
 www.watsons.com.hk
 www10.watsons.com.hk
 Watsons Hong Kong Android
