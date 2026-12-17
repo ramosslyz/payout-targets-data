@@ -496,19 +496,12 @@
 *.khealth.com
 *.kibana.wtf
 *.kiln.it
-*.kinepolis.be
-*.kinepolis.ch
-*.kinepolis.com
-*.kinepolis.fr
-*.kinepolis.lu
-*.kinepolis.nl
 *.kiwi.com
 *.klarna.com
 *.klarna.net
 *.klarnacdn.net
 *.klaviyo-dev.com/*
 *.klaviyomsv.com/*
-*.klubcinema.fr
 *.korta.is
 *.kortathjonustan.is
 *.krisp.ai
@@ -516,7 +509,6 @@
 *.kruidvat.nl
 *.kruidvatkids.nl
 *.labs.8x8.com
-*.landmarkcinemas.com
 *.lemonsqueezy.com
 *.libelle.nl
 *.link.co
@@ -560,7 +552,6 @@
 *.maxbet.ro
 *.mclead.com.au
 *.mediatonic.co.uk
-*.megatix.be  
 *.melonapp.com
 *.mercadolibre.cl
 *.mercadolibre.com
@@ -603,7 +594,6 @@
 *.miui.cn
 *.miui.com
 *.miwifi.com
-*.mjrtheatres.com
 *.mlstatic.com
 *.mmcdn.com
 *.mmwebc.dev
@@ -1436,7 +1426,6 @@
 52.67.69.35
 52.76.174.107
 52.86.17.52
-522089287
 524362642
 529996768
 54.175.255.192/27
@@ -1833,7 +1822,6 @@ ExpressVPN VPN servers
 External service data leakage 
 F 21 Pro
 FIles.com REST API
-FPGA Solution Development Tools and Utilities
 FanDuel Customer Support Sites
 Faucets
 Figma Atlassian App
@@ -1860,7 +1848,6 @@ Finicity Decisioning
 Finicity- Data Services
 Finicity- Open Banking Payment History application
 FireTV
-Firmware
 Firmware: Mali Command Stream Frontend (CSF) Firmware
 For reporting purposes only. Use staging environment listed in brief.
 For reporting purposes only. Use staging environment listed in brief. 
@@ -1917,7 +1904,6 @@ HERE WeGo iOS
 HEY.app
 HEY.exe
 HYPR Workforce Access.app
-Hardware
 Harmony Remote Software
 Harmony Remotes
 HelloFax.com
@@ -2111,7 +2097,6 @@ Nintendo Switch 2 System Processes allowing piracy
 Nintendo Switch 2 applications for which Nintendo is the publisher worldwide
 Nintendo Switch System
 Nintendo Switch applications for which Nintendo is the publisher worldwide
-Non Altera Products
 Non Core Assets In-Scope Products (for the full list please visit https://en.security.tencent.com/index.php/policy)
 Non-Core Assets
 Nord Security VPN servers
@@ -2273,7 +2258,6 @@ Smart Contract: Solana - EQYRmLmkE7G7a2WQyojwrXg4SeguypCdnbm3ecncizsd
 Smart Contract: Solana mainnet - xoUSDq85Rjsb6SbUwJyreFgeWQvxdkT7R3c3g7s6p5Y
 Social Deal IOS APP
 Sockets
-Software
 Software Supply Chain
 Software: Mali GPU Kernel Driver
 Solarbank 2 E1600 Pro
@@ -3017,7 +3001,6 @@ booking.applevacations.com
 booking.beachbound.com
 booking.cheapcaribbean.com
 booking.com
-booking.mjrtheatres.com
 bookingholdings-coe.com
 boost.vinci.com
 booth.pm
@@ -3038,9 +3021,6 @@ building-blocks.com
 bulkexports.twilio.com
 bulten.watsons.com.tr
 business.kayak.com
-business.kinepolis.be
-business.kinepolis.lu
-business.kinepolis.nl
 business.linkedin.com
 business.reddithelp.com
 business.snapchat.com
@@ -3398,7 +3378,6 @@ com.hypr.one
 com.imdbtv.livingroom
 com.immediasemi.android.blink
 com.instacart.client
-com.inthepocket.kinepolis
 com.jellybtn.boardkings
 com.jellybtn.cashkingmobile
 com.katanlabs.bubblepop
@@ -3891,7 +3870,6 @@ education.github.com
 eero Devices
 effecthouse.tiktok.com
 eg.ht
-egaming.kinepolis.es
 egift.coupang.com
 eidhelp.marriott.com
 elm.nba.com
@@ -3950,8 +3928,6 @@ external.indrive.dev
 external.logitech.com
 extranet.marionnaud.ch
 extranet.s-pankki.fi
-extras-acc.landmarkcinemas.com
-extras.landmarkcinemas.com
 fab.com
 falcon-sandbox.com
 fareharborsites.com
@@ -4283,6 +4259,7 @@ https://admin.lastpass.com
 https://admin.moneyboxapp.org
 https://admin.ring.com/*
 https://admintool.lime.bike
+https://adore.org.au
 https://aemdam.usaa360.com/
 https://agent-contact.realestate.com.au/lead-capture-page/campaign-id/8e50c3d0-0d2b-44d1-9df6-f4e02b9a690e
 https://agent.apps.monash.edu/
@@ -4291,10 +4268,13 @@ https://aiven.io/
 https://aiven.io/clickhouse
 https://aiven.io/docs/products/metrics/concepts/metrics-overview
 https://album.link
+https://alsop.aspree.org
 https://alumni-friends.monash.edu
+https://ams.aspree.org/
 https://analytics-admin.prosus.com
 https://analytics.neogov.com
 https://analytics.welcomesoftware.com/
+https://anzscts.registry.org.au/
 https://aoa-ws-direct-snd.earlywarning.com/aoainquiryservice/services/aoainquiryservice
 https://aoa-ws-direct.earlywarning.com/aoainquiryservice/services/aoainquiryservice
 https://aoa-ws.earlywarning.com/aoainquiryservice/services/aoainquiryservice
@@ -4600,6 +4580,7 @@ https://associatie.kuleuven.be/inschrijvingen/oli_login_50000050
 https://atjunction.com/
 https://atlantis-ext.myopenpass.com
 https://atlassian.ost-consulting.be
+https://atr.org.au
 https://audience-builder.vistarmedia.com
 https://audiencelogos.blis.com
 https://audio.20min.ch/
@@ -4631,9 +4612,12 @@ https://badger.it.vinted.com
 https://basescan.org/address/0xf469eC9dEBf7F0adEBA4d1Db2FF5c70707bEeB30
 https://bb1.simplisafe.com
 https://bb2.simplisafe.com
+https://bcca.registry.org.au/
+https://bdr.registry.org.au/
 https://be.harmanaudio.com
 https://be.jbl.com
 https://beta.arlo.com
+https://bi-nbr.registry.org.au
 https://billing.ring.com/*
 https://billingonline.post.ch/OnlinePayment/Web/v1/BOI
 https://billingserver.pinelabs.com
@@ -4660,6 +4644,7 @@ https://bounty-nginx.datashield.co
 https://bounty-nodejs.datashield.co
 https://bridge.ripio.com/
 https://browser-notifications.opera.com
+https://bsr.registry.org.au/
 https://bug-bounty-api.k8s.tools-001.d-use-1.braze-dev.com/
 https://bug-bounty-dashboard.k8s.tools-001.d-use-1.braze-dev.com/
 https://bug-bounty-mcp.k8s.tools-001.d-use-1.braze-dev.com/mcp
@@ -4763,6 +4748,7 @@ https://core-prod.uidapi.com
 https://cp.expressapisv2.net
 https://cp.nordlayer.com/*
 https://cpl.thalesgroup.com
+https://crcaudit.org.au/
 https://create.gx.games
 https://creative.infinity.blismedia.com
 https://creatives.vistarmedia.com
@@ -4785,6 +4771,7 @@ https://dashboard-101.moengage.com
 https://dashboard.fga.dev/
 https://dashboard.pantheon.io
 https://dashboard.rapyd.net/
+https://data.aspree.org/
 https://data.limeinternal.com
 https://data.prosus.com/
 https://datadome.co
@@ -4846,6 +4833,7 @@ https://drp.myoppo.com/
 https://dxc.episerver.net/ 
 https://e-global.heytap.com/marketing/login
 https://e.oppo.com/
+https://eac.aspree.org/
 https://ebc2test.cybersource.com/currencyconversion
 https://ebc2test.cybersource.com/settings
 https://ebctest.cybersource.com/CGK2
@@ -5216,6 +5204,7 @@ https://gx.me
 https://gx.opera-api.com
 https://hackerone.com/mcp
 https://hatching.io
+https://helix.monash.edu
 https://help.etsy.com
 https://help.okta.com/asa/en-us/Content/Topics/Adv_Server_Access/docs/client.htm
 https://help.okta.com/en/prod/Content/Topics/Adv_Server_Access/docs/sftd-windows.htm
@@ -5347,6 +5336,7 @@ https://login.paddle.com
 https://login.teamviewer.com
 https://lounge.pinelabs.com/loungeui/login
 https://lp.lime.bike/
+https://lupus.registry.org.au/
 https://m.blablacar.(fr|de|co.uk|in|es|mx|be|hr|hu|it|nl|pl|com.br|pt|ro|ru|com|tr|com.ua)
 https://maf-holding-prod.apigee.net
 https://maf-properties-prod.apigee.net
@@ -6063,6 +6053,7 @@ https://mediaflows.cloudinary.com/
 https://mein.wien.gv.at/
 https://mein.wien.gv.at/broker/api/*
 https://member.webmd.com
+https://merrc.registry.org.au
 https://metabase.pwn.intigriti.rocks/
 https://metrobyt-mobile.com
 https://metroconnect.app.ridewithvia.com
@@ -6085,8 +6076,8 @@ https://monash.app.nutrip.com
 https://monashcollege.edu.au
 https://monster-customizer.classdojo.com/cf6dfa68-1a81-4c6d-bc0b-38f3666b37d6/index.html
 https://move.monash.edu/
-https://movieclub-int.kinepolis.com
-https://movienow-int.kinepolis.be/admin
+https://mrdr.org.au/
+https://mrdrapac.registry.org.au/
 https://mstatic.usaa.com
 https://my.account.posti.fi
 https://my.arlo.com
@@ -6110,6 +6101,7 @@ https://myopenpass.com
 https://myopenpassdemo.com/
 https://myplutus.pinelabs.my
 https://myvpn.usaa.com
+https://nait.registry.org.au
 https://namestudio.com
 https://namestudioforsocial.com/
 https://napoleoncasino.be
@@ -6464,6 +6456,7 @@ https://quicksight.aws.amazon.com
 https://rc.fstr.rocks
 https://rc.wmaudience.com
 https://redash-staging.getmoneytree.com/
+https://redcap.erc.monash.edu/
 https://refinedsites.refinedwiki.com
 https://regatta.aiven.io/
 https://rentals.tripadvisor.com
@@ -6527,7 +6520,7 @@ https://services.chipotle.com
 https://services.unity.com
 https://sfleet.cortexpowered.com
 https://sflower.cortexpowered.com
-https://shop-acc.kinepolis.be/
+https://sftp.helix.monash.edu/
 https://shop.ifood.com.br
 https://shop.lululemon.com
 https://shop.monash.edu/
@@ -6560,6 +6553,7 @@ https://songlink.io
 https://soundcloud.com
 https://soundcloud.org
 https://speeddials.opera.com
+https://spleen.registry.org.au
 https://sprint.com
 https://src.mastercard.com/*
 https://src.mastercard.com/profile/enroll
@@ -6573,6 +6567,7 @@ https://staging.airbnb.danalock.com/login
 https://staging.claytonapp.com
 https://staging.claytonapp.com/api
 https://staging.gearset.com/
+https://staree.trial.org.au
 https://start.atlassian.com
 https://static-images.ifood.com.br
 https://static.mgm.mo
@@ -6694,6 +6689,7 @@ https://valuations-sit.uat.proptrack.com
 https://vault-staging.getmoneytree.com
 https://vault.chiatest.net/
 https://vc.tasheer.com/
+https://vcor.registry.org.au/
 https://vendor.riskrecon.com
 https://vendor.riskrecon.eu
 https://vendors.paddle.com
@@ -6704,9 +6700,11 @@ https://vfsforms.mioot.com/
 https://videoplayer.20min.ch
 https://vlagg.usaa.com
 https://vlapi.usaa.com
+https://vlcr.registry.org.au
 https://vpe-us.underarmour.com/
 https://vpn.intigriti.rocks/*
 https://vroid.com/studio
+https://vstorm.org.au/
 https://vtxapp9d.underarmour.com/
 https://vtxapp9p.underarmour.com/
 https://vtxapp9q.underarmour.com/
@@ -7213,8 +7211,6 @@ identity-server-uat.nba.com
 identity-server.nba.com
 identity.clearme.com
 identity.yoti.com
-identityserver-acc.landmarkcinemas.com
-identityserver.landmarkcinemas.com
 idp-cf.euce1.indriverapp.com
 idp-gw-cf.latam-mx.usea1.aws.indriverapp.com
 idp-scf.euce1.indriverapp.com
@@ -7323,9 +7319,6 @@ kayak.ai
 kdrive.infomaniak.com/app/*/preview/*
 kdrive.infomaniak.com/app/office*/*
 kidswebservices.com
-kinepolis-studio.be
-kinepolis.megatix.be
-kinepolis/id368204284
 kit.snapchat.com
 kmeet.infomaniak.com
 knowage.developer.monespacesante.fr
@@ -7445,9 +7438,6 @@ loyalty.coupang.com
 loyalty.tw.coupang.com
 lps.dmp.gouv.fr
 lps2.dmp.gouv.fr
-luxfilmfestfilms.megatix.be
-luxfilmfestproducts.megatix.be
-luxfilmfesttickets.megatix.be
 lynx-dev.wnba.com
 lynx-qa.wnba.com
 lynx-qa2.wnba.com
@@ -7640,7 +7630,6 @@ monitor.twilio.com
 moonpay.com
 motorcity.gleague.nba.com
 movie.indrive.com
-movieapi.kinepolis.megatix.be
 mpago.la
 mpago.li
 msg-cf.euce1.indriverapp.com
@@ -7830,7 +7819,6 @@ numbers.twilio.com
 nummus.robinhood.com
 nvJitLink APIs
 nycbasketball.nba.com
-nz.co.vista.android.movie.mjrtheatres
 oauth.deriv.com
 oauth.twilio.com
 obs-sensors.iris.acceptance.forescoutcloud.net
@@ -8399,7 +8387,6 @@ sso.mangerbouger.fr
 sso.marriott.com
 sso.oft.hyatt.com
 sso.ryadom.kz
-stage.landmarkcinemas.com
 stageline-api.corporatetools.com
 stageline.corporatetools.com
 staging-app.bany.dev
@@ -8561,12 +8548,6 @@ ticketmaster.com.br
 ticketmaster.com.mx
 ticketmaster.de
 tickets.crypto.com
-tickets.kinepolis.be
-tickets.kinepolis.ch
-tickets.kinepolis.es
-tickets.kinepolis.fr
-tickets.kinepolis.lu
-tickets.kinepolis.nl
 tiktok.com
 tlbe.prod.tomorrowland.com
 tlbr.prod.tomorrowland.com
@@ -8642,8 +8623,6 @@ user-profile-staging.8x8.com
 user-profile.8x8.com
 usercontent.apps.nextcloud.com
 usercontent.koho.ca
-userprofile-acc.landmarkcinemas.com
-userprofile-ui.landmarkcinemas.com
 usersapiv2.epik.com
 uwa.mobilevikings.be
 v0.app
@@ -8987,14 +8966,6 @@ www.jaybirdsport.com
 www.juntasllegamos.indrive.com
 www.karwei.nl/*
 www.kayak.com
-www.kinepolis.be 
-www.kinepolis.biz
-www.kinepolis.ch 
-www.kinepolis.com 
-www.kinepolis.es 
-www.kinepolis.fr 
-www.kinepolis.lu 
-www.kinepolis.nl 
 www.kiwi.com
 www.koho.ca
 www.kolikkopelit.com
@@ -9002,7 +8973,6 @@ www.kruidvat.be
 www.kruidvat.nl
 www.kruidvatkids.nl
 www.lab-recherche-environnement.org
-www.landmarkcinemas.com
 www.libelle.nl
 www.lineup.com.mx
 www.linkedin.com
@@ -9041,7 +9011,6 @@ www.mercadolibre.com.sv
 www.mercadolivre.com
 www.mercadopago.com.ec
 www.mini.de
-www.mjrtheatres.com
 www.momondo.com
 www.monespacesante.fr
 www.moneyback.com.hk
