@@ -1426,6 +1426,7 @@ https://marketplace.atlassian.com/apps/738419736/microsoft-fabric-for-jira?hosti
 https://marketplace.atlassian.com/apps/1442498121/asset-manager-for-jira?hosting=cloud&tab=overview
 https://identity.monash.edu/
  mix.monash.edu 
+https://apps.connect.monash.edu/apex/
 https://connect.monash.edu
 https://identity.monash.edu
 https://www.monash.edu
