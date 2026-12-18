@@ -8,6 +8,23 @@ www.ad.nl
 www.ad.nl/abonnementen
 Firmware: Mali Command Stream Frontend (CSF) Firmware
 Software: Mali GPU Kernel Driver
+newsos.com
+politico.eu
+adtechnology.axelspringer.com
+bild.de
+welt.de
+epaper.welt.de
+cancellation.prod.ps.welt.de
+digital.welt.de
+signin.auth.welt.de
+m.bild.de
+go.welt.de
+meinkonto.bild.de
+18.184.198.198, 18.185.214.59, 18.194.109.179, 3.121.117.72, 3.121.138.10, 3.121.138.128, 3.121.138.134, 3.121.138.170, 3.121.138.33, 3.121.138.43, 3.124.248.208, 35.156.137.39
+dealer.prod.ps.axelspringer.de/purchases/*
+editorial.one
+technik.autobild.de
+technik.beta.autobild.de
 www.bmw-motorrad.de
 www.bmw.de
 www.mini.de
@@ -427,10 +444,6 @@ idp-url.nexuzhealth.be
 media.nexuzhealth.be/patient/ 
 https://associatie.kuleuven.be/inschrijvingen/oli_login_50000050
 https://webwsp.aps.kuleuven.be/sap/bc/ui5_ui5/sap/zc_oi_appl/
-https://auth2.pdq.com/
-https://library.pdq.com/
-https://portal.pdq.com/
-https://app.pdq.com/
 api.personio-dev.com
 api.personio.com
 https://hug.personio.com
@@ -564,12 +577,6 @@ www.transsicura.ch
 *transsicura.ch
 All other Web and mobile APPs owned by SBB 
 All other SBB owned IT assets
-staging.api.danalock.com
-Danalock Android
-Danalock IOS
-https://danalock.com/
-https://staging.airbnb.danalock.com/login
-https://api.danalock.com/swagger/index.html
 SimScale API
 SimScale Platform
 SimScale Forum
@@ -649,57 +656,6 @@ Any related Torfs domain
 myaccount.trouw.nl
 www.trouw.nl
 www.trouw.nl/abonnementen
-autodiscover.uzleuven.be
-ecrf.uzleuven.be
-extranet-asa.uzleuven.be
-extranet.uzleuven.be
-liquidfiles.uzleuven.be
-mx1.uzleuven.be
-mx2.uzleuven.be
-pcrstudioruzb.uzleuven.be
-prddsplunkhf.uzleuven.be
-sts.uzleuven.be
-www.uzleuven.be
-193.58.149.121,193.58.149.98,193.58.149.82,193.58.149.101,193.58.149.107,193.58.149.108,193.58.149.111
-wp5-truststroke.uzleuven.be
-cardsonline.azdiest.be
-liquidfilestest.uzleuven.be
-random.uzleuven.be/random/
-teststs.uzleuven.be
-w1.uzleuven.be
-cardsonlinetst.azdiest.be
-*dev.uzleuven.be
-files.uzleuven.be
-kumulus.uzleuven.be
-mijnacc.uzleuven.be
-mirc.uzleuven.be
-prddnighting01.uzleuven.be
-w1.uzleuven.be/random
-ziekenhuisschool.be
-portal.enterprise.uphold.com
-api.portal.enterprise.uphold.com 
-Uphold: Buy BTC, ETH and 360+
-Uphold: Buy BTC, ETH and 300+
-wallet-sandbox.uphold.com
-api-sandbox.uphold.com
-docs.uphold.com
-api-sandbox.uphold.com/graphql
-app.sandbox.topperpay.com
-api.sandbox.topperpay.com
-graphql.sandbox.topperpay.com/graphql
-docs.topperpay.com
-www.topperpay.com
-https://api.enterprise.sandbox.uphold.com/widgets
-https://api.enterprise.sandbox.uphold.com/trading
-https://api.enterprise.sandbox.uphold.com/market-pulse
-https://api.enterprise.sandbox.uphold.com/kyc-connector
-https://api.enterprise.sandbox.uphold.com/core
-https://api.enterprise.sandbox.uphold.com/topper
-uatcms.optimuscards.com
-docs.optimuscards.com
-www.optimuscards.com
-github.com/uphold/*
-www.uphold.com
 API's
 Sockets
 Mobile Applications
@@ -713,16 +669,6 @@ Brand Sites
 myaccount.vtm.be
 vtm.be/vtmgo
 vtmgo.be
-https://app.getflywheel.com
-https://getflywheel.com
-https://my.wpengine.com
-https://payments.wpengine.com
-https://wpengine.com
-WP Engine-developed WordPress Plugins and Themes
-https://makeshift.film
-https://studiopress.blog
-https://torquemag.io
-https://velocitize.com
 www.watsons.com.hk
 www10.watsons.com.hk
 Watsons Hong Kong Android
