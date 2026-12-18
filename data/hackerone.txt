@@ -1160,6 +1160,7 @@ https://ebctest.cybersource.com/merchant-mgmt/
 https://ebctest.cybersource.com/merchantvelocity
 https://ebctest.cybersource.com/mms
 https://ebctest.cybersource.com/notification-subscriptions
+https://ebctest.cybersource.com/oauth
 https://ebctest.cybersource.com/oms
 https://ebctest.cybersource.com/partner
 https://ebctest.cybersource.com/payerauthentication
@@ -2118,10 +2119,14 @@ Tap to Pay (Android)
 Tap to Pay (iOS)
 api.stripe.com
 api.taxjar.com
+app.link.com
+app.onelink.com
 app.taxjar.com
 com.stripe.android.dashboard
+crypto.link.com
 files.stripe.com
 js.stripe.com
+link.com
 mcp.stripe.com
 stripe.com
 stripe.dev

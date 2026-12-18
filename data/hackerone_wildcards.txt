@@ -166,7 +166,7 @@ Hilton Third Party Applications - *.hilton.com
 *.hypr.com
 *.bridge.xyz
 *.lemonsqueezy.com
-*.link.co
+*.link.com
 *.metronome.com
 *.recko.io
 *.reckoproduction.com
