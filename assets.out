@@ -119,7 +119,6 @@
 *.assurancewireless.com
 *.atairbnb.com
 *.atg.se
-*.atlantichealthvirtualcare.org
 *.atlastunnel.com
 *.atspotify.com
 *.audible.(TLD)
@@ -228,7 +227,6 @@
 *.crossclip.com
 *.crowdstrike.com
 *.crypto.com
-*.csconnect.org
 *.cubicmotion.com
 *.cyber.gouv.qc.ca
 *.cyberghost.com
@@ -416,7 +414,6 @@
 *.hereapi.com
 *.hey.bild.de
 *.hey.com
-*.hhc247.org
 *.hicloudcam.com
 *.highwebmedia.com
 *.hikops.com
@@ -426,7 +423,6 @@
 *.hiltonbusinessonline.com
 *.hiltonlocalbiz.com
 *.hln.be
-*.hmh247.org
 *.hmxservices.com
 *.hmxwebservices.com
 *.holidaylettings.com
@@ -568,7 +564,6 @@
 *.metrics.platform.here.com
 *.metronome.com
 *.mevo.com
-*.mgbcareconnect.org
 *.mgmt.fndlsb.net
 *.mgs.marriott.com
 *.mi.cn
@@ -641,8 +636,6 @@
 *.nordlocker.com
 *.nordpass.com
 *.nordvpn.com/
-*.northwellprimarycarenow.com
-*.novanthealthvirtualprimarycare.org
 *.nr-data.net
 *.nr-ops.net
 *.ociadmin.cloud.8x8.com
@@ -691,7 +684,6 @@
 *.paypal.com
 *.paypalcorp.com
 *.pci.shopifyinc.com
-*.pennmedicine.connect-visit.com
 *.personio-internal.de
 *.personio.de
 *.personio.tools
@@ -736,7 +728,6 @@
 *.preview.8x8.vc
 *.pricerunner.com
 *.prijsmepper.nl
-*.primarycareondemand.mayoclinic.org
 *.privateinternetaccess.com
 *.prod.cloud.8x8.com
 *.prod.cloud.netflix.com
@@ -954,7 +945,6 @@
 *.uscc.com
 *.uscc.net
 *.uscellular.com
-*.uvahealthpcod.org
 *.vacationhomerentals.com
 *.varonis.com
 *.varonis.io
@@ -1455,7 +1445,6 @@
 6670203019
 6670536058
 6740879082
-6741442288
 674258465
 719525810
 740514933
@@ -1648,8 +1637,6 @@ Box Drive
 Box Tools
 Braintree SDK
 Brand Sites
-Brave Browser Desktop
-Brave websites
 Broken Link
 Browser Isolation
 BuddyPress Core
@@ -1739,6 +1726,8 @@ Customer Connected Domain
 Customer Portal
 CyberGhost VPN servers
 DRM (Digital Rights Management) System
+Danalock Android
+Danalock IOS
 Data Loss Prevention (DLP)
 Data Protection Program
 Data.lime.bike 
@@ -3249,8 +3238,6 @@ com.boozt
 com.boozt.app
 com.boozt.booztlet
 com.booztlet
-com.brave.browser
-com.brave.ios.browser
 com.bumble.app
 com.bumblebff.app
 com.bykea.pk
@@ -4256,6 +4243,7 @@ https://api.canva.com
 https://api.classdojo.com
 https://api.cloudinary.com
 https://api.cyberghostvpn.com
+https://api.danalock.com/swagger/index.html
 https://api.datadome.co
 https://api.dbs.kape.com
 https://api.dts.kape.com
@@ -4462,7 +4450,6 @@ https://apps.apple.com/us/app/ecwid-ecommerce/id626731456
 https://apps.apple.com/us/app/exodus-crypto-bitcoin-wallet/id1414384820
 https://apps.apple.com/us/app/fishbowl-professional-network/id1005070636
 https://apps.apple.com/us/app/glassdoor-jobs-careers/id589698942
-https://apps.apple.com/us/app/hhc-24-7/id6741442288
 https://apps.apple.com/us/app/id583009522
 https://apps.apple.com/us/app/indeed-connect-for-employers/id6443822731
 https://apps.apple.com/us/app/indeed-job-search/id309735670
@@ -4715,6 +4702,7 @@ https://customerportal.winconnect.com.au/login
 https://customers.us1.fga.dev/
 https://d1.utv.usaa.com
 https://d2.utv.usaa.com
+https://danalock.com/
 https://dash.zoop.com.br/
 https://dashboard-101.moengage.com
 https://dashboard.fga.dev/
@@ -4948,7 +4936,6 @@ https://github.com/basecamp/once-campfire
 https://github.com/basecamp/trix
 https://github.com/basecamp/writebook
 https://github.com/better-auth/better-auth
-https://github.com/brave/*, https://github.com/brave-intl/*
 https://github.com/circlefin/aptos-cctp
 https://github.com/circlefin/arc-node
 https://github.com/circlefin/arc-remote-signer
@@ -6512,6 +6499,7 @@ https://staff.monash
 https://staging-api.bany.dev/
 https://staging-login.vistarmedia.com
 https://staging-trafficking.vistarmedia.com
+https://staging.airbnb.danalock.com/login
 https://staging.claytonapp.com
 https://staging.claytonapp.com/api
 https://staging.gearset.com/
@@ -7797,7 +7785,6 @@ opposhop.cn
 oprc.portofantwerpbruges.com
 ops.lime.bike
 ops.wolt.com
-org.hartfordhealthcare.hhc247
 org.toshi
 org.toshi.distribution
 org.vom8x8.sipua
@@ -7840,7 +7827,6 @@ passport.larksuite.com
 passwordchallenge.marriott.com
 pastela.app
 pata.wnba.com
-patientgpt.pennmedicine.k-test.connect-visit.com
 pay-admin.exodus.io
 pay.8x8.com
 pay.coupang.com
@@ -7880,7 +7866,6 @@ pc-gw-scf.sa.apse1.aws.indriverapp.com
 pdfroster-dev.nba.com
 pdfroster-qa.nba.com
 pdfroster.nba.com
-pennmedicine.k-test.connect-visit.com
 people.plata.team
 peopleanalyticsportal.nba.com
 pf-gw-cf.euce1.indriverapp.com
@@ -8330,6 +8315,7 @@ stageline-api.corporatetools.com
 stageline.corporatetools.com
 staging-app.bany.dev
 staging.airtable.com
+staging.api.danalock.com
 staging.kidswebservices.com
 staging.magisto.com
 staking-api.polygon.technology

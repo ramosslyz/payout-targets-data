@@ -2008,11 +2008,6 @@ auction-service.whatnot.com
 com.whatnot_mobile
 live-service.whatnot.com
 www.whatnot.com
-6741442288
-https://apps.apple.com/us/app/hhc-24-7/id6741442288
-org.hartfordhealthcare.hhc247
-patientgpt.pennmedicine.k-test.connect-visit.com
-pennmedicine.k-test.connect-visit.com
 api.smtp2go.com
 app.smtp2go.com
 smtp2go.com
@@ -3536,11 +3531,6 @@ www.semrush.com
 com.quora.android
 com.quora.app.mobile
 http://poe.com
-Brave Browser Desktop
-Brave websites
-com.brave.browser
-com.brave.ios.browser
-https://github.com/brave/*, https://github.com/brave-intl/*
 Burp Collaborator
 Burp Suite DAST
 Burp Suite Pro/Community
