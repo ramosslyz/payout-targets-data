@@ -502,6 +502,7 @@ All other Web and mobile APPs owned by SBB
 All other SBB owned IT assets
 SimScale API
 SimScale Platform
+SimScale MCP and OAuth
 SimScale Forum
 SimScale Website
 www.socialdeal.nl
