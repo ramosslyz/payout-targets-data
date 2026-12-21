@@ -713,14 +713,6 @@ lineemup-dev.wnba.com
 lineemup.wnba.com
 lockervision.nba.com
 lockervisionteam.nba.com
-login-dev.nba.com
-login-dev.wnba.com
-login-qa.nba.com
-login-qa.wnba.com
-login-uat.nba.com
-login-uat.wnba.com
-login.nba.com
-login.wnba.com
 longisland-dev.gleague.nba.com
 longisland-qa.gleague.nba.com
 longisland.gleague.nba.com
@@ -964,10 +956,6 @@ downloads.varonis.com
 licensemgmt.varonis.com
 my.varonis.com
 support.varonis.com
-Klarna Android App (com.myklarnamobile)
-Klarna iOS App (com.klarna.app)
-Merchant Portal
-app.klarna.com
 [Unico] Liveness Bypass
 api.humantoken.unico.app
 backend-sdk.prod.private.unico.run
@@ -3531,6 +3519,11 @@ www.semrush.com
 com.quora.android
 com.quora.app.mobile
 http://poe.com
+Brave Browser Desktop
+Brave websites
+com.brave.browser
+com.brave.ios.browser
+https://github.com/brave/*, https://github.com/brave-intl/*
 Burp Collaborator
 Burp Suite DAST
 Burp Suite Pro/Community

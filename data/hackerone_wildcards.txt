@@ -25,10 +25,6 @@ app*.hubspot.com
 *.verilyme.com/
 *.varonis.com
 *.varonis.io
-*.klarna.com
-*.klarna.net
-*.klarnacdn.net
-*.pricerunner.com
 *.nflxext.com
 *.nflximg.net
 *.nflxso.net
