@@ -142,6 +142,13 @@ myaccount.parool.nl
 shop.parool.nl
 www.parool.nl
 www.parool.nl/abonnementen
+hpanel.hostinger.com
+builder.hostinger.com
+ecommerce.hostinger.com
+payments.hostinger.com
+reach.hostinger.com
+ai-builder.hostinger.com
+mail.hostinger.com
 https://www.kuleuven.be/sapredir/huisvesting
 humo.be/registreren
 myaccount.humo.be
@@ -207,47 +214,6 @@ gammacademy.be
 karwei-promotiepunt.nl
 gammalokaal.nl
 nl.gamma.verf
-booking.mjrtheatres.com
-extras.landmarkcinemas.com
-identityserver.landmarkcinemas.com
-kinepolis.megatix.be
-luxfilmfestfilms.megatix.be
-luxfilmfestproducts.megatix.be
-luxfilmfesttickets.megatix.be
-movieapi.kinepolis.megatix.be
-tickets.kinepolis.be
-tickets.kinepolis.ch
-tickets.kinepolis.es
-tickets.kinepolis.fr
-tickets.kinepolis.lu
-tickets.kinepolis.nl
-userprofile-ui.landmarkcinemas.com
-www.kinepolis.be 
-www.kinepolis.ch 
-www.kinepolis.com 
-www.kinepolis.es 
-www.kinepolis.fr 
-www.kinepolis.lu 
-www.kinepolis.nl 
-www.landmarkcinemas.com
-www.mjrtheatres.com
-business.kinepolis.be
-business.kinepolis.lu
-business.kinepolis.nl
-com.inthepocket.kinepolis
-extras-acc.landmarkcinemas.com
-https://movieclub-int.kinepolis.com
-https://movienow-int.kinepolis.be/admin
-https://shop-acc.kinepolis.be/
-identityserver-acc.landmarkcinemas.com
-kinepolis-studio.be
-kinepolis/id368204284
-nz.co.vista.android.movie.mjrtheatres
-stage.landmarkcinemas.com
-userprofile-acc.landmarkcinemas.com
-www.kinepolis.biz
-522089287
-egaming.kinepolis.es
 www.kruidvat.nl
 www.kruidvat.be
 Kruidvat BE iOS
@@ -576,6 +542,12 @@ www.transsicura.ch
 *transsicura.ch
 All other Web and mobile APPs owned by SBB 
 All other SBB owned IT assets
+staging.api.danalock.com
+Danalock Android
+Danalock IOS
+https://danalock.com/
+https://staging.airbnb.danalock.com/login
+https://api.danalock.com/swagger/index.html
 www.socialdeal.nl
 Social Deal IOS APP
 https://partner.socialdeal.nl/
@@ -651,37 +623,6 @@ Any related Torfs domain
 myaccount.trouw.nl
 www.trouw.nl
 www.trouw.nl/abonnementen
-api.truelayer[-sandbox].com
-api.mtls.truelayer[-sandbox].com
-auth.truelayer[-sandbox].com
-auth.mtls.truelayer[-sandbox].com
-app.truelayer[-sandbox].com
-login-api.truelayer[-sandbox].com
-login.truelayer[-sandbox].com
-onboarding-api.truelayer.com
-pay-api.truelayer[-sandbox].com
-pay.truelayer[-sandbox].com
-paydirect.truelayer[-sandbox].com
-payment.truelayer[-sandbox].com
-payments-experience-api.truelayer[-sandbox].com
-user-authentication-api.truelayer[-sandbox].com
-users-api.truelayer.com
-C# SDK
-console-backend.truelayer[-sandbox].com
-console.truelayer[-sandbox].com
-sftp.reports.truelayer.com
-Java SDK
-PHP SDK
-TrueLayer for Magento (Magento plugin)
-shopify-admin.truelayer.com
-shop-pay-app-api.truelayer.com
-truelayer-signing
-webhooks.truelayer[-sandbox].com
-mcp.truelayer.com
-iOS SDK
-React Native SDK
-Web SDK
-Rust SDK
 API's
 Sockets
 Mobile Applications
