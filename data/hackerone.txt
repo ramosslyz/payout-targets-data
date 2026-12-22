@@ -186,6 +186,8 @@ COUPANG PLAY (AOS)
 COUPANG PLAY (IOS)
 Rocket Now (Android)
 Rocket Now (iOS)
+Rocket Pay (Android)
+Rocket Pay (iOS)
 SUPERAPP (AOS)
 SUPERAPP (IOS)
 ads-partners.tw.coupang.com
