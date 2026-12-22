@@ -48,6 +48,9 @@
 *.akhwien.at
 *.aleenote.cn
 *.aleenote.com
+*.allegro.cz.allegrosandbox.pl
+*.allegro.pl.allegrosandbox.pl
+*.allegro.sk.allegrosandbox.pl
 *.amazon.ae
 *.amazon.ca
 *.amazon.cl
@@ -474,9 +477,16 @@
 *.khealth.com
 *.kibana.wtf
 *.kiln.it
+*.kinepolis.be
+*.kinepolis.ch
+*.kinepolis.com
+*.kinepolis.fr
+*.kinepolis.lu
+*.kinepolis.nl
 *.kiwi.com
 *.klaviyo-dev.com/*
 *.klaviyomsv.com/*
+*.klubcinema.fr
 *.korta.is
 *.kortathjonustan.is
 *.krisp.ai
@@ -484,6 +494,8 @@
 *.kruidvat.nl
 *.kruidvatkids.nl
 *.labs.8x8.com
+*.landmarkcinemas.com
+*.lansweeper.com
 *.lemonsqueezy.com
 *.libelle.nl
 *.link.com
@@ -528,6 +540,7 @@
 *.mclead.com.au
 *.mediatonic.co.uk
 *.medicaid.gov
+*.megatix.be  
 *.melonapp.com
 *.mercadolibre.cl
 *.mercadolibre.com
@@ -568,6 +581,7 @@
 *.miui.cn
 *.miui.com
 *.miwifi.com
+*.mjrtheatres.com
 *.mlstatic.com
 *.mmcdn.com
 *.mmwebc.dev
@@ -897,6 +911,9 @@
 *.trip.com
 *.triplinkintl.com
 *.trouw.nl
+*.truelayer.cloud
+*.truelayer.com
+*.truelayer.io
 *.tstaging.com
 *.tstaging.tools
 *.tucarro.com.ve

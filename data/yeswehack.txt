@@ -502,15 +502,6 @@ System Specification
 Scenarios with Special Bounties
 Protocol of the Swiss Post Voting System
 Protocol of the Swiss Post Voting System 2.0 (Whitepaper)
-https://www.teamviewer.com/en/products/teamviewer/
-https://web.teamviewer.com
-https://account.teamviewer.com
-https://login.teamviewer.com
-https://play.google.com/store/apps/details?id=com.teamviewer.teamviewer.market.mobile&hl=en&gl=US
-https://play.google.com/store/apps/details?id=com.teamviewer.quicksupport.market&hl=en&gl=US
-https://play.google.com/store/apps/details?id=com.teamviewer.host.market&hl=en&gl=US
-https://apps.apple.com/de/app/teamviewer-remote-control/id692035811
-https://apps.apple.com/de/app/teamviewer-quicksupport/id661649585
 telenor.se
 vimla.se
 ownit.se
