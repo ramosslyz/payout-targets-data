@@ -2683,22 +2683,6 @@ api2.frontapp.com
 app.frontapp.com
 com.frontapp.mobile
 com.frontapp.mobile
-*inf.fndlsb.net
-1413721906
-1485539253
-1506229470
-4njbets.com
-4njbets.us.betfair.com
-599664106
-6740879082
-FanDuel Customer Support Sites
-com.fanduel.android.self
-com.fanduel.casino
-com.fanduel.racing
-com.fanduel.sportsbook
-login-4ngbets.us.betfair.com
-login-4njbets.us.betfair.com
-www.4njbets.com
 accounts.creditkarma.com
 api.creditkarma.com
 blog.creditkarma.com
@@ -4035,9 +4019,6 @@ priceline.com
 www.bookingholdings.com
 www.getaroom.com
 www.priceline.com
-*ubereats.com
-Recon Data
-uber.com
 284910350
 542767785
 936983378
