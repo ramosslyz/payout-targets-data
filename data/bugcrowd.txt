@@ -639,14 +639,17 @@ https://api.cloudinary.com
 https://res.cloudinary.com
 https://mediaflows.cloudinary.com/
 https://dimensions.cloudinary.com
-https://eua.cms.gov/
-https://eua.cms.gov/efi
-https://idm.cms.gov/
-https://cmsnationaltrainingprogram.cms.gov/
-*nsa-idr.cms.gov
-https://qpp.cms.gov
-https://csscoperations.com/
-https://www.insurekidsnow.gov/
+██████████████████████
+███████████████████████
+████████████████████
+███████████████████████████████████████████
+████████████████
+███████████████████
+███████████████████████████
+█████████████████
+██████████████████████
+██████████████████████████████
+████████████████████████████
 https://marketplace.atlassian.com/apps/1227136/issue-picker-for-jira?hosting=cloud&tab=overview
 https://marketplace.atlassian.com/apps/1212096/customfield-editor-for-jira?hosting=cloud&tab=overview
 https://marketplace.atlassian.com/apps/1212096/customfield-editor-for-jira?hosting=datacenter&tab=overview
@@ -2303,6 +2306,7 @@ mfa.simplisafe.com
 api.simplisafe.com (App Endpoints)
 api.services.simplisafe.com (App Endpoints)
 media.simplisafe.com
+SKIN.CLUB Steam Integration
 https://www.skroutz.gr
 All internet facing Sky UK/ROI assets
 All internet facing Sky Italy assets 

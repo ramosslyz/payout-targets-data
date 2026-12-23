@@ -40,9 +40,6 @@ Any other *.atlassian.com or *.atl-paas.net domain that cannot be exploited dire
 *.classdojo.co.uk
 *.doj.io
 *.dojo.me
-*.cms.gov
-*.medicaid.gov
-*.bluebutton.cms.gov
 *.dell.com/*
 *.delltechnologies.com/* 
 casino.*.betmgm.com/en/games (read "Find a Game to test on our targets")
@@ -162,6 +159,10 @@ prod-*.nu.com.co
 *.prd.services.simplisafe.com (App Endpoints)
 *.prd.platform.simplisafe.com (App Endpoints)
 *.prd.cam.simplisafe.com (App Endpoints)
+*.sc-auth.net
+*.skin.club
+*.cs2.club
+*.usc-auth.net
 *.skyscanner.net
 3rd party services hosted at *.sophos.com
 *.soundcloud.org

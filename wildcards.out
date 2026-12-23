@@ -141,7 +141,6 @@
 *.bitmex.com
 *.blinkforhome.com/*
 *.blofin.com
-*.bluebutton.cms.gov
 *.boardkingsgame.com
 *.bokundemo.com
 *.bokuntest.com
@@ -202,7 +201,6 @@
 *.clovesoftware-dev.com
 *.clovesoftware.com
 *.cm.com
-*.cms.gov
 *.cmtelecom.com
 *.coda.io
 *.cognitiveperformer.com
@@ -218,6 +216,7 @@
 *.crossclip.com
 *.crowdstrike.com
 *.crypto.com
+*.cs2.club
 *.cubicmotion.com
 *.cyber.gouv.qc.ca
 *.cyberghost.com
@@ -477,9 +476,16 @@
 *.khealth.com
 *.kibana.wtf
 *.kiln.it
+*.kinepolis.be
+*.kinepolis.ch
+*.kinepolis.com
+*.kinepolis.fr
+*.kinepolis.lu
+*.kinepolis.nl
 *.kiwi.com
 *.klaviyo-dev.com/*
 *.klaviyomsv.com/*
+*.klubcinema.fr
 *.korta.is
 *.kortathjonustan.is
 *.krisp.ai
@@ -487,6 +493,7 @@
 *.kruidvat.nl
 *.kruidvatkids.nl
 *.labs.8x8.com
+*.landmarkcinemas.com
 *.lansweeper.com
 *.lemonsqueezy.com
 *.libelle.nl
@@ -531,7 +538,7 @@
 *.maxbet.ro
 *.mclead.com.au
 *.mediatonic.co.uk
-*.medicaid.gov
+*.megatix.be  
 *.melonapp.com
 *.mercadolibre.cl
 *.mercadolibre.com
@@ -572,6 +579,7 @@
 *.miui.cn
 *.miui.com
 *.miwifi.com
+*.mjrtheatres.com
 *.mlstatic.com
 *.mmcdn.com
 *.mmwebc.dev
@@ -771,6 +779,7 @@
 *.sbgorigin.com
 *.sbgservices.com
 *.sbgtest.net
+*.sc-auth.net
 *.sc-core.net
 *.sc-corp.net
 *.scbe.api.here.com
@@ -803,6 +812,7 @@
 *.singspacegame.com
 *.sip.*.twilio.com
 *.sketchfab.com
+*.skin.club
 *.skinfra.xyz
 *.skybet.co.uk
 *.skybet.com
@@ -924,6 +934,7 @@
 *.unreal-agents.jitsi.net
 *.unrealengine.com
 *.unrealtournament.com
+*.usc-auth.net
 *.uscc.com
 *.uscc.net
 *.uscellular.com
