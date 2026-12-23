@@ -103,10 +103,6 @@ HelloFax.com
 com.dropbox.dash
 dash.ai
 dash.dropbox.com
-https://docs.google.com/spreadsheets/d/1CzscF67guNFMy-L_v79ng2mW36dQWb2rQSbK540j-ys/edit?gid=1208823298#gid=1208823298
-https://docs.google.com/spreadsheets/d/1CzscF67guNFMy-L_v79ng2mW36dQWb2rQSbK540j-ys/edit?gid=1281087877#gid=1281087877
-https://docs.google.com/spreadsheets/d/1CzscF67guNFMy-L_v79ng2mW36dQWb2rQSbK540j-ys/edit?gid=1767553194#gid=1767553194
-https://docs.google.com/spreadsheets/d/1CzscF67guNFMy-L_v79ng2mW36dQWb2rQSbK540j-ys/edit?gid=1817816238#gid=1817816238
 my.eurid.eu
 https://portal.exoscale.com/
  https://api-*exoscale.com/v2
@@ -142,13 +138,6 @@ myaccount.parool.nl
 shop.parool.nl
 www.parool.nl
 www.parool.nl/abonnementen
-hpanel.hostinger.com
-builder.hostinger.com
-ecommerce.hostinger.com
-payments.hostinger.com
-reach.hostinger.com
-ai-builder.hostinger.com
-mail.hostinger.com
 https://www.kuleuven.be/sapredir/huisvesting
 humo.be/registreren
 myaccount.humo.be
@@ -259,16 +248,6 @@ ecom-data.trekpleister.nl
 service.trekpleister.nl
 folder.trekpleister.nl
 www.prijsmepper.nl
-app.lansweeper.com
-fb.lansweeper.com
-edge.lansweeper.com
-api.lansweeper.com
-backoffice.lansweeper.com
-app.lansweeper.com/trial
-autoupdateapi.lansweeper.com
-docs.lansweeper.com
-login.lansweeper.com
-www.lansweeper.com
 www.libelle.nl
 https://app.uma.money
 https://link.uma.me
@@ -367,10 +346,18 @@ vikingco.be
 vikingdeals.be
 vikinglab.be
 forms.mobilevikings.be
-1052238659
-co.uk.getmondo
-www.monzo.com
-monzo.com
+Host GPU visibility or state from containers granted GPU access
+ new CDI-based architecture
+All Other NVIDIA Container Toolkit Assets
+libNVVM API
+Nsight Systems
+NVIDIA Nsight Developer Tools
+NVRTC library
+CUDA Libraries
+NVCC
+nvJitLink APIs
+CUDA Runtime APIs
+CUDA Driver APIs
 https://platform.nexo.com/api/1/create_recurring_payment
 https://platform.nexo.com/api/1/exchange_order
 https://platform.nexo.com/api/1/exchange_request_quote
@@ -609,61 +596,6 @@ Any related Torfs domain
 myaccount.trouw.nl
 www.trouw.nl
 www.trouw.nl/abonnementen
-api.truelayer[-sandbox].com
-api.mtls.truelayer[-sandbox].com
-auth.truelayer[-sandbox].com
-auth.mtls.truelayer[-sandbox].com
-app.truelayer[-sandbox].com
-login-api.truelayer[-sandbox].com
-login.truelayer[-sandbox].com
-onboarding-api.truelayer.com
-pay-api.truelayer[-sandbox].com
-pay.truelayer[-sandbox].com
-paydirect.truelayer[-sandbox].com
-payment.truelayer[-sandbox].com
-payments-experience-api.truelayer[-sandbox].com
-user-authentication-api.truelayer[-sandbox].com
-users-api.truelayer.com
-C# SDK
-console-backend.truelayer[-sandbox].com
-console.truelayer[-sandbox].com
-sftp.reports.truelayer.com
-Java SDK
-PHP SDK
-TrueLayer for Magento (Magento plugin)
-shopify-admin.truelayer.com
-shop-pay-app-api.truelayer.com
-truelayer-signing
-webhooks.truelayer[-sandbox].com
-mcp.truelayer.com
-iOS SDK
-React Native SDK
-Web SDK
-Rust SDK
-portal.enterprise.uphold.com
-api.portal.enterprise.uphold.com 
-Uphold: Buy BTC, ETH and 360+
-Uphold: Buy BTC, ETH and 300+
-wallet-sandbox.uphold.com
-api-sandbox.uphold.com
-docs.uphold.com
-api-sandbox.uphold.com/graphql
-app.sandbox.topperpay.com
-api.sandbox.topperpay.com
-graphql.sandbox.topperpay.com/graphql
-docs.topperpay.com
-www.topperpay.com
-https://api.enterprise.sandbox.uphold.com/widgets
-https://api.enterprise.sandbox.uphold.com/trading
-https://api.enterprise.sandbox.uphold.com/market-pulse
-https://api.enterprise.sandbox.uphold.com/kyc-connector
-https://api.enterprise.sandbox.uphold.com/core
-https://api.enterprise.sandbox.uphold.com/topper
-uatcms.optimuscards.com
-docs.optimuscards.com
-www.optimuscards.com
-github.com/uphold/*
-www.uphold.com
 API's
 Sockets
 Mobile Applications

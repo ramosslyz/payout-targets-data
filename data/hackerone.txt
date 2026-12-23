@@ -3222,6 +3222,7 @@ com.goodrx.iphone
 www.goodrx.com
 www.scriptdrop.co
 https://github.com/nodejs/node
+Ping Identity Docker Images
 api.ort-one-pingone.com
 apps.ort-one-pingone.com
 auth.ort-one-pingone.com
@@ -4290,24 +4291,6 @@ https://github.com/coinbase/cb-mpc
 https://github.com/coinbase/cb-mpc-go
 org.toshi
 org.toshi.distribution
-Slack Desktop Application
-api.slack.com
-app.slack.com
-com.Slack
-com.slack.slackmdm
-com.tinyspeck.chatlyio
-edgeapi.slack.com
-https://apps.apple.com/us/app/quip-docs-chat-sheets/id647922896
-https://github.com/slackhq/nebula
-https://salesforce.quip.com/blog/desktop
-slack-imgs.com
-slack-redir.net
-slack-status.com
-slack.com
-slackatwork.com
-slackb.com
-spaces.pm
-www.quip.com
 a5s.hackerone-ext-content.com
 api.hackerone.com
 app.pullrequest.com
