@@ -571,12 +571,6 @@ www.transsicura.ch
 *transsicura.ch
 All other Web and mobile APPs owned by SBB 
 All other SBB owned IT assets
-staging.api.danalock.com
-Danalock Android
-Danalock IOS
-https://danalock.com/
-https://staging.airbnb.danalock.com/login
-https://api.danalock.com/swagger/index.html
 www.socialdeal.nl
 Social Deal IOS APP
 https://partner.socialdeal.nl/
