@@ -283,6 +283,7 @@
 *.crowdstrike.com
 *.crypto.com
 *.cs2.club
+*.cs2.club (product mirror, all subdomains)
 *.csconnect.org
 *.cubicmotion.com
 *.cyber.gouv.qc.ca
@@ -1054,6 +1055,7 @@
 *.sbgservices.com
 *.sbgtest.net
 *.sc-auth.net
+*.sc-auth.net (all subdomains, authentication services)
 *.sc-core.net
 *.sc-corp.net
 *.scatec.io
@@ -1100,6 +1102,7 @@
 *.sip.*.twilio.com
 *.sketchfab.com
 *.skin.club
+*.skin.club (all subdomains, API endpoints, wiki and community sites)
 *.skinfra.xyz
 *.skybet.co.uk
 *.skybet.com
@@ -1290,6 +1293,7 @@
 *.uphodl.com
 *.uphold.com
 *.usc-auth.net
+*.usc-auth.net (all subdomains, authentication services)
 *.uscc.com
 *.uscc.net
 *.uscellular.com

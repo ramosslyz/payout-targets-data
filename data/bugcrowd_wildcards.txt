@@ -158,10 +158,10 @@ prod-*.nu.com.co
 *.prd.services.simplisafe.com (App Endpoints)
 *.prd.platform.simplisafe.com (App Endpoints)
 *.prd.cam.simplisafe.com (App Endpoints)
-*.sc-auth.net
-*.skin.club
-*.cs2.club
-*.usc-auth.net
+*.skin.club (all subdomains, API endpoints, wiki and community sites)
+*.cs2.club (product mirror, all subdomains)
+*.sc-auth.net (all subdomains, authentication services)
+*.usc-auth.net (all subdomains, authentication services)
 *.skyscanner.net
 3rd party services hosted at *.sophos.com
 *.soundcloud.org

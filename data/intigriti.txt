@@ -103,6 +103,10 @@ HelloFax.com
 com.dropbox.dash
 dash.ai
 dash.dropbox.com
+https://docs.google.com/spreadsheets/d/1CzscF67guNFMy-L_v79ng2mW36dQWb2rQSbK540j-ys/edit?gid=1208823298#gid=1208823298
+https://docs.google.com/spreadsheets/d/1CzscF67guNFMy-L_v79ng2mW36dQWb2rQSbK540j-ys/edit?gid=1281087877#gid=1281087877
+https://docs.google.com/spreadsheets/d/1CzscF67guNFMy-L_v79ng2mW36dQWb2rQSbK540j-ys/edit?gid=1767553194#gid=1767553194
+https://docs.google.com/spreadsheets/d/1CzscF67guNFMy-L_v79ng2mW36dQWb2rQSbK540j-ys/edit?gid=1817816238#gid=1817816238
 my.eurid.eu
 https://portal.exoscale.com/
  https://api-*exoscale.com/v2
@@ -346,18 +350,6 @@ vikingco.be
 vikingdeals.be
 vikinglab.be
 forms.mobilevikings.be
-Host GPU visibility or state from containers granted GPU access
- new CDI-based architecture
-All Other NVIDIA Container Toolkit Assets
-libNVVM API
-Nsight Systems
-NVIDIA Nsight Developer Tools
-NVRTC library
-CUDA Libraries
-NVCC
-nvJitLink APIs
-CUDA Runtime APIs
-CUDA Driver APIs
 https://platform.nexo.com/api/1/create_recurring_payment
 https://platform.nexo.com/api/1/exchange_order
 https://platform.nexo.com/api/1/exchange_request_quote

@@ -2307,7 +2307,7 @@ mfa.simplisafe.com
 api.simplisafe.com (App Endpoints)
 api.services.simplisafe.com (App Endpoints)
 media.simplisafe.com
-SKIN.CLUB Steam Integration
+Steam Integration (our trade bot accounts and the services that run them, how we store and use our Steam API keys, and how we create, verify and credit trade offers)
 https://www.skroutz.gr
 All internet facing Sky UK/ROI assets
 All internet facing Sky Italy assets 

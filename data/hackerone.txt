@@ -2417,7 +2417,6 @@ com.amazon.helix.prod
 com.amazon.ihm.candycane
 com.amazon.imdb.tv.mobile.app
 com.amazon.kindle
-com.amazon.kisan.app
 com.amazon.mShop.android.business.shopping
 com.amazon.mShop.android.shopping
 com.amazon.minitv.android.app
