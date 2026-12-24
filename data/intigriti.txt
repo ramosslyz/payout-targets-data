@@ -354,18 +354,6 @@ forms.mobilevikings.be
 co.uk.getmondo
 www.monzo.com
 monzo.com
-Host GPU visibility or state from containers granted GPU access
- new CDI-based architecture
-All Other NVIDIA Container Toolkit Assets
-libNVVM API
-Nsight Systems
-NVIDIA Nsight Developer Tools
-NVRTC library
-CUDA Libraries
-NVCC
-nvJitLink APIs
-CUDA Runtime APIs
-CUDA Driver APIs
 https://platform.nexo.com/api/1/create_recurring_payment
 https://platform.nexo.com/api/1/exchange_order
 https://platform.nexo.com/api/1/exchange_request_quote
@@ -396,14 +384,6 @@ idp-url.nexuzhealth.be
 media.nexuzhealth.be/patient/ 
 https://associatie.kuleuven.be/inschrijvingen/oli_login_50000050
 https://webwsp.aps.kuleuven.be/sap/bc/ui5_ui5/sap/zc_oi_appl/
-api.personio-dev.com
-api.personio.com
-https://hug.personio.com
-https://sec-test-<intigriti handle>-<nn>.personio.de
-https://www.personio.com/free-trial/
-https://www.personio.de/kostenlos-testen/
-https://community.personio.com
-Other assets owned by Personio
 188.118.8.0/25
 94.107.237.192/26
  login-test.portofantwerpbruges.com/
@@ -529,14 +509,6 @@ www.transsicura.ch
 *transsicura.ch
 All other Web and mobile APPs owned by SBB 
 All other SBB owned IT assets
-staging.api.danalock.com
-Danalock Android
-Danalock IOS
-https://danalock.com/
-https://staging.airbnb.danalock.com/login
-https://api.danalock.com/swagger/index.html
-https://apps.apple.com/cz/app/my%C5%A1koda/id1632202810
-cz.skodaauto.myskoda
 www.socialdeal.nl
 Social Deal IOS APP
 https://partner.socialdeal.nl/
