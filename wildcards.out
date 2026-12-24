@@ -48,6 +48,9 @@
 *.akhwien.at
 *.aleenote.cn
 *.aleenote.com
+*.allegro.cz.allegrosandbox.pl
+*.allegro.pl.allegrosandbox.pl
+*.allegro.sk.allegrosandbox.pl
 *.amazon.ae
 *.amazon.ca
 *.amazon.cl
@@ -90,6 +93,8 @@
 *.apigatewayc.marriott.com
 *.apigwc.marriott.com
 *.app.asana.com
+*.app.personio-dev.com
+*.app.personio.com
 *.appmiral.com
 *.arc.io
 *.arlo.com (subdomains impacting production customer-facing services)
@@ -574,6 +579,7 @@
 *.moneyback.com.hk
 *.mongodb.com/*
 *.monopoly-poker.com
+*.monzo.com
 *.moobicast.com
 *.moobidesk.com
 *.moonpay.com
@@ -663,6 +669,10 @@
 *.paypal.com
 *.paypalcorp.com
 *.pci.shopifyinc.com
+*.personio-internal.de
+*.personio.de
+*.personio.tools
+*.personiowhistleblowing.com
 *.petbook-magazine.com/
 *.petbook.de
 *.piaservers.com
@@ -702,6 +712,7 @@
 *.preview.8x8.vc
 *.prijsmepper.nl
 *.privateinternetaccess.com
+*.prod-ffs.io
 *.prod.cloud.8x8.com
 *.prod.cloud.netflix.com
 *.prod.dradis.netflix.com
