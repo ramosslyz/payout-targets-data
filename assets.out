@@ -102,8 +102,6 @@
 *.apigatewayc.marriott.com
 *.apigwc.marriott.com
 *.app.asana.com
-*.app.personio-dev.com
-*.app.personio.com
 *.appmiral.com
 *.arc.io
 *.arlo.com (subdomains impacting production customer-facing services)
@@ -677,10 +675,6 @@
 *.paypal.com
 *.paypalcorp.com
 *.pci.shopifyinc.com
-*.personio-internal.de
-*.personio.de
-*.personio.tools
-*.personiowhistleblowing.com
 *.petbook-magazine.com/
 *.petbook.de
 *.piaservers.com
@@ -1085,7 +1079,6 @@
 1276296103
 1293674041
 1294578643
-1324809509
 1343620481
 1351179184
 140.95.0.0/16
@@ -1142,9 +1135,7 @@
 153.46.34.0/23
 153.46.48.0/22
 153.46.96.0/20
-1532153219
 1541949985
-1552455423
 1558129454
 1565428192
 1579372261
@@ -1154,7 +1145,6 @@
 1592204907
 1634080733
 1641486558
-1659883691
 167.187.0.0/16
 174.44.253.152/29
 18.184.198.198, 18.185.214.59, 18.194.109.179, 3.121.117.72, 3.121.138.10, 3.121.138.128, 3.121.138.134, 3.121.138.170, 3.121.138.33, 3.121.138.43, 3.124.248.208, 35.156.137.39
@@ -1274,10 +1264,8 @@
 64.84.60.0/24
 641062073
 6444040977
-6444868926
 6449737830
 6450553960
-6452192521
 645949180
 6462308655
 6464473474
@@ -1981,7 +1969,6 @@ Other Logitech Hardware/IoT
 Other Semrush Related Asset
 Other Spotify websites
 Other assets
-Other assets owned by Personio
 Other github.com/wordpress repos
 Other non-production infrastructure
 Other related e-commerce services
@@ -2406,7 +2393,6 @@ am.developer.monespacesante.fr
 am.editeur.preprod.monespacesante.fr
 am.monespacesante.fr
 am.preprod.monespacesante.fr
-amazon.speech.sim
 amazonpayinsurance.in
 amp-nba-dev.nba.com
 amp-nba-stage.nba.com
@@ -2545,8 +2531,6 @@ api.omise.co
 api.ort-one-pingone.com
 api.ovh.com
 api.paybox.sh
-api.personio-dev.com
-api.personio.com
 api.pns.hk
 api.portofantwerp.com
 api.portofantwerpbruges.com
@@ -3062,18 +3046,14 @@ com.amazon.amazonvideo.livingroom
 com.amazon.astro
 com.amazon.avod.thirdpartyclient
 com.amazon.clouddrive.photos
-com.amazon.dee.alexaonwearos
 com.amazon.dee.app
 com.amazon.enterprise.access.android
 com.amazon.firetv.recast.blaster.aosp
 com.amazon.flex.rabbit
 com.amazon.helix.prod
-com.amazon.ihm.candycane
-com.amazon.imdb.tv.mobile.app
 com.amazon.kindle
 com.amazon.mShop.android.business.shopping
 com.amazon.mShop.android.shopping
-com.amazon.minitv.android.app
 com.amazon.mp3
 com.amazon.mp3.automotiveOS
 com.amazon.music.tv
@@ -3085,12 +3065,9 @@ com.amazon.sft.rangoli.seller.app
 com.amazon.shopperpanel.android.mobile.app
 com.amazon.storm.lightning.client.aosp
 com.amazon.swa.mobileapp
-com.amazon.tahoe.freetime
 com.amazon.tahoe.grownups
 com.amazon.tails
 com.amazon.technician.android
-com.amazon.vendormobile.android
-com.amazon.vendormobile.india.android
 com.amazon.warhol.android
 com.amazon.ziggy.android
 com.anchorfminc.Anchor
@@ -3203,7 +3180,6 @@ com.heytap.xgame
 com.hilton.android.hhonors
 com.hotornot.app
 com.hypr.one
-com.imdbtv.livingroom
 com.immediasemi.android.blink
 com.instacart.client
 com.jellybtn.boardkings
@@ -3217,7 +3193,6 @@ com.kitkagames.fallbuddies
 com.konylabs.capitalone
 com.larksuite.suite
 com.linkedin.android
-com.localqueen
 com.logitech.circle
 com.logitech.logue
 com.logitech.ueboom
@@ -4517,7 +4492,6 @@ https://communities.epicgames.com
 https://community.etsy.com
 https://community.exoscale.com/
 https://community.oppo.com/
-https://community.personio.com
 https://communityin.oppo.com/
 https://company.vinted.com
 https://compulsoryunits.monash.edu/
@@ -5014,7 +4988,6 @@ https://hr.neogov.com
 https://hr.prosus.com/
 https://hu.harmanaudio.com
 https://hub.immutable.com/
-https://hug.personio.com
 https://hytale.com/
 https://hytale.dev/
 https://ibconnect.internetbrands.com
@@ -6269,7 +6242,6 @@ https://screenplayer.20min.ch
 https://sdk-h1.unico.io/createprocess
 https://se.harmanaudio.com
 https://search-api.bookbeat.com
-https://sec-test-<intigriti handle>-<nn>.personio.de
 https://secumails.gesundheitsverbund.at
 https://secure-iphone-xml.booking.com/json/
 https://secure-signals-client-side-integ.uidapi.com/
@@ -6774,8 +6746,6 @@ https://www.pacsun.me/
 https://www.paddle.com
 https://www.partycasino.com
 https://www.partypoker.com
-https://www.personio.com/free-trial/
-https://www.personio.de/kostenlos-testen/
 https://www.pexels.com/
 https://www.pinelabs.ae
 https://www.pinelabs.com
@@ -6790,6 +6760,7 @@ https://www.privateinternetaccess.com/download/mac-vpn
 https://www.privateinternetaccess.com/download/windows-vpn
 https://www.proptrack.com
 https://www.proptrack.com.au
+https://www.qatarvisacenter.com/
 https://www.quintoandar.com.br/*
 https://www.realcommercial.com.au/
 https://www.recordedfuture.com
