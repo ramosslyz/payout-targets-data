@@ -120,10 +120,6 @@ sks-*.exo.io
 *.superdrug.com
 *.savers.co.uk
 *.theperfumeshop.com
-*.weareone.world
-*.stag.tomorrowland.com
-*.stag.weareone.world
-*.tomorrowland.com
 *.trouw.nl
 *.tweakblogs.net
 *.tweakers.net
