@@ -102,6 +102,8 @@
 *.apigatewayc.marriott.com
 *.apigwc.marriott.com
 *.app.asana.com
+*.app.personio-dev.com
+*.app.personio.com
 *.appmiral.com
 *.arc.io
 *.arlo.com (subdomains impacting production customer-facing services)
@@ -665,6 +667,10 @@
 *.paypal.com
 *.paypalcorp.com
 *.pci.shopifyinc.com
+*.personio-internal.de
+*.personio.de
+*.personio.tools
+*.personiowhistleblowing.com
 *.petbook-magazine.com/
 *.petbook.de
 *.piaservers.com
@@ -1940,6 +1946,7 @@ Other Logitech Hardware/IoT
 Other Semrush Related Asset
 Other Spotify websites
 Other assets
+Other assets owned by Personio
 Other github.com/wordpress repos
 Other non-production infrastructure
 Other related e-commerce services
@@ -2482,6 +2489,8 @@ api.neon.opera.com/pub
 api.ort-one-pingone.com
 api.ovh.com
 api.paybox.sh
+api.personio-dev.com
+api.personio.com
 api.pns.hk
 api.portofantwerp.com
 api.portofantwerpbruges.com
@@ -4422,6 +4431,7 @@ https://communities.epicgames.com
 https://community.etsy.com
 https://community.exoscale.com/
 https://community.oppo.com/
+https://community.personio.com
 https://communityin.oppo.com/
 https://company.vinted.com
 https://compulsoryunits.monash.edu/
@@ -4917,6 +4927,7 @@ https://hr.neogov.com
 https://hr.prosus.com/
 https://hu.harmanaudio.com
 https://hub.immutable.com/
+https://hug.personio.com
 https://hytale.com/
 https://hytale.dev/
 https://ibconnect.internetbrands.com
@@ -6171,6 +6182,7 @@ https://screenplayer.20min.ch
 https://sdk-h1.unico.io/createprocess
 https://se.harmanaudio.com
 https://search-api.bookbeat.com
+https://sec-test-<intigriti handle>-<nn>.personio.de
 https://secumails.gesundheitsverbund.at
 https://secure-iphone-xml.booking.com/json/
 https://secure-signals-client-side-integ.uidapi.com/
@@ -6675,6 +6687,8 @@ https://www.pacsun.me/
 https://www.paddle.com
 https://www.partycasino.com
 https://www.partypoker.com
+https://www.personio.com/free-trial/
+https://www.personio.de/kostenlos-testen/
 https://www.pexels.com/
 https://www.pinelabs.ae
 https://www.pinelabs.com

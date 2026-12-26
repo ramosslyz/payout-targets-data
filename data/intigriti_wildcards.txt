@@ -97,6 +97,12 @@ sks-*.exo.io
 *.dev.mobilevikings.be
 *.monzo.com
 *.prod-ffs.io
+*.app.personio-dev.com
+*.app.personio.com
+*.personio-internal.de
+*.personio.tools
+*.personio.de
+*.personiowhistleblowing.com
 *.portofantwerp.com
 *.portofantwerpbruges.com
 *.ripe.net

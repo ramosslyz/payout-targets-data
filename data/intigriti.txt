@@ -361,6 +361,14 @@ idp-url.nexuzhealth.be
 media.nexuzhealth.be/patient/ 
 https://associatie.kuleuven.be/inschrijvingen/oli_login_50000050
 https://webwsp.aps.kuleuven.be/sap/bc/ui5_ui5/sap/zc_oi_appl/
+api.personio-dev.com
+api.personio.com
+https://hug.personio.com
+https://sec-test-<intigriti handle>-<nn>.personio.de
+https://www.personio.com/free-trial/
+https://www.personio.de/kostenlos-testen/
+https://community.personio.com
+Other assets owned by Personio
 188.118.8.0/25
 94.107.237.192/26
  login-test.portofantwerpbruges.com/

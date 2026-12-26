@@ -90,6 +90,8 @@
 *.apigatewayc.marriott.com
 *.apigwc.marriott.com
 *.app.asana.com
+*.app.personio-dev.com
+*.app.personio.com
 *.appmiral.com
 *.arc.io
 *.arlo.com (subdomains impacting production customer-facing services)
@@ -653,6 +655,10 @@
 *.paypal.com
 *.paypalcorp.com
 *.pci.shopifyinc.com
+*.personio-internal.de
+*.personio.de
+*.personio.tools
+*.personiowhistleblowing.com
 *.petbook-magazine.com/
 *.petbook.de
 *.piaservers.com
