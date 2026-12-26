@@ -543,16 +543,6 @@ Any related Torfs domain
 myaccount.trouw.nl
 www.trouw.nl
 www.trouw.nl/abonnementen
-API's
-Sockets
-Mobile Applications
-player.vrt.be
-profiel.vrt.be
-sporza.be
-vrt.be/interactie/121-chat/
-vrt.be/vrtmax
-vrt.be/vrtnws
-Brand Sites
 myaccount.vtm.be
 vtm.be/vtmgo
 vtmgo.be
