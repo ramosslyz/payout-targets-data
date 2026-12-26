@@ -34,16 +34,6 @@
 *.dpgmedia.nl
 *.demorgen.be
 *.volkskrant.nl
-*.docsend.com
-*.dropbox.com
-*.dropboxer.net
-*.dropboxforum.com
-*.dropboxpartners.com
-*.hellofax.com
-*.hellosign.com
-*.helloworks.com
-*.reclaim.ai
-*.dash.ai
 *.das.eu
 *.dns.eu
 *.eurid.eu
@@ -107,7 +97,6 @@ sks-*.exo.io
 *.dev.mobilevikings.be
 *.monzo.com
 *.prod-ffs.io
-*.nexuzhealth.*
 *.portofantwerp.com
 *.portofantwerpbruges.com
 *.ripe.net

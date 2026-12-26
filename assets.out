@@ -230,7 +230,6 @@
 *.dailyadvent.com
 *.dancecentral.com
 *.das.eu
-*.dash.ai
 *.data.api.platform.here.com
 *.dbt.com
 *.dbtlabs.com
@@ -254,7 +253,6 @@
 *.directverify.in
 *.district.in
 *.dns.eu
-*.docsend.com
 *.docswallet.com
 *.doctolib.(fr|de|it|com|net)
 *.doj.io
@@ -264,10 +262,6 @@
 *.dpgmedia.nl
 *.drogas.lt
 *.drogas.lv
-*.dropbox.com
-*.dropboxer.net
-*.dropboxforum.com
-*.dropboxpartners.com
 *.dropmix.com
 *.dropxl.com
 *.duokan.com
@@ -402,9 +396,6 @@
 *.happening.dev
 *.harmonixmusic.com
 *.harmonyremote.com
-*.hellofax.com
-*.hellosign.com
-*.helloworks.com
 *.here.com
 *.hereapi.com
 *.hey.bild.de
@@ -613,7 +604,6 @@
 *.newegg.ca
 *.newegg.com
 *.nextcapital.com
-*.nexuzhealth.*
 *.nflxext.com
 *.nflximg.net
 *.nflxso.net
@@ -739,7 +729,6 @@
 *.recko.io
 *.reckoproduction.com
 *.reckostaging.com
-*.reclaim.ai
 *.redecor.com
 *.registry.eu
 *.rekap.8x8.com
@@ -1054,7 +1043,6 @@
 1052238659
 1057338687
 107.167.96.0/19
-1080074001
 1080248000
 1089294040
 1091010942
@@ -1198,7 +1186,6 @@
 3.223.149.182
 302584613
 319881193
-327630330
 328407587
 335187483
 336381998
@@ -1263,7 +1250,6 @@
 641062073
 6444040977
 6449737830
-6450553960
 645949180
 6462308655
 6464473474
@@ -1326,7 +1312,6 @@ API & SDKs
 API Playground
 API Shield
 API calls going to disco-api from https://www.tagesanzeiger.ch 
-API's
 AS16314
 AS6720 1/2
 AS6720 2/2
@@ -1464,7 +1449,6 @@ Bot Management
 Box Drive
 Box Tools
 Braintree SDK
-Brand Sites
 Broken Link
 Browser Isolation
 BuddyPress Core
@@ -1591,8 +1575,6 @@ Drogas Latvia Android
 Drogas Latvia iOS
 Drogas Lithuania Android
 Drogas Lithuania iOS
-Dropbox Desktop Application
-Dropbox.com
 EOS C# SDK
 Echo Family Devices
 EdgeMAX
@@ -1717,8 +1699,6 @@ HEY.exe
 HYPR Workforce Access.app
 Harmony Remote Software
 Harmony Remotes
-HelloFax.com
-HelloSign.com
 Hilton Franchised Properties
 Hilton Third Party Applications - *.hilton.com
 HubSpot Android Mobile App
@@ -1860,7 +1840,6 @@ Mi TV
 Mi TV Box
 Mi/Redmi Phone
 Microsites
-Mobile Applications
 Mobile Apps
 Moneyback Android
 Moneyback iOS
@@ -2082,7 +2061,6 @@ Skyscanner iOS app
 Smart Contract: Solana - EQYRmLmkE7G7a2WQyojwrXg4SeguypCdnbm3ecncizsd
 Smart Contract: Solana mainnet - xoUSDq85Rjsb6SbUwJyreFgeWQvxdkT7R3c3g7s6p5Y
 Social Deal IOS APP
-Sockets
 Software Supply Chain
 Software: Mali GPU Kernel Driver
 Solarbank 2 E1600 Pro
@@ -2446,7 +2424,6 @@ api.dmp.gouv.fr
 api.doppler.com
 api.drogas.lt
 api.drogas.lv
-api.dropbox.com
 api.editeur.preprod.monespacesante.fr
 api.epik.com
 api.evernote.com
@@ -2574,7 +2551,6 @@ apix.vodafone.om
 app*.hubspot.com
 app-*.easy4ipcloud.com
 app-insiders.marriott.com
-app.Reclaim.ai
 app.aikido.dev
 app.basecamp.com
 app.box.com
@@ -2741,9 +2717,6 @@ bdu-gw-cf.euce1.indriverapp.com
 bdu-gw-scf.euce1.indriverapp.com
 be.delen.digital
 be.gamma.app.android
-be.nexuzhealth.mobile.cpv
-be.nexuzhealth.mobile.kws
-be.nexuzhealth.mobile.mynexuz
 beacon.netflix.com
 bealegend.nba.com
 beamitmobile.com
@@ -3087,8 +3060,6 @@ com.creditkarma.mobile.international
 com.dd.doordash
 com.deribit
 com.dolap.android
-com.dropbox.android
-com.dropbox.dash
 com.eero.android
 com.einnovation.temu
 com.evernote
@@ -3467,9 +3438,7 @@ cyberghost.app
 cyberghost.com
 d-you Wallet Android Test
 d-you Wallet iOS Test
-dash.ai
 dash.cloudflare.com
-dash.dropbox.com
 dashboard.doppler.com
 dashboard.mergify.com
 dashboard.plaid.com
@@ -3577,7 +3546,6 @@ docs.launchdarkly.com
 docs.nextcloud.com
 docs.redoxengine.com
 docs.superhuman.com
-docsend.com
 docuflow.stg.inspectorio.com
 doordash.DoorDashConsumer
 doppler
@@ -3592,7 +3560,6 @@ dream-qa.wnba.com
 dream-qa2.wnba.com
 dream.wnba.com
 drive.wolt.com
-dropbox.com/paper
 dwhreports.nba.com
 dwy.visa.com
 e-Commerce
@@ -4539,6 +4506,10 @@ https://dk.jbl.com
 https://docker-staging.adstruc.com
 https://docs.bugcrowd.com/
 https://docs.eazybi.com/
+https://docs.google.com/spreadsheets/d/1CzscF67guNFMy-L_v79ng2mW36dQWb2rQSbK540j-ys/edit?gid=1208823298#gid=1208823298
+https://docs.google.com/spreadsheets/d/1CzscF67guNFMy-L_v79ng2mW36dQWb2rQSbK540j-ys/edit?gid=1281087877#gid=1281087877
+https://docs.google.com/spreadsheets/d/1CzscF67guNFMy-L_v79ng2mW36dQWb2rQSbK540j-ys/edit?gid=1767553194#gid=1767553194
+https://docs.google.com/spreadsheets/d/1CzscF67guNFMy-L_v79ng2mW36dQWb2rQSbK540j-ys/edit?gid=1817816238#gid=1817816238
 https://docs.keeper.io/en/keeperpam
 https://docs.keeper.io/en/keeperpam/commander-cli/overview
 https://docs.keeper.io/en/keeperpam/privileged-access-manager/getting-started/gateways
@@ -7025,7 +6996,6 @@ ksuite.infomaniak.com
 ksuite.infomaniak.com/*/kdrive/*/preview/*
 kubernetes-csi.github.io
 kubernetes.io
-kws-companion/id1342124012
 kyc-onboarding.booking.com
 kyc.a.exodus.io
 l75pvbdyjo.infomaniak.site
@@ -7060,7 +7030,6 @@ link.tw.coupang.com
 links.geneva-staging.chat
 links.geneva-staging.com
 links.portswigger.net
-liquidfiles.nexuzhealth.com
 lirportal.ripe.net
 listing.here.com
 lists.nextcloud.com
@@ -7348,8 +7317,6 @@ myaccount.volkskrant.nl
 myaccount.vtm.be
 myanmar.visa.com
 myconnect.com.au
-mynexuz.be
-mynexuzhealth/id1459856321
 myself.coupang.com
 myself.tw.coupang.com
 mystics-dev.wnba.com
@@ -7636,7 +7603,6 @@ playcanvas.com
 player-login.unity.com
 player-radio.infomaniak.com
 player.vimeo.com
-player.vrt.be
 playerhealthvideo.nba.com
 playwonderbox.com
 playwonderbox.com.br
@@ -7702,7 +7668,6 @@ prod.meeshoapi.com
 prod.ros.rockstargames.com
 production.plaid.com
 professionnels.vaccination-info-service.fr
-profiel.vrt.be
 profile-photos-us-east-2.hackerone-user-content.com
 profile-photos.hackerone-user-content.com
 profile.playstation.com
@@ -8013,7 +7978,6 @@ shop.wyndhamvacationownership.trisept.travel
 shopify.plus
 shopifyinbox.com
 shoppers.instacart.com
-sign.dropbox.com
 signin.auth.welt.de
 signup.sendgrid.com
 simperium.com
@@ -8064,7 +8028,6 @@ speelgoedfolder.kruidvat.be
 speelgoedfolder.kruidvat.nl
 splunk-phantom-nlb.marriott.com
 spnv-app-gateway.coupangpay.com
-sporza.be
 ssn-lb-cf.africa.afso1.aws.indriverapp.com
 ssn-lb-scf.sa.apse1.aws.indriverapp.com
 sso.8x8.com
@@ -8375,9 +8338,6 @@ vote.nba.com
 voyageai.com
 vpn.mobilevikings.be
 vroid.com
-vrt.be/interactie/121-chat/
-vrt.be/vrtmax
-vrt.be/vrtnws
 vth.nba.com
 vtm.be/vtmgo
 vtmgo.be

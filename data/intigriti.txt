@@ -87,22 +87,10 @@ www.cadelam.be
 www.cadelux.lu/en 
 www.delen.bank
 www.delen.be/en 
-api.dropbox.com
-Dropbox.com
-HelloSign.com
-sign.dropbox.com
-1080074001
-327630330
-app.Reclaim.ai
-com.dropbox.android
-docsend.com
-Dropbox Desktop Application
-dropbox.com/paper
-HelloFax.com
-6450553960
-com.dropbox.dash
-dash.ai
-dash.dropbox.com
+https://docs.google.com/spreadsheets/d/1CzscF67guNFMy-L_v79ng2mW36dQWb2rQSbK540j-ys/edit?gid=1208823298#gid=1208823298
+https://docs.google.com/spreadsheets/d/1CzscF67guNFMy-L_v79ng2mW36dQWb2rQSbK540j-ys/edit?gid=1281087877#gid=1281087877
+https://docs.google.com/spreadsheets/d/1CzscF67guNFMy-L_v79ng2mW36dQWb2rQSbK540j-ys/edit?gid=1767553194#gid=1767553194
+https://docs.google.com/spreadsheets/d/1CzscF67guNFMy-L_v79ng2mW36dQWb2rQSbK540j-ys/edit?gid=1817816238#gid=1817816238
 my.eurid.eu
 https://portal.exoscale.com/
  https://api-*exoscale.com/v2
@@ -368,13 +356,6 @@ https://platform.nexo.com/api/trading/advanced/facade/api/v1/order/futures
 https://platform.nexo.com/api/trading/advanced/facade/api/v1/withdraw
 https://nexo.com/
 https://platform.nexo.com/
-be.nexuzhealth.mobile.cpv
-be.nexuzhealth.mobile.kws
-be.nexuzhealth.mobile.mynexuz
-kws-companion/id1342124012
-mynexuz.be
-mynexuzhealth/id1459856321
-liquidfiles.nexuzhealth.com
 idp-url.nexuzhealth.be
  idp-contact.nexuzhealth.be
 media.nexuzhealth.be/patient/ 
@@ -562,16 +543,6 @@ Any related Torfs domain
 myaccount.trouw.nl
 www.trouw.nl
 www.trouw.nl/abonnementen
-API's
-Sockets
-Mobile Applications
-player.vrt.be
-profiel.vrt.be
-sporza.be
-vrt.be/interactie/121-chat/
-vrt.be/vrtmax
-vrt.be/vrtnws
-Brand Sites
 myaccount.vtm.be
 vtm.be/vtmgo
 vtmgo.be
