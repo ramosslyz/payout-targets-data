@@ -102,8 +102,6 @@
 *.apigatewayc.marriott.com
 *.apigwc.marriott.com
 *.app.asana.com
-*.app.personio-dev.com
-*.app.personio.com
 *.appmiral.com
 *.arc.io
 *.arlo.com (subdomains impacting production customer-facing services)
@@ -667,10 +665,6 @@
 *.paypal.com
 *.paypalcorp.com
 *.pci.shopifyinc.com
-*.personio-internal.de
-*.personio.de
-*.personio.tools
-*.personiowhistleblowing.com
 *.petbook-magazine.com/
 *.petbook.de
 *.piaservers.com
@@ -1318,6 +1312,7 @@ API & SDKs
 API Playground
 API Shield
 API calls going to disco-api from https://www.tagesanzeiger.ch 
+API's
 AS16314
 AS6720 1/2
 AS6720 2/2
@@ -1455,6 +1450,7 @@ Bot Management
 Box Drive
 Box Tools
 Braintree SDK
+Brand Sites
 Broken Link
 Browser Isolation
 BuddyPress Core
@@ -1846,6 +1842,7 @@ Mi TV
 Mi TV Box
 Mi/Redmi Phone
 Microsites
+Mobile Applications
 Mobile Apps
 Moneyback Android
 Moneyback iOS
@@ -1946,7 +1943,6 @@ Other Logitech Hardware/IoT
 Other Semrush Related Asset
 Other Spotify websites
 Other assets
-Other assets owned by Personio
 Other github.com/wordpress repos
 Other non-production infrastructure
 Other related e-commerce services
@@ -2068,6 +2064,7 @@ Skyscanner iOS app
 Smart Contract: Solana - EQYRmLmkE7G7a2WQyojwrXg4SeguypCdnbm3ecncizsd
 Smart Contract: Solana mainnet - xoUSDq85Rjsb6SbUwJyreFgeWQvxdkT7R3c3g7s6p5Y
 Social Deal IOS APP
+Sockets
 Software Supply Chain
 Software: Mali GPU Kernel Driver
 Solarbank 2 E1600 Pro
@@ -2489,8 +2486,6 @@ api.neon.opera.com/pub
 api.ort-one-pingone.com
 api.ovh.com
 api.paybox.sh
-api.personio-dev.com
-api.personio.com
 api.pns.hk
 api.portofantwerp.com
 api.portofantwerpbruges.com
@@ -4431,7 +4426,6 @@ https://communities.epicgames.com
 https://community.etsy.com
 https://community.exoscale.com/
 https://community.oppo.com/
-https://community.personio.com
 https://communityin.oppo.com/
 https://company.vinted.com
 https://compulsoryunits.monash.edu/
@@ -4927,7 +4921,6 @@ https://hr.neogov.com
 https://hr.prosus.com/
 https://hu.harmanaudio.com
 https://hub.immutable.com/
-https://hug.personio.com
 https://hytale.com/
 https://hytale.dev/
 https://ibconnect.internetbrands.com
@@ -6182,7 +6175,6 @@ https://screenplayer.20min.ch
 https://sdk-h1.unico.io/createprocess
 https://se.harmanaudio.com
 https://search-api.bookbeat.com
-https://sec-test-<intigriti handle>-<nn>.personio.de
 https://secumails.gesundheitsverbund.at
 https://secure-iphone-xml.booking.com/json/
 https://secure-signals-client-side-integ.uidapi.com/
@@ -6687,8 +6679,6 @@ https://www.pacsun.me/
 https://www.paddle.com
 https://www.partycasino.com
 https://www.partypoker.com
-https://www.personio.com/free-trial/
-https://www.personio.de/kostenlos-testen/
 https://www.pexels.com/
 https://www.pinelabs.ae
 https://www.pinelabs.com
@@ -7617,6 +7607,7 @@ playcanvas.com
 player-login.unity.com
 player-radio.infomaniak.com
 player.vimeo.com
+player.vrt.be
 playerhealthvideo.nba.com
 playwonderbox.com
 playwonderbox.com.br
@@ -7682,6 +7673,7 @@ prod.meeshoapi.com
 prod.ros.rockstargames.com
 production.plaid.com
 professionnels.vaccination-info-service.fr
+profiel.vrt.be
 profile-photos-us-east-2.hackerone-user-content.com
 profile-photos.hackerone-user-content.com
 profile.playstation.com
@@ -8042,6 +8034,7 @@ speelgoedfolder.kruidvat.be
 speelgoedfolder.kruidvat.nl
 splunk-phantom-nlb.marriott.com
 spnv-app-gateway.coupangpay.com
+sporza.be
 ssn-lb-cf.africa.afso1.aws.indriverapp.com
 ssn-lb-scf.sa.apse1.aws.indriverapp.com
 sso.8x8.com
@@ -8352,6 +8345,9 @@ vote.nba.com
 voyageai.com
 vpn.mobilevikings.be
 vroid.com
+vrt.be/interactie/121-chat/
+vrt.be/vrtmax
+vrt.be/vrtnws
 vth.nba.com
 vtm.be/vtmgo
 vtmgo.be
