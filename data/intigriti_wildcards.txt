@@ -51,7 +51,6 @@ sks-*.exo.io
 *.hereapi.com
 *.scbe.api.here.com
 *.here.com
-*.hln.be
 *.parool.nl
 *.humo.be
 *.iciparisxl.lu

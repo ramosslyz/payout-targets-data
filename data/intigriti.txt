@@ -116,12 +116,6 @@ interactive.data.api.platform.here.com
 Leaked/Compromised Employee Credentials
 Leaked Service Credentials
 All other related services owned by HERE
-hln.be/inloggen
-hln.be/login
-hln.be/registreren
-hln.be
-myaccount.hln.be
-www.hln.be
 myaccount.parool.nl
 shop.parool.nl
 www.parool.nl
