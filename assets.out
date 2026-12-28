@@ -1,4 +1,3 @@
- *.rivian.com
  Finicity Connect
  Mobile Apps
  Other Urban Company properties and passive findings on non-production hosts
@@ -1992,8 +1991,6 @@ Reno16 Pro 5G
 Reno16c 5G
 Ring Alarm
 Ring Smart Lighting Bridge
-Rivian Android Application
-Rivian iOS Application
 Roblox Client
 Roblox Engine
 Roblox Studio
@@ -2700,7 +2697,6 @@ balance-api.eu-east-1.indriverapp.com
 ballistic.com
 ballistic.com.br
 basecamp-setup.exe
-basecamp.rivian.com
 bbPress Core
 bc-cf.latam-co.saea1.aws.indriverapp.com
 bc-gw-cf.latam-pe.saea1.aws.indriverapp.com
@@ -4355,7 +4351,6 @@ https://bugcrowd.lucky.felixforus.ca
 https://bugs.opera.com/
 https://bullish.com/
 https://business-staging.getmoneytree.com/
-https://business.rivian.com/api
 https://businessportal.origin.com.au
 https://butlerfortrello.com/
 https://c.realme.com/eg/
@@ -4422,6 +4417,7 @@ https://confluence.requirementyogi.com
 https://connect.monash.edu
 https://connect.paymaya.com/
 https://connect.soundcloud.com
+https://connect.tasheer.com
 https://consensus2026.sandbox.events.coindesk.com/
 https://console-stage.neon.build/
 https://console.aiven.io/login
@@ -5858,6 +5854,8 @@ https://onboard.neogov.com
 https://onchain.cc/
 https://one-sit.uat.proptrack.com/
 https://one.newrelic.com
+https://one.pinelabs.com
+https://oneapi.pinelabs.com
 https://online.monash.edu/
 https://online.srilankaevisa.lk/lka/en/login
 https://oos.eu-west-2.outscale.com
@@ -6137,9 +6135,6 @@ https://research.monash.edu/
 https://researchmgt.monash.edu/
 https://resume.com
 https://ring.com/*
-https://rivian.com/api/gql/content/graphql
-https://rivian.com/api/gql/gateway/graphql
-https://rivian.com/api/gql/orders/graphql
 https://ro.harmanaudio.com
 https://s.usaa.com/
 https://s1.utv.usaa.com
@@ -6223,6 +6218,9 @@ https://soundcloud.com
 https://soundcloud.org
 https://speeddials.opera.com
 https://spleen.registry.org.au
+https://springboard-growthx.prod.pinelabs.com
+https://springboard.pinelabs.com
+https://springboardmdp.pinelabs.com
 https://sprint.com
 https://src.mastercard.com/*
 https://src.mastercard.com/profile/enroll
@@ -6354,7 +6352,6 @@ https://v.utv.usaa.com
 https://valuations-sit.uat.proptrack.com
 https://vault-staging.getmoneytree.com
 https://vault.chiatest.net/
-https://vc.tasheer.com/
 https://vcor.registry.org.au/
 https://vendor.riskrecon.com
 https://vendor.riskrecon.eu
@@ -7851,7 +7848,6 @@ ripcity-qa.gleague.nba.com
 ripcity.gleague.nba.com
 rise-api.stg.inspectorio.com
 rise.stg.inspectorio.com
-rivian.com
 rma.ui.com
 rnhelpcenter.rocketnow.co.jp
 ro.superbet.games

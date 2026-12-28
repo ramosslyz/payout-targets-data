@@ -449,6 +449,11 @@ https://api.pluralonline.com
 https://api.pluralpay.in
 https://pinepg.in
 https://pluralcheckout.pinepg.in
+https://one.pinelabs.com
+https://oneapi.pinelabs.com
+https://springboard-growthx.prod.pinelabs.com
+https://springboard.pinelabs.com
+https://springboardmdp.pinelabs.com
 api.privateinternetaccess.com
 https://privateinternetaccess.com/api/client/v5
 PIA VPN servers
@@ -507,7 +512,7 @@ https://online.srilankaevisa.lk/lka/en/login
 https://vfs.mioot.com/
 https://vfseu.mioot.com/
 https://indonesiavoa.vfsevisa.id/
-https://vc.tasheer.com/
+https://connect.tasheer.com
 https://cicforms.mioot.com/
 https://vfsforms.mioot.com/
 https://mohesr.vfsglobal.com/forms/CVUAE/admin/

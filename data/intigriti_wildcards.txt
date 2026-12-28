@@ -97,7 +97,6 @@ sks-*.exo.io
 *.portofantwerp.com
 *.portofantwerpbruges.com
 *.ripe.net
- *.rivian.com
 *.swisspass.ch
 *.sbb.ch
 *.superdrug.com
