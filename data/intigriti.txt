@@ -61,7 +61,6 @@ aff.capital.com
 go.capital.com
 register.capital.com
 careers.capital.com
-Any related DPG media domain
 myaccount.demorgen.be
 www.demorgen.be
 www.demorgen.be/abonnementen

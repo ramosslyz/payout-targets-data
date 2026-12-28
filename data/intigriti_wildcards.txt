@@ -30,8 +30,6 @@
 *.backend-capital.com
 *.capital.com
 *.itcapital.io
-*.dpgmedia.be
-*.dpgmedia.nl
 *.demorgen.be
 *.volkskrant.nl
 *.das.eu

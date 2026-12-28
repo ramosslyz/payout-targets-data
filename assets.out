@@ -258,8 +258,6 @@
 *.doj.io
 *.dojo.me
 *.download.originenergy.com.au
-*.dpgmedia.be
-*.dpgmedia.nl
 *.drogas.lt
 *.drogas.lv
 *.dropmix.com
@@ -1388,7 +1386,6 @@ Any public (Internet-facing) infrastructure owned and operated by Palantir.
 Any public cloud (e.g. Amazon AWS, Microsoft Azure) resource or infrastructure operated and managed by Palantir.
 Any public cloud resource or infrastructure operated and managed by REI.
 Any publicly accessible Tripadvisor web asset or host (domains, ip space, etc) - except for assets listed as Out-of-Scope below. 
-Any related DPG media domain
 Any related Torfs domain
 Any resource created or accessed with the Outscale Cloud on eu-west-2 region -  created by the Hunter
 Any subdomain application issue
