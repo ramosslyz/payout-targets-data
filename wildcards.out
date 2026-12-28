@@ -1,3 +1,4 @@
+ *.rivian.com
 (*.post.ch:80|*.post.ch:443) AND 194.41.128.0/17
 *-api-*.acronis.com
 *. vfsevisa.id
@@ -132,7 +133,6 @@
 *.bitdefender.com
 *.bitdefender.net
 *.bitgo.com
-*.bitmex.com
 *.blinkforhome.com/*
 *.blofin.com
 *.boardkingsgame.com
@@ -217,6 +217,7 @@
 *.dailyadvent.com
 *.dancecentral.com
 *.das.eu
+*.dash.ai
 *.data.api.platform.here.com
 *.dbt.com
 *.dbtlabs.com
@@ -240,13 +241,20 @@
 *.directverify.in
 *.district.in
 *.dns.eu
+*.docsend.com
 *.docswallet.com
 *.doctolib.(fr|de|it|com|net)
 *.doj.io
 *.dojo.me
 *.download.originenergy.com.au
+*.dpgmedia.be
+*.dpgmedia.nl
 *.drogas.lt
 *.drogas.lv
+*.dropbox.com
+*.dropboxer.net
+*.dropboxforum.com
+*.dropboxpartners.com
 *.dropmix.com
 *.dropxl.com
 *.duokan.com
@@ -312,7 +320,6 @@
 *.fareharbor.com
 *.fareharbor.engineering
 *.feednews.com
-*.fetlife.com
 *.fitbook.de
 *.flickr.com
 *.flipkey.com
@@ -381,6 +388,9 @@
 *.happening.dev
 *.harmonixmusic.com
 *.harmonyremote.com
+*.hellofax.com
+*.hellosign.com
+*.helloworks.com
 *.here.com
 *.hereapi.com
 *.hey.bild.de
@@ -462,13 +472,11 @@
 *.klaviyomsv.com/*
 *.korta.is
 *.kortathjonustan.is
-*.krisp.ai
 *.kruidvat.be
 *.kruidvat.nl
 *.kruidvatkids.nl
 *.labs.8x8.com
 *.lemonsqueezy.com
-*.libelle.nl
 *.link.com
 *.linktree-extensions.com
 *.logi.com
@@ -560,7 +568,6 @@
 *.moneyback.com.hk
 *.mongodb.com/*
 *.monopoly-poker.com
-*.monzo.com
 *.moobicast.com
 *.moobidesk.com
 *.moonpay.com
@@ -688,7 +695,6 @@
 *.preview.8x8.vc
 *.prijsmepper.nl
 *.privateinternetaccess.com
-*.prod-ffs.io
 *.prod.cloud.8x8.com
 *.prod.cloud.netflix.com
 *.prod.dradis.netflix.com
@@ -713,6 +719,7 @@
 *.recko.io
 *.reckoproduction.com
 *.reckostaging.com
+*.reclaim.ai
 *.redecor.com
 *.registry.eu
 *.rekap.8x8.com
@@ -811,6 +818,8 @@
 *.springtools.de
 *.srvcs.tumblr.com
 *.stadtwien.onmicrosoft.com
+*.stag.tomorrowland.com
+*.stag.weareone.world
 *.staging-airtableblocks.com
 *.staging.airtable.com
 *.staging.cloud.8x8.com
@@ -858,6 +867,7 @@
 *.tinderops.net
 *.tinderwebstaging.com
 *.tktnew.com
+*.tomorrowland.com
 *.toolsforhumanity.com
 *.tospotify.com
 *.trac.wordpress.org, *.svn.wordpress.org, *.git.wordpress.org
@@ -943,6 +953,7 @@
 *.watsons.vn
 *.wavecell.com
 *.wealthsimple.com
+*.weareone.world
 *.wellsfargo.com
 *.wellsfargoadvisors.com
 *.welt.de

@@ -129,7 +129,6 @@ Hilton Third Party Applications - *.hilton.com
 *.capitaloneshopping.com
 *.newegg.ca
 *.newegg.com
-*.krisp.ai
 *.whatnot.com
 *.khealth-test.com
 *.khealth.com
@@ -427,7 +426,6 @@ www.paypal-*.com
 *.skypoker.com
 *.skyvegas.com
 *.sportinglife.com
-*.bitmex.com
 *.adaptive-shield.com
 *.bionic.ai
 *.crowdstrike.com
@@ -583,7 +581,6 @@ www.paypal-*.com
 *.tinderwebstaging.com
 *.tstaging.com
 *.tstaging.tools
-*.fetlife.com
 *.grab-sure.com
 *.grab.co
 *.grab.com

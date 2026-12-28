@@ -6,8 +6,6 @@ app.aikido.dev
 myaccount.ad.nl
 www.ad.nl
 www.ad.nl/abonnementen
-Firmware: Mali Command Stream Frontend (CSF) Firmware
-Software: Mali GPU Kernel Driver
 newsos.com
 politico.eu
 adtechnology.axelspringer.com
@@ -61,6 +59,7 @@ aff.capital.com
 go.capital.com
 register.capital.com
 careers.capital.com
+Any related DPG media domain
 myaccount.demorgen.be
 www.demorgen.be
 www.demorgen.be/abonnementen
@@ -86,6 +85,22 @@ www.cadelam.be
 www.cadelux.lu/en 
 www.delen.bank
 www.delen.be/en 
+api.dropbox.com
+Dropbox.com
+HelloSign.com
+sign.dropbox.com
+1080074001
+327630330
+app.Reclaim.ai
+com.dropbox.android
+docsend.com
+Dropbox Desktop Application
+dropbox.com/paper
+HelloFax.com
+6450553960
+com.dropbox.dash
+dash.ai
+dash.dropbox.com
 https://docs.google.com/spreadsheets/d/1CzscF67guNFMy-L_v79ng2mW36dQWb2rQSbK540j-ys/edit?gid=1208823298#gid=1208823298
 https://docs.google.com/spreadsheets/d/1CzscF67guNFMy-L_v79ng2mW36dQWb2rQSbK540j-ys/edit?gid=1281087877#gid=1281087877
 https://docs.google.com/spreadsheets/d/1CzscF67guNFMy-L_v79ng2mW36dQWb2rQSbK540j-ys/edit?gid=1767553194#gid=1767553194
@@ -229,7 +244,6 @@ ecom-data.trekpleister.nl
 service.trekpleister.nl
 folder.trekpleister.nl
 www.prijsmepper.nl
-www.libelle.nl
 https://app.uma.money
 https://link.uma.me
 https://api.lightspark.com
@@ -327,10 +341,6 @@ vikingco.be
 vikingdeals.be
 vikinglab.be
 forms.mobilevikings.be
-1052238659
-co.uk.getmondo
-www.monzo.com
-monzo.com
 https://platform.nexo.com/api/1/create_recurring_payment
 https://platform.nexo.com/api/1/exchange_order
 https://platform.nexo.com/api/1/exchange_request_quote
@@ -460,6 +470,14 @@ https://github.com/RIPE-NCC/rpki-monitoring
 https://github.com/RIPE-NCC/rpki-ta-0
 Assets owned by RIPE NCC
 https://github.com/RIPE-NCC/rpki-commons
+https://business.rivian.com/api
+https://rivian.com/api/gql/content/graphql
+https://rivian.com/api/gql/gateway/graphql
+https://rivian.com/api/gql/orders/graphql
+Rivian iOS Application
+basecamp.rivian.com
+Rivian Android Application
+rivian.com
  Mobile Apps
 www.sbb.ch
 Mobile Apps
@@ -518,6 +536,24 @@ The Perfume Shop iOS
 campaign.theperfumeshop.com
 campaigns.theperfumeshop.com
 ecom-data.theperfumeshop.com
+cas.tomorrowland.com
+belgium.tomorrowland.com
+brasil.tomorrowland.com
+com.tomorrowland.oneworldradio
+globaljourney.tomorrowland.com
+my.tomorrowland.com
+one-world-radio-tomorrowland/id1485778856
+sp1y1tpaf1.execute-api.eu-west-1.amazonaws.com
+tlbe.prod.tomorrowland.com
+tlbr.prod.tomorrowland.com
+tlfr.prod.tomorrowland.com
+winter.tomorrowland.com
+winterpackages.tomorrowland.com
+www.tomorrowland.com
+store.tomorrowland.com
+brasil-store.tomorrowland.com
+components.stag.tomorrowland.com
+components.tomorrowland.com
 winkels.torfs.be
 www.schoenentorfs.be
 www.schoenentorfs.nl 

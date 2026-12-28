@@ -449,11 +449,6 @@ https://api.pluralonline.com
 https://api.pluralpay.in
 https://pinepg.in
 https://pluralcheckout.pinepg.in
-https://one.pinelabs.com
-https://oneapi.pinelabs.com
-https://springboard-growthx.prod.pinelabs.com
-https://springboard.pinelabs.com
-https://springboardmdp.pinelabs.com
 api.privateinternetaccess.com
 https://privateinternetaccess.com/api/client/v5
 PIA VPN servers

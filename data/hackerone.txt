@@ -2070,17 +2070,6 @@ com.newegg.app
 https://secure.newegg.com
 pmtcards.newegg.com
 secure.newegg.ca
-Other
-account.krisp.ai
-analytics.krisp.ai
-api.krisp.ai
-app.krisp.ai
-help-jp.krisp.ai
-help.krisp.ai
-https://download.krisp.ai/mac
-https://download.krisp.ai/win
-krisp.ai
-resources.krisp.ai
 Whatnot: Shop, Sell, Connect
 api.whatnot.com
 auction-service.whatnot.com
@@ -3224,9 +3213,6 @@ itv7.itv.com
 metrocompetitions.com
 rafflee.co.uk
 super6.skysports.com
-All Other BitMEX Assets
-testnet.bitmex.com
-www.bitmex.com
 CrowdStrike public infrastructure
 apps.apple.com/us/app/crowdstrike-falcon/id1458815656
 falcon-sandbox.com
@@ -3335,8 +3321,6 @@ horizonchase.com
 horizonchase.com.br
 horizonchaseturbo.com
 http://nexus.live.ucs.on.epicgames.com/
-http://urc-auth-uefn.live.ucs.on.epicgames.com/
-http://urc-uefn.live.ucs.on.epicgames.com
 https://communities.epicgames.com
 https://fn-commerce-live.eeef.live.use1a.on.epicgames.com/api/fn-commerce/
 https://fngw-svc-ds-livefn.ol.epicgames.net/api/magpie
@@ -3761,8 +3745,6 @@ secure-dfadmin.deriv.com
 smarttrader.deriv.com
 547702041
 com.tinder
-fetlife.com
-fetlifemail.com
 1142114207
 1257641454
 1343620481
