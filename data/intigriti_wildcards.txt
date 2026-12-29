@@ -1,7 +1,4 @@
 *.ad.nl
-*.allegro.cz.allegrosandbox.pl
-*.allegro.pl.allegrosandbox.pl
-*.allegro.sk.allegrosandbox.pl
 *.asadcdn.com
 *.hey.bild.de
 *.auth.bild.de
@@ -99,6 +96,12 @@ sks-*.exo.io
 *.acc.mobilevikings.be
 *.dev-pub.mobilevikings.be
 *.dev.mobilevikings.be
+*.app.personio-dev.com
+*.app.personio.com
+*.personio-internal.de
+*.personio.tools
+*.personio.de
+*.personiowhistleblowing.com
 *.portofantwerp.com
 *.portofantwerpbruges.com
 *.ripe.net
@@ -114,6 +117,9 @@ sks-*.exo.io
 *.tweakimg.net
 *.vtm.be
 *.vtmgo.be
+*.aww.be
+*.water-link.be
+*.mijnwater-link.be
 *.watsons.com.hk
 *.watsons.co.th
 *.watsons.com.tw
