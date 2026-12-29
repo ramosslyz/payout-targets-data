@@ -30,8 +30,6 @@
 *.backend-capital.com
 *.capital.com
 *.itcapital.io
-*.dpgmedia.be
-*.dpgmedia.nl
 *.demorgen.be
 *.volkskrant.nl
 *.docsend.com
@@ -53,14 +51,6 @@
 sos-*.exo.io
 sks-*.exo.io
 *.internal.exoscale.ch
-*.data.api.platform.here.com
-*.metrics.platform.here.com
-*.platform.here.com
-*.router.hereapi.com
-*.subp-router.hereapi.com
-*.hereapi.com
-*.scbe.api.here.com
-*.here.com
 *.parool.nl
 *.humo.be
 *.iciparisxl.lu
@@ -120,8 +110,6 @@ sks-*.exo.io
 *.tweakblogs.net
 *.tweakers.net
 *.tweakimg.net
-*.vtm.be
-*.vtmgo.be
 *.watsons.com.hk
 *.watsons.co.th
 *.watsons.com.tw
