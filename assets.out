@@ -9,7 +9,6 @@
  idp-contact.nexuzhealth.be
  login-test.portofantwerpbruges.com/
  mix.monash.edu 
- new CDI-based architecture
 (*.post.ch:80|*.post.ch:443) AND 194.41.128.0/17
 (se|fi|uk).bingo.com
 *-api-*.acronis.com
@@ -41,7 +40,6 @@
 *.accounts.realestate.com.au
 *.acronis.com
 *.acronis.work
-*.ad.nl
 *.adaptive-shield.com
 *.adminml.com
 *.adsrvr.org
@@ -103,6 +101,8 @@
 *.apigatewayc.marriott.com
 *.apigwc.marriott.com
 *.app.asana.com
+*.app.personio-dev.com
+*.app.personio.com
 *.appmiral.com
 *.arc.io
 *.arlo.com (subdomains impacting production customer-facing services)
@@ -230,7 +230,6 @@
 *.dailyadvent.com
 *.dancecentral.com
 *.das.eu
-*.dash.ai
 *.dbt.com
 *.dbtlabs.com
 *.dcfgateway.marriott.com
@@ -253,7 +252,6 @@
 *.directverify.in
 *.district.in
 *.dns.eu
-*.docsend.com
 *.docswallet.com
 *.doctolib.(fr|de|it|com|net)
 *.doj.io
@@ -261,10 +259,6 @@
 *.download.originenergy.com.au
 *.drogas.lt
 *.drogas.lv
-*.dropbox.com
-*.dropboxer.net
-*.dropboxforum.com
-*.dropboxpartners.com
 *.dropmix.com
 *.dropxl.com
 *.duokan.com
@@ -398,9 +392,6 @@
 *.happening.dev
 *.harmonixmusic.com
 *.harmonyremote.com
-*.hellofax.com
-*.hellosign.com
-*.helloworks.com
 *.hey.bild.de
 *.hey.com
 *.hicloudcam.com
@@ -484,6 +475,7 @@
 *.kruidvat.nl
 *.kruidvatkids.nl
 *.labs.8x8.com
+*.lansweeper.com
 *.lemonsqueezy.com
 *.link.com
 *.linktree-extensions.com
@@ -663,6 +655,10 @@
 *.paypal.com
 *.paypalcorp.com
 *.pci.shopifyinc.com
+*.personio-internal.de
+*.personio.de
+*.personio.tools
+*.personiowhistleblowing.com
 *.petbook-magazine.com/
 *.petbook.de
 *.piaservers.com
@@ -725,7 +721,6 @@
 *.recko.io
 *.reckoproduction.com
 *.reckostaging.com
-*.reclaim.ai
 *.redecor.com
 *.registry.eu
 *.rekap.8x8.com
@@ -822,8 +817,6 @@
 *.springtools.de
 *.srvcs.tumblr.com
 *.stadtwien.onmicrosoft.com
-*.stag.tomorrowland.com
-*.stag.weareone.world
 *.staging-airtableblocks.com
 *.staging.airtable.com
 *.staging.cloud.8x8.com
@@ -870,7 +863,6 @@
 *.tinderops.net
 *.tinderwebstaging.com
 *.tktnew.com
-*.tomorrowland.com
 *.toolsforhumanity.com
 *.tospotify.com
 *.trac.wordpress.org, *.svn.wordpress.org, *.git.wordpress.org
@@ -954,7 +946,6 @@
 *.watsons.vn
 *.wavecell.com
 *.wealthsimple.com
-*.weareone.world
 *.wellsfargo.com
 *.wellsfargoadvisors.com
 *.welt.de
@@ -1038,7 +1029,6 @@
 1032480595
 1057338687
 107.167.96.0/19
-1080074001
 1080248000
 1089294040
 1091010942
@@ -1182,7 +1172,6 @@
 3.223.149.182
 302584613
 319881193
-327630330
 328407587
 335187483
 336381998
@@ -1247,7 +1236,6 @@
 641062073
 6444040977
 6449737830
-6450553960
 645949180
 6462308655
 6464473474
@@ -1355,7 +1343,6 @@ All Assets (other than Blinkit)
 All Chime Assets
 All In Scope Targets
 All Motorola Devices running Android 13 and above. 
-All Other NVIDIA Container Toolkit Assets
 All internet facing Sky DACH assets
 All internet facing Sky Italy assets 
 All internet facing Sky UK/ROI assets
@@ -1462,9 +1449,6 @@ COUPANG LIVE CREATOR (AOS)
 COUPANG LIVE CREATOR (IOS)
 COUPANG PLAY (AOS)
 COUPANG PLAY (IOS)
-CUDA Driver APIs
-CUDA Libraries
-CUDA Runtime APIs
 Canva (Android)
 Canva (Chrome Extension)
 Canva (iOS)
@@ -1574,8 +1558,6 @@ Drogas Latvia Android
 Drogas Latvia iOS
 Drogas Lithuania Android
 Drogas Lithuania iOS
-Dropbox Desktop Application
-Dropbox.com
 EOS C# SDK
 Echo Family Devices
 EdgeMAX
@@ -1639,6 +1621,7 @@ FindX6
 FindX6Pro
 FindX7
 FindX7Ultra
+Fing desktop
 Finicity - OBB (Open Banking Business Service) 
 Finicity Decisioning
 Finicity- Data Services
@@ -1700,11 +1683,8 @@ HYPR Workforce Access.app
 Hardware
 Harmony Remote Software
 Harmony Remotes
-HelloFax.com
-HelloSign.com
 Hilton Franchised Properties
 Hilton Third Party Applications - *.hilton.com
-Host GPU visibility or state from containers granted GPU access
 HubSpot Android Mobile App
 HubSpot Sales Office 365 add-in
 HubSpot iOS Mobile App
@@ -1860,9 +1840,6 @@ Munkisrv Open Source Project
 NARZO 80 Lite 4G
 NARZO 80 Pro 5G
 NARZO 80x 5G
-NVCC
-NVIDIA Nsight Developer Tools
-NVRTC library
 Narzo 80 lite 5G
 Native: Urban Company smart appliances (smart locks, RO water purifiers, smart ACs)
 Neon-supported extensions
@@ -1890,7 +1867,6 @@ Notion Desktop App
 Notion Frontend
 Notion Integrations
 Notion MCP
-Nsight Systems
 OKX Android APK
 OKX Wallet Chrome Extension
 OKX Wallet Edge Add-ons
@@ -1947,6 +1923,7 @@ Other Logitech Hardware/IoT
 Other Semrush Related Asset
 Other Spotify websites
 Other assets
+Other assets owned by Personio
 Other github.com/wordpress repos
 Other non-production infrastructure
 Other related e-commerce services
@@ -2427,7 +2404,6 @@ api.dmp.gouv.fr
 api.doppler.com
 api.drogas.lt
 api.drogas.lv
-api.dropbox.com
 api.editeur.preprod.monespacesante.fr
 api.epik.com
 api.evernote.com
@@ -2459,6 +2435,7 @@ api.infomaniak.com
 api.instacart.com
 api.kruidvat.be
 api.kruidvat.nl
+api.lansweeper.com
 api.larksuite.com
 api.linkedin.com
 api.loanbuilder.com
@@ -2484,6 +2461,8 @@ api.neon.opera.com/pub
 api.ort-one-pingone.com
 api.ovh.com
 api.paybox.sh
+api.personio-dev.com
+api.personio.com
 api.pns.hk
 api.portofantwerp.com
 api.portofantwerpbruges.com
@@ -2553,7 +2532,6 @@ apix.vodafone.om
 app*.hubspot.com
 app-*.easy4ipcloud.com
 app-insiders.marriott.com
-app.Reclaim.ai
 app.aikido.dev
 app.basecamp.com
 app.box.com
@@ -2567,6 +2545,7 @@ app.drogas.lv
 app.expressmailguard.com
 app.faraday.ai
 app.files.com
+app.fing.com
 app.fizzy.do
 app.frontapp.com
 app.geneva-staging.chat
@@ -2579,6 +2558,8 @@ app.interseller.io
 app.koho.ca
 app.kruidvat.be
 app.kruidvat.nl
+app.lansweeper.com
+app.lansweeper.com/trial
 app.larksuite.com
 app.launchdarkly.com
 app.link.com
@@ -2686,10 +2667,12 @@ auth0.net
 authentication.clearme.com
 authentication.wolt.com
 autocomplete.booking.com
+autoupdateapi.lansweeper.com
 av.indrive.com
 b5s.hackerone-ext-content.com
 backend-sdk.prod.private.unico.run
 backend-sdk.uat.private.unico.run
+backoffice.lansweeper.com
 backstage.io
 badoo.com
 badoocdn.com
@@ -2723,7 +2706,6 @@ beacon.netflix.com
 bealegend.nba.com
 beamitmobile.com
 beauty-and-you.iciparisxl.nl
-belgium.tomorrowland.com
 bestfiends.com
 beta-cloud.acronis.com
 beta.kc.epik.com
@@ -2774,8 +2756,6 @@ boost.vinci.com
 booth.pm
 bpa2.marriott.com
 br.nba.com
-brasil-store.tomorrowland.com
-brasil.tomorrowland.com
 bridge.8x8.com
 bsp.marriott.com
 buckingfuggy.com
@@ -2864,7 +2844,6 @@ cas-cf.euce1.indriverapp.com
 cas-gw-cf.euce1.indriverapp.com
 cas-gw-scf.euce1.indriverapp.com
 cas.eu-east-1.indriverapp.com
-cas.tomorrowland.com
 cash.coupang.com
 cash.tw.coupang.com
 cashier.deriv.com
@@ -3065,8 +3044,6 @@ com.creditkarma.mobile.international
 com.dd.doordash
 com.deribit
 com.dolap.android
-com.dropbox.android
-com.dropbox.dash
 com.eero.android
 com.einnovation.temu
 com.evernote
@@ -3236,7 +3213,6 @@ com.ticketflow.ticketscanner
 com.tiktok.tv
 com.tiktokshop.seller
 com.tinder
-com.tomorrowland.oneworldradio
 com.toyopagroup.picaboo
 com.trendyol.go
 com.trendyol.milla.android
@@ -3314,8 +3290,6 @@ company.indrive.com
 compass.fareharbor.com
 compete.playstation.com
 competitive.fortnite.com
-components.stag.tomorrowland.com
-components.tomorrowland.com
 coms.ryadom.kz
 con-troll.epik.com
 concierge.clearme.com
@@ -3448,9 +3422,7 @@ cyberghost.app
 cyberghost.com
 d-you Wallet Android Test
 d-you Wallet iOS Test
-dash.ai
 dash.cloudflare.com
-dash.dropbox.com
 dashboard.doppler.com
 dashboard.mergify.com
 dashboard.plaid.com
@@ -3554,11 +3526,11 @@ doaction.org
 docs-userapi.epik.com
 docs.anthropic.com
 docs.gitlab.com
+docs.lansweeper.com
 docs.launchdarkly.com
 docs.nextcloud.com
 docs.redoxengine.com
 docs.superhuman.com
-docsend.com
 docuflow.stg.inspectorio.com
 doordash.DoorDashConsumer
 doppler
@@ -3573,7 +3545,6 @@ dream-qa.wnba.com
 dream-qa2.wnba.com
 dream.wnba.com
 drive.wolt.com
-dropbox.com/paper
 dwhreports.nba.com
 dwy.visa.com
 e-Commerce
@@ -3599,6 +3570,7 @@ ecom-static.kruidvat.be
 ecom-static.kruidvat.nl
 ecommerce.hostinger.com
 edge.bookbeat.com
+edge.lansweeper.com
 editeur.am.monespacesante.fr
 editeur.api.monespacesante.fr
 editeurs.developer.monespacesante.fr
@@ -3674,6 +3646,7 @@ falcon-sandbox.com
 fareharborsites.com
 faucet-api.polygon.technology/
 faucet.polygon.technology
+fb.lansweeper.com
 fch-cf.euce1.indriverapp.com
 fch-gw-cf.euce1.indriverapp.com
 fch-gw-scf.euce1.indriverapp.com
@@ -3789,7 +3762,6 @@ gleague-dev.nba.com
 gleague-qa.nba.com
 gleague.nba.com
 global-api.citymapper.com
-globaljourney.tomorrowland.com
 globalstores-dev.nba.com
 globalstores-qa.nba.com
 globalstores.nba.com
@@ -4427,6 +4399,7 @@ https://communities.epicgames.com
 https://community.etsy.com
 https://community.exoscale.com/
 https://community.oppo.com/
+https://community.personio.com
 https://communityin.oppo.com/
 https://company.vinted.com
 https://compulsoryunits.monash.edu/
@@ -4921,6 +4894,7 @@ https://hr.neogov.com
 https://hr.prosus.com/
 https://hu.harmanaudio.com
 https://hub.immutable.com/
+https://hug.personio.com
 https://hytale.com/
 https://hytale.dev/
 https://ibconnect.internetbrands.com
@@ -6177,6 +6151,7 @@ https://screenplayer.20min.ch
 https://sdk-h1.unico.io/createprocess
 https://se.harmanaudio.com
 https://search-api.bookbeat.com
+https://sec-test-<intigriti handle>-<nn>.personio.de
 https://secumails.gesundheitsverbund.at
 https://secure-iphone-xml.booking.com/json/
 https://secure-signals-client-side-integ.uidapi.com/
@@ -6680,6 +6655,8 @@ https://www.pacsun.me/
 https://www.paddle.com
 https://www.partycasino.com
 https://www.partypoker.com
+https://www.personio.com/free-trial/
+https://www.personio.de/kostenlos-testen/
 https://www.pexels.com/
 https://www.pinelabs.ae
 https://www.pinelabs.com
@@ -7019,7 +6996,6 @@ legal-api.corporatetools.com
 legal-portal.corporatetools.com
 lego.me
 leonard.vinci.com
-libNVVM API
 liberty-dev.wnba.com
 liberty-qa.wnba.com
 liberty-qa2.wnba.com
@@ -7064,6 +7040,7 @@ login.delen.lu
 login.exodus.com
 login.infomaniak.com
 login.koho.ca
+login.lansweeper.com
 login.oyens.com
 login.playcanvas.com
 login.rei.com
@@ -7302,12 +7279,10 @@ my.portofantwerpbruges.com
 my.pressable.com
 my.snapchat.com
 my.swiftfinancial.com
-my.tomorrowland.com
 my.tw.coupang.com
 my.varonis.com
 my.visa.fr
 myaccount-cn.payoneer.com
-myaccount.ad.nl
 myaccount.demorgen.be
 myaccount.humo.be
 myaccount.parool.nl
@@ -7456,7 +7431,6 @@ npmjs.com
 npmjs.org
 numbers.twilio.com
 nummus.robinhood.com
-nvJitLink APIs
 nycbasketball.nba.com
 oauth.deriv.com
 oauth.twilio.com
@@ -7476,7 +7450,6 @@ om.vodafone.mva
 onboarding-*.cloud.com
 onboarding.cloud.com
 onboarding.greenhouse.io
-one-world-radio-tomorrowland/id1485778856
 one.airbnb.com
 one.dash.cloudflare.com
 online.s-pankki.fi
@@ -7935,6 +7908,7 @@ sems.nba.com
 sendgrid.com
 sensei.pixiv.net
 serverless.twilio.com
+service.fing.com
 service.iciparisxl.nl
 service.kruidvat.be
 service.kruidvat.nl
@@ -7976,7 +7950,6 @@ shop.wyndhamvacationownership.trisept.travel
 shopify.plus
 shopifyinbox.com
 shoppers.instacart.com
-sign.dropbox.com
 signin.auth.welt.de
 signup.sendgrid.com
 simperium.com
@@ -8016,7 +7989,6 @@ soundcore/id1331876603
 southbay-dev.gleague.nba.com
 southbay-qa.gleague.nba.com
 southbay.gleague.nba.com
-sp1y1tpaf1.execute-api.eu-west-1.amazonaws.com
 spacexsi.com
 spark.fareharbor.com
 sparks-dev.wnba.com
@@ -8081,7 +8053,6 @@ store.playstation.com
 store.rockstargames.com
 store.snapchat.com
 store.steampowered.com
-store.tomorrowland.com
 store.ui.com
 storefront.steampowered.com
 storm-dev.wnba.com
@@ -8195,9 +8166,6 @@ ticketmaster.com.mx
 ticketmaster.de
 tickets.crypto.com
 tiktok.com
-tlbe.prod.tomorrowland.com
-tlbr.prod.tomorrowland.com
-tlfr.prod.tomorrowland.com
 tnt.posti.com
 todentaminen.posti.fi
 todo.notebleue.pro
@@ -8410,8 +8378,6 @@ wings-qa.wnba.com
 wings-qa2.wnba.com
 wings.wnba.com
 winkels.torfs.be
-winter.tomorrowland.com
-winterpackages.tomorrowland.com
 wisconsin-dev.gleague.nba.com
 wisconsin-qa.gleague.nba.com
 wisconsin.gleague.nba.com
@@ -8454,8 +8420,6 @@ www-qa.wnba.com
 www-uat.nba.com
 www.1000-premiers-jours.fr
 www.23andme.org
-www.ad.nl
-www.ad.nl/abonnementen
 www.agentprocessing.com
 www.airbnb.com
 www.am.monespacesante.fr
@@ -8522,6 +8486,7 @@ www.ezviz.com
 www.fareharbor.com
 www.figma.com
 www.files.com
+www.fing.com*
 www.fluvius.be   
 www.fondation-vinci.com
 www.forescout.com
@@ -8564,6 +8529,7 @@ www.kruidvat.be
 www.kruidvat.nl
 www.kruidvatkids.nl
 www.lab-recherche-environnement.org
+www.lansweeper.com
 www.lineup.com.mx
 www.linkedin.com
 www.livenation.co.uk
@@ -8672,7 +8638,6 @@ www.temu.com
 www.tgoyemek.com
 www.theperfumeshop.com
 www.tink.com
-www.tomorrowland.com
 www.torfs.be
 www.torfs.nl
 www.tradepmr.com
