@@ -33,6 +33,16 @@
 *.dpgmedia.be
 *.dpgmedia.nl
 *.demorgen.be
+*.docsend.com
+*.dropbox.com
+*.dropboxer.net
+*.dropboxforum.com
+*.dropboxpartners.com
+*.hellofax.com
+*.hellosign.com
+*.helloworks.com
+*.reclaim.ai
+*.dash.ai
 *.das.eu
 *.dns.eu
 *.eurid.eu
@@ -85,6 +95,8 @@ sks-*.exo.io
 *.acc.mobilevikings.be
 *.dev-pub.mobilevikings.be
 *.dev.mobilevikings.be
+*.monzo.com
+*.prod-ffs.io
 *.app.personio-dev.com
 *.app.personio.com
 *.personio-internal.de
@@ -100,6 +112,10 @@ sks-*.exo.io
 *.superdrug.com
 *.savers.co.uk
 *.theperfumeshop.com
+*.weareone.world
+*.stag.tomorrowland.com
+*.stag.weareone.world
+*.tomorrowland.com
 *.trouw.nl
 *.tweakblogs.net
 *.tweakers.net
