@@ -33,16 +33,6 @@
 *.dpgmedia.be
 *.dpgmedia.nl
 *.demorgen.be
-*.docsend.com
-*.dropbox.com
-*.dropboxer.net
-*.dropboxforum.com
-*.dropboxpartners.com
-*.hellofax.com
-*.hellosign.com
-*.helloworks.com
-*.reclaim.ai
-*.dash.ai
 *.das.eu
 *.dns.eu
 *.eurid.eu
@@ -75,7 +65,6 @@ sks-*.exo.io
 *.kruidvat.be
 *.trekpleister.nl
 *.prijsmepper.nl
-*.lansweeper.com
 *.marionnaud.fr
 *.marionnaud.es
 *.marionnaud.paris
