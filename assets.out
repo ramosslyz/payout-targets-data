@@ -9,7 +9,6 @@
  idp-contact.nexuzhealth.be
  login-test.portofantwerpbruges.com/
  mix.monash.edu 
- new CDI-based architecture
 (*.post.ch:80|*.post.ch:443) AND 194.41.128.0/17
 (se|fi|uk).bingo.com
 *-api-*.acronis.com
@@ -95,7 +94,6 @@
 *.apexnews.com
 *.apexscores.io
 *.api.id.realestate.com.au
-*.api.louisvuitton.com
 *.api.originenergy.com.au
 *.api.playstation.com
 *.api.ua.com/
@@ -103,8 +101,6 @@
 *.apigatewayc.marriott.com
 *.apigwc.marriott.com
 *.app.asana.com
-*.app.personio-dev.com
-*.app.personio.com
 *.appmiral.com
 *.arc.io
 *.arlo.com (subdomains impacting production customer-facing services)
@@ -234,6 +230,7 @@
 *.dancecentral.com
 *.das.eu
 *.dash.ai
+*.data.api.platform.here.com
 *.dbt.com
 *.dbtlabs.com
 *.dcfgateway.marriott.com
@@ -406,6 +403,8 @@
 *.hellofax.com
 *.hellosign.com
 *.helloworks.com
+*.here.com
+*.hereapi.com
 *.hey.bild.de
 *.hey.com
 *.hicloudcam.com
@@ -426,10 +425,6 @@
 *.hoteltonight.com
 *.houseoffun.com
 *.housetrip.com
-*.hs-sites(-eu1)?.com
-*.hubspotemail.net
-*.hubspotpagebuilder.com
-*.hubspotpagebuilder.eu
 *.humio.com
 *.humo.be
 *.hypermint.com
@@ -550,6 +545,7 @@
 *.mercadopago.com.mx
 *.mercadopago.com.pe
 *.mercadopago.com.uy
+*.metrics.platform.here.com
 *.metronome.com
 *.mevo.com
 *.mgs.marriott.com
@@ -671,10 +667,6 @@
 *.paypal.com
 *.paypalcorp.com
 *.pci.shopifyinc.com
-*.personio-internal.de
-*.personio.de
-*.personio.tools
-*.personiowhistleblowing.com
 *.petbook-magazine.com/
 *.petbook.de
 *.piaservers.com
@@ -683,6 +675,7 @@
 *.pipopay.com
 *.plannthat.com
 *.platacard.mx
+*.platform.here.com
 *.platformservices.io
 *.playstation.com
 *.playstation.net
@@ -754,6 +747,7 @@
 *.rocketleague.com
 *.rockstargames.com
 *.romwe.com
+*.router.hereapi.com
 *.rtbscale.com
 *.runnr.in
 *.s-cloud.net
@@ -771,6 +765,7 @@
 *.sc-auth.net (all subdomains, authentication services)
 *.sc-core.net
 *.sc-corp.net
+*.scbe.api.here.com
 *.scopely.com
 *.scopely.io
 *.sec-tunnel.com
@@ -848,6 +843,7 @@
 *.stripchat.com
 *.stripe.com
 *.stylebook.de
+*.subp-router.hereapi.com
 *.super.xyz
 *.superbet.com
 *.superbet.gr
@@ -1361,7 +1357,6 @@ Additional Loyalty scope included under resources tab
 Affiliates or entities such as recently acquired companies
 Agent SDKs
 Agentic Tools
-Aikido Device Protection
 Aiven for Apache Kafka
 Aiven for Grafana
 Aiven for MySQL
@@ -1372,12 +1367,12 @@ All Assets (other than Blinkit)
 All Chime Assets
 All In Scope Targets
 All Motorola Devices running Android 13 and above. 
-All Other NVIDIA Container Toolkit Assets
 All internet facing Sky DACH assets
 All internet facing Sky Italy assets 
 All internet facing Sky UK/ROI assets
 All other SBB owned IT assets
 All other Web and mobile APPs owned by SBB 
+All other related services owned by HERE
 All the Blockchain Infrastructure
 Amazon Subsidiaries (Please only actively test explicitly stated scope)
 AmpliFi
@@ -1463,6 +1458,8 @@ Bot Management
 Box Drive
 Box Tools
 Braintree SDK
+Brave Browser Desktop
+Brave websites
 Broken Link
 Browser Isolation
 BuddyPress Core
@@ -1480,9 +1477,6 @@ COUPANG LIVE CREATOR (AOS)
 COUPANG LIVE CREATOR (IOS)
 COUPANG PLAY (AOS)
 COUPANG PLAY (IOS)
-CUDA Driver APIs
-CUDA Libraries
-CUDA Runtime APIs
 Canva (Android)
 Canva (Chrome Extension)
 Canva (iOS)
@@ -1551,7 +1545,6 @@ Crypto
 Crypto infrastructure for cold and hot wallets
 Crypto.com Exchange APIs that require an account
 Crypto.com mobile app APIs that require an account
-Customer Connected Domain
 Customer Portal
 CyberGhost VPN servers
 DRM (Digital Rights Management) System
@@ -1712,6 +1705,8 @@ Grok Bot Desktop
 Grok Build Desktop
 Gutenberg
 H5G/Agency
+HERE WeGo Android
+HERE WeGo iOS
 HEY.app
 HEY.exe
 HYPR Workforce Access.app
@@ -1722,10 +1717,6 @@ HelloFax.com
 HelloSign.com
 Hilton Franchised Properties
 Hilton Third Party Applications - *.hilton.com
-Host GPU visibility or state from containers granted GPU access
-HubSpot Android Mobile App
-HubSpot Sales Office 365 add-in
-HubSpot iOS Mobile App
 Hyperdrive
 Hypixel Public APIs
 HyprUnlock.exe
@@ -1804,6 +1795,8 @@ LaunchDarkly Open Source SDKs
 Leaked Credentials and Secrets (Canva Employee/Contractor)
 Leaked Credentials and Secrets (Canva User)
 Leaked Employee API Keys
+Leaked Service Credentials
+Leaked/Compromised Employee Credentials
 Leaked/Сompromised Employee accounts
 Lens Studio
 Liberty 5 Pro Max D1204
@@ -1878,9 +1871,6 @@ Munkisrv Open Source Project
 NARZO 80 Lite 4G
 NARZO 80 Pro 5G
 NARZO 80x 5G
-NVCC
-NVIDIA Nsight Developer Tools
-NVRTC library
 Narzo 80 lite 5G
 Native: Urban Company smart appliances (smart locks, RO water purifiers, smart ACs)
 Neon-supported extensions
@@ -1908,7 +1898,6 @@ Notion Desktop App
 Notion Frontend
 Notion Integrations
 Notion MCP
-Nsight Systems
 OKX Android APK
 OKX Wallet Chrome Extension
 OKX Wallet Edge Add-ons
@@ -1959,13 +1948,11 @@ Other Asset (Campaigns)
 Other Assets
 Other BMW Domains
 Other Hardware Assets
-Other HubSpot-owned (sub)domains not listed as Out of Scope
 Other Logitech Desktop and Mobile Application
 Other Logitech Hardware/IoT
 Other Semrush Related Asset
 Other Spotify websites
 Other assets
-Other assets owned by Personio
 Other github.com/wordpress repos
 Other non-production infrastructure
 Other related e-commerce services
@@ -2302,8 +2289,10 @@ access-sandbox.remitly.com
 access.remitly.com
 accommodations.booking.com
 account.acronis.com
+account.api.here.com
 account.booking.com
 account.box.com
+account.here.com
 account.ui.com
 accountinfodirect-snd.earlywarning.com
 accountinfodirect.earlywarning.com
@@ -2400,8 +2389,6 @@ anthropic.atlassian.com
 aoa-ws-fis.earlywarning.com
 ap-s.cloud.com
 apcgateway.marriott.com
-api*.hubapi.com
-api*.hubspot.com
 api*.netflix.com
 api-*.soundcloud.com
 api-accpt.portofantwerp.com
@@ -2497,6 +2484,7 @@ api.mergify.com
 api.monespacesante.fr
 api.moonpay.com
 api.moonx-dev.com
+api.naksha.here.com
 api.nba.com
 api.neon.opera.com/neon/pub
 api.neon.opera.com/neon/store
@@ -2504,8 +2492,6 @@ api.neon.opera.com/pub
 api.ort-one-pingone.com
 api.ovh.com
 api.paybox.sh
-api.personio-dev.com
-api.personio.com
 api.pns.hk
 api.portofantwerp.com
 api.portofantwerpbruges.com
@@ -2572,7 +2558,6 @@ api2.frontapp.com
 api2.grofers.com
 apigw.foliofn.com
 apix.vodafone.om
-app*.hubspot.com
 app-*.easy4ipcloud.com
 app-insiders.marriott.com
 app.Reclaim.ai
@@ -2935,7 +2920,6 @@ chat.corporatetools.com
 chat.eu-east-1.indriverapp.com
 chat.x.com
 chatdate.app
-chatspot.ai
 chaturbate.com
 checkout.coupang.com
 checkout.playstation.com
@@ -3068,6 +3052,8 @@ com.boozt
 com.boozt.app
 com.boozt.booztlet
 com.booztlet
+com.brave.browser
+com.brave.ios.browser
 com.bumble.app
 com.bumblebff.app
 com.bykea.pk
@@ -3990,7 +3976,6 @@ https://1win.com/casino
 https://8x8.vc/xmpp-websocket
 https://9b10d44d-1499-4a2f-86bc-fda178acdfdc.striga.com/
 https://Mlife.mo
-https://[it | fr | us | sg | …].louisvuitton.com
 https://a.klaviyo.com/api/*
 https://access-sit.uat.proptrack.com
 https://access.ripe.net
@@ -4151,7 +4136,6 @@ https://app.welcomesoftware.com/
 https://app.wisdomtreeconnect.com
 https://app.wisdomtreeconnect.com/api/
 https://app.wisdomtreeconnect.com/o/token/
-https://appgallery.huawei.com/#/app/C102099703?locale=zh_CN&source=appshare&subsource=C102099703
 https://appgallery.huawei.com/app/C101186357
 https://apphouse.underarmour.com/
 https://apps.apple.com/am/app/maya-your-all-in-one-money-app/id991673877
@@ -4192,8 +4176,6 @@ https://apps.apple.com/fr/app/infomaniak-kchat/id6443845553
 https://apps.apple.com/fr/app/infomaniak-mail/id1622596573
 https://apps.apple.com/fr/app/infomaniak-swisstransfer/id6737686335
 https://apps.apple.com/fr/app/jbl-one/id1610239857
-https://apps.apple.com/fr/app/louis-vuitton-city-guide/id1014618396
-https://apps.apple.com/fr/app/louis-vuitton/id709101942
 https://apps.apple.com/fr/app/swapcard/id879488719
 https://apps.apple.com/gb/app/bwin-poker-and-casino-games/id410242773
 https://apps.apple.com/gb/app/bwin-sports-betting/id393760245
@@ -4458,7 +4440,6 @@ https://communities.epicgames.com
 https://community.etsy.com
 https://community.exoscale.com/
 https://community.oppo.com/
-https://community.personio.com
 https://communityin.oppo.com/
 https://company.vinted.com
 https://compulsoryunits.monash.edu/
@@ -4733,6 +4714,7 @@ https://github.com/basecamp/once-campfire
 https://github.com/basecamp/trix
 https://github.com/basecamp/writebook
 https://github.com/better-auth/better-auth
+https://github.com/brave/*, https://github.com/brave-intl/*
 https://github.com/circlefin/aptos-cctp
 https://github.com/circlefin/arc-node
 https://github.com/circlefin/arc-remote-signer
@@ -4953,7 +4935,6 @@ https://hr.neogov.com
 https://hr.prosus.com/
 https://hu.harmanaudio.com
 https://hub.immutable.com/
-https://hug.personio.com
 https://hytale.com/
 https://hytale.dev/
 https://ibconnect.internetbrands.com
@@ -6097,7 +6078,6 @@ https://play.google.com/store/apps/details?id=com.uvnv.mintsim
 https://play.google.com/store/apps/details?id=com.verily.me
 https://play.google.com/store/apps/details?id=com.viator.mobile.android&hl=en_US&gl=US
 https://play.google.com/store/apps/details?id=com.vimlaapp&hl=en
-https://play.google.com/store/apps/details?id=com.vuitton.android&hl=fr&gl=US
 https://play.google.com/store/apps/details?id=com.worldcoin
 https://play.google.com/store/apps/details?id=de.mobileconcepts.cyberghost
 https://play.google.com/store/apps/details?id=edu.monash.monashmobile
@@ -6147,6 +6127,7 @@ https://portal.unifiedid.com
 https://portfolio-manager-sit.uat.proptrack.com/
 https://powerdms.com/
 https://powerpak.com
+https://pprd.cybermalveillance.gouv.fr
 https://preprod.pid-provider.bundesdruckerei.de/
 https://priceless.com/golf/
 https://printerdriver.posti.com/
@@ -6206,7 +6187,6 @@ https://screenplayer.20min.ch
 https://sdk-h1.unico.io/createprocess
 https://se.harmanaudio.com
 https://search-api.bookbeat.com
-https://sec-test-<intigriti handle>-<nn>.personio.de
 https://secumails.gesundheitsverbund.at
 https://secure-iphone-xml.booking.com/json/
 https://secure-signals-client-side-integ.uidapi.com/
@@ -6710,8 +6690,6 @@ https://www.pacsun.me/
 https://www.paddle.com
 https://www.partycasino.com
 https://www.partypoker.com
-https://www.personio.com/free-trial/
-https://www.personio.de/kostenlos-testen/
 https://www.pexels.com/
 https://www.pinelabs.ae
 https://www.pinelabs.com
@@ -6838,7 +6816,6 @@ hub.yoti.com
 hubacc.vznkul.be/*
 hubacc.vznkul.be/services/acceptance/interhub/InterHubService
 hubacc.vznkul.be/services/acceptance/intrahub/IntraHubService
-hubspot.net
 huddle.nba.com
 humantoken.unico.app
 humo.be/registreren
@@ -6949,6 +6926,7 @@ insuritly.com
 int.32red.com
 intelligence.twilio.com
 intensedebate.com
+interactive.data.api.platform.here.com
 intercity.indrive.com
 internal-api-drive-stream.larksuite.com
 internal-api-lark-api.larksuite.com
@@ -7053,7 +7031,6 @@ legal-api.corporatetools.com
 legal-portal.corporatetools.com
 lego.me
 leonard.vinci.com
-libNVVM API
 liberty-dev.wnba.com
 liberty-qa.wnba.com
 liberty-qa2.wnba.com
@@ -7069,6 +7046,7 @@ links.geneva-staging.chat
 links.geneva-staging.com
 links.portswigger.net
 lirportal.ripe.net
+listing.here.com
 lists.nextcloud.com
 live-backstage.tiktok.com
 live-service.whatnot.com
@@ -7164,6 +7142,7 @@ manager.infomaniak.com/v3/*
 mangerbouger.fr
 map.8x8.com
 map.snapchat.com
+mapcreator.here.com
 mapi.moneyback.com.hk
 mark8.syfe.com
 marketing.fareharbor.com
@@ -7302,6 +7281,7 @@ mobile.s-pankki.fi
 mobileapi.lystit.com
 mobileapp.hyatt.com
 mobilevikings.be
+mobilitygraph.hereapi.com
 modefestival.com
 moments.marriottbonvoy.com
 money.x.com
@@ -7493,7 +7473,6 @@ npmjs.com
 npmjs.org
 numbers.twilio.com
 nummus.robinhood.com
-nvJitLink APIs
 nycbasketball.nba.com
 oauth.deriv.com
 oauth.twilio.com
@@ -7824,6 +7803,7 @@ registeredagentsinc.com
 registrar.epik.com
 registre.notebleue.pro
 registry.gitlab.com
+registry.service.api.platform.here.com
 rei.com
 relay.playcanvas.com
 releasor.payworks.com/
@@ -7955,6 +7935,7 @@ scp.watsons.com.tr
 scpapi.watsons.com.tr
 scripts.developersites.com.au
 scrutiny.swiftfinancial.com
+search.hereapi.com
 secure-dfadmin.deriv.com
 secure-supply-xml.booking.com
 secure.booking.com
@@ -8254,6 +8235,7 @@ trade.ripio.com
 tradingboard.boursobank.com
 training.ui.com
 transact.playstation.com
+transit.hereapi.com
 translate.badoo.com
 travel.crypto.com
 travelagents.marriott.com/
@@ -8333,6 +8315,7 @@ vasdemos.visa.com
 vault2.faraday.ai
 vcc-*.8x8.com
 vcc-ce.8x8.com
+vector.hereapi.com
 vector.prd.iat.it.xvservice.net
 vercel.app
 vercel.com
@@ -8864,6 +8847,7 @@ x.razorpay.com
 xadsacademy.com
 xlence.iciparisxl.nl
 xtramile.grabpay.com
+xyz.api.here.com
 yelptop100.com
 yhteystietoni.posti.fi
 you.23andme.com

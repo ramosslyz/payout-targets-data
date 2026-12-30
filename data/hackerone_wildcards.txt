@@ -12,13 +12,6 @@ static*.twilio.com
 *.saytechnologies.com
 *.bancoplata.mx
 *.platacard.mx
-*.hs-sites(-eu1)?.com
-*.hubspotemail.net
-*.hubspotpagebuilder.com
-*.hubspotpagebuilder.eu
-api*.hubapi.com
-api*.hubspot.com
-app*.hubspot.com
 *.projectbaseline.com/
 *.signalpath.com/
 *.verily.com/

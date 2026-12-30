@@ -39,6 +39,7 @@ https://www.cyberghostvpn.com/en_US/apps/linux-vpn
 https://www.cyberghostvpn.com/en_US/apps/windows-vpn
 https://www.cyberghostvpn.com/en_US/apps/macos-vpn
 Applications/Extensions under https://www.cyberghostvpn.com/download
+https://pprd.cybermalveillance.gouv.fr
 https://play.google.com/store/apps/details?id=id.dana&hl=en
 https://apps.apple.com/id/app/dana/id1437123008
 m.dana.id
@@ -310,11 +311,6 @@ Kiteworks for Desktop
 Kiteworks Desktop Client 2.0
 Kiteworks for Outlook Desktop
 Kiteworks for Office Desktop
-https://[it | fr | us | sg | …].louisvuitton.com
-https://apps.apple.com/fr/app/louis-vuitton/id709101942
-https://play.google.com/store/apps/details?id=com.vuitton.android&hl=fr&gl=US
-https://appgallery.huawei.com/#/app/C102099703?locale=zh_CN&source=appshare&subsource=C102099703
-https://apps.apple.com/fr/app/louis-vuitton-city-guide/id1014618396
 https://play.google.com/store/apps/details?id=com.paymaya
 https://apps.apple.com/am/app/maya-your-all-in-one-money-app/id991673877
 https://appgallery.huawei.com/app/C101186357
