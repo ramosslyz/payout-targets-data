@@ -1,4 +1,3 @@
- *.rivian.com
  Finicity Connect
  Mobile Apps
  Other Urban Company properties and passive findings on non-production hosts
@@ -101,6 +100,8 @@
 *.apigatewayc.marriott.com
 *.apigwc.marriott.com
 *.app.asana.com
+*.app.personio-dev.com
+*.app.personio.com
 *.appmiral.com
 *.arc.io
 *.arlo.com (subdomains impacting production customer-facing services)
@@ -121,7 +122,6 @@
 *.auth.bild.de
 *.autobild.de
 *.avecspotify.com
-*.aww.be
 *.ayco.com
 *.backblazeb2.com
 *.backend-capital.com
@@ -553,7 +553,6 @@
 *.miinsurtech.com
 *.miinsurtech.net
 *.mijiayoupin.com
-*.mijnwater-link.be
 *.mioffice.cn
 *.mios.cn
 *.miot-spec.org
@@ -663,6 +662,10 @@
 *.paypal.com
 *.paypalcorp.com
 *.pci.shopifyinc.com
+*.personio-internal.de
+*.personio.de
+*.personio.tools
+*.personiowhistleblowing.com
 *.petbook-magazine.com/
 *.petbook.de
 *.piaservers.com
@@ -941,11 +944,11 @@
 *.visamiddleeast.com
 *.vliegwinkel.nl
 *.vod2.infomaniak.com
+*.volkskrant.nl
 *.vpn.hackerone.net
 *.vtm.be
 *.vtmgo.be
 *.wali.com
-*.water-link.be
 *.watsons.co.id
 *.watsons.co.th
 *.watsons.com.hk
@@ -1938,6 +1941,7 @@ Other Logitech Hardware/IoT
 Other Semrush Related Asset
 Other Spotify websites
 Other assets
+Other assets owned by Personio
 Other github.com/wordpress repos
 Other non-production infrastructure
 Other related e-commerce services
@@ -1994,8 +1998,6 @@ Reno16 Pro 5G
 Reno16c 5G
 Ring Alarm
 Ring Smart Lighting Bridge
-Rivian Android Application
-Rivian iOS Application
 Roblox Client
 Roblox Engine
 Roblox Studio
@@ -2302,7 +2304,6 @@ actionnaires.vinci.com
 activate.3cx.com
 adayevrak.watsons.com.tr
 adb.nba.com
-adelta.be
 adm.cloud.com
 adm.epik.com
 admin-portal.api-xperience.com
@@ -2395,7 +2396,6 @@ api.atg.se
 api.authy.com
 api.binance.com
 api.blockchain.info
-api.boursobank.com
 api.box.com
 api.chainabuse-staging.com
 api.circle.com
@@ -2474,6 +2474,8 @@ api.neon.opera.com/pub
 api.ort-one-pingone.com
 api.ovh.com
 api.paybox.sh
+api.personio-dev.com
+api.personio.com
 api.pns.hk
 api.portofantwerp.com
 api.portofantwerpbruges.com
@@ -2624,8 +2626,6 @@ apps.portofantwerp.com
 apps.portofantwerpbruges.com
 appt.healthclinics.superdrug.com
 aqtooling.com
-aquawardsoperate.water-link.be
-aquawardsspatial.water-link.be
 aquiris.com.br
 aquiris.studio
 aquiristech.com
@@ -2678,7 +2678,6 @@ authentication.clearme.com
 authentication.wolt.com
 autocomplete.booking.com
 av.indrive.com
-aww.eu
 b5s.hackerone-ext-content.com
 backend-sdk.prod.private.unico.run
 backend-sdk.uat.private.unico.run
@@ -2698,7 +2697,6 @@ balance-api.eu-east-1.indriverapp.com
 ballistic.com
 ballistic.com.br
 basecamp-setup.exe
-basecamp.rivian.com
 bbPress Core
 bc-cf.latam-co.saea1.aws.indriverapp.com
 bc-gw-cf.latam-pe.saea1.aws.indriverapp.com
@@ -2930,7 +2928,6 @@ cleveland.gleague.nba.com
 clicks.koho.ca
 client-api.arkoselabs.com
 client.dev
-clients.boursobank.com
 cloud.app.box.com
 cloud.forescout.com
 cloud8.8x8.com
@@ -3492,7 +3489,6 @@ deriv.partners
 derivws.com
 design.gitlab.com
 design.ui.com
-desktop.water-link.be
 detroit-dev.gleague.nba.com
 detroit-qa.gleague.nba.com
 detroit.gleague.nba.com
@@ -4147,7 +4143,6 @@ https://apps.apple.com/ee/app/bolt-fast-affordable-rides/id675033630
 https://apps.apple.com/ee/app/bolt-food/id1451492388
 https://apps.apple.com/es/app/mediamarkt-comprar-online/id1438532508
 https://apps.apple.com/es/app/osl-buy-bitcoin-crypto/id6743699672
-https://apps.apple.com/fr/app/boursobank/id425368900
 https://apps.apple.com/fr/app/decathlon-shopping/id1168607403
 https://apps.apple.com/fr/app/doctolib/id925339063
 https://apps.apple.com/fr/app/infomaniak-authenticator/id1478424817
@@ -4361,7 +4356,6 @@ https://bugcrowd.lucky.felixforus.ca
 https://bugs.opera.com/
 https://bullish.com/
 https://business-staging.getmoneytree.com/
-https://business.rivian.com/api
 https://businessportal.origin.com.au
 https://butlerfortrello.com/
 https://c.realme.com/eg/
@@ -4420,6 +4414,7 @@ https://communities.epicgames.com
 https://community.etsy.com
 https://community.exoscale.com/
 https://community.oppo.com/
+https://community.personio.com
 https://communityin.oppo.com/
 https://company.vinted.com
 https://compulsoryunits.monash.edu/
@@ -4914,6 +4909,7 @@ https://hr.neogov.com
 https://hr.prosus.com/
 https://hu.harmanaudio.com
 https://hub.immutable.com/
+https://hug.personio.com
 https://hytale.com/
 https://hytale.dev/
 https://ibconnect.internetbrands.com
@@ -5978,7 +5974,6 @@ https://play.google.com/store/apps/details?id=com.bolt.deliveryclient
 https://play.google.com/store/apps/details?id=com.bookbeat.android&hl=en&pli=1
 https://play.google.com/store/apps/details?id=com.booking&hl=en
 https://play.google.com/store/apps/details?id=com.booking.hotelmanager&hl=en
-https://play.google.com/store/apps/details?id=com.boursorama.android.clients
 https://play.google.com/store/apps/details?id=com.bybit.app&hl=en
 https://play.google.com/store/apps/details?id=com.callpod.android_apps.keeper&hl=en_US&gl=US
 https://play.google.com/store/apps/details?id=com.certsy.app
@@ -6106,7 +6101,6 @@ https://portal.unifiedid.com
 https://portfolio-manager-sit.uat.proptrack.com/
 https://powerdms.com/
 https://powerpak.com
-https://pprd.cybermalveillance.gouv.fr
 https://preprod.pid-provider.bundesdruckerei.de/
 https://priceless.com/golf/
 https://printerdriver.posti.com/
@@ -6140,9 +6134,6 @@ https://research.monash.edu/
 https://researchmgt.monash.edu/
 https://resume.com
 https://ring.com/*
-https://rivian.com/api/gql/content/graphql
-https://rivian.com/api/gql/gateway/graphql
-https://rivian.com/api/gql/orders/graphql
 https://ro.harmanaudio.com
 https://s.usaa.com/
 https://s1.utv.usaa.com
@@ -6166,6 +6157,7 @@ https://screenplayer.20min.ch
 https://sdk-h1.unico.io/createprocess
 https://se.harmanaudio.com
 https://search-api.bookbeat.com
+https://sec-test-<intigriti handle>-<nn>.personio.de
 https://secumails.gesundheitsverbund.at
 https://secure-iphone-xml.booking.com/json/
 https://secure-signals-client-side-integ.uidapi.com/
@@ -6669,6 +6661,8 @@ https://www.pacsun.me/
 https://www.paddle.com
 https://www.partycasino.com
 https://www.partypoker.com
+https://www.personio.com/free-trial/
+https://www.personio.de/kostenlos-testen/
 https://www.pexels.com/
 https://www.pinelabs.ae
 https://www.pinelabs.com
@@ -6888,8 +6882,6 @@ indiairf.visaonline.com
 indiaontrack.nba.com
 indicative-pricing.taxi.booking.com
 indrive.com
-induss.eu
-indussiibis.water-link.be
 industry-insights-api.corporatetools.com
 influencers.tw.coupang.com
 infomaniak.events
@@ -7305,6 +7297,7 @@ myaccount.humo.be
 myaccount.parool.nl
 myaccount.payoneer.com
 myaccount.trouw.nl
+myaccount.volkskrant.nl
 myaccount.vtm.be
 myanmar.visa.com
 myconnect.com.au
@@ -7578,7 +7571,6 @@ phone-validation.taxi.booking.com
 photo.kruidvat.be
 picc.posti.fi
 pigeon.swiftfinancial.com
-pit.water-link.be
 plaid.com
 planet.wordpress.org
 plannerrequest.hyatt.com
@@ -7843,7 +7835,6 @@ rewire.com
 rezagent.triseptsolutions.com
 ridewithvia.neoridelittlerock
 ridewithvia.par.piercetransit
-rio-link.be
 riograndevalley-dev.gleague.nba.com
 riograndevalley-qa.gleague.nba.com
 riograndevalley.gleague.nba.com
@@ -7852,7 +7843,6 @@ ripcity-qa.gleague.nba.com
 ripcity.gleague.nba.com
 rise-api.stg.inspectorio.com
 rise.stg.inspectorio.com
-rivian.com
 rma.ui.com
 rnhelpcenter.rocketnow.co.jp
 ro.superbet.games
@@ -8205,7 +8195,6 @@ tr-gw-cf.euce1.indriverapp.com
 tr-gw-scf.euce1.indriverapp.com
 tr-scf.euce1.indriverapp.com
 trade.ripio.com
-tradingboard.boursobank.com
 training.ui.com
 transact.playstation.com
 translate.badoo.com
@@ -8349,13 +8338,6 @@ was-gw-scf.sa.apse1.aws.indriverapp.com
 wasapi.watsons.com.tr
 watch-ng.nba.com
 watch.global.nba.com
-water-kracht-levering.be
-water-kracht-levering.eu
-water-link-jaarverslag.be
-waterkracht-levering.be
-waterkracht-levering.eu
-waterlink.be
-waterstoringen.be
 wd1-cf.euce1.indriverapp.com
 wd1-gw-cf.euce1.indriverapp.com
 weather.opera-api.com
@@ -8478,7 +8460,6 @@ www.bmw-motorrad.de
 www.bmw.de
 www.bolsasymercados.es
 www.bookingholdings.com
-www.boursobank.com
 www.bumble.com
 www.cadelam.be 
 www.cadelux.lu/en 
@@ -8777,6 +8758,8 @@ www.visasoutheasteurope.com
 www.vivre-avec-la-chaleur.fr
 www.vladcazino.ro
 www.vodafone.om
+www.volkskrant.nl
+www.volkskrant.nl/abonnementen
 www.watsons.co.id
 www.watsons.co.th
 www.watsons.com.hk
