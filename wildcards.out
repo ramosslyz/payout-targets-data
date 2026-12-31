@@ -814,8 +814,6 @@
 *.springtools.de
 *.srvcs.tumblr.com
 *.stadtwien.onmicrosoft.com
-*.stag.tomorrowland.com
-*.stag.weareone.world
 *.staging-airtableblocks.com
 *.staging.airtable.com
 *.staging.cloud.8x8.com
@@ -862,7 +860,6 @@
 *.tinderops.net
 *.tinderwebstaging.com
 *.tktnew.com
-*.tomorrowland.com
 *.toolsforhumanity.com
 *.tospotify.com
 *.trac.wordpress.org, *.svn.wordpress.org, *.git.wordpress.org
@@ -948,7 +945,6 @@
 *.watsons.vn
 *.wavecell.com
 *.wealthsimple.com
-*.weareone.world
 *.wellsfargo.com
 *.wellsfargoadvisors.com
 *.welt.de
