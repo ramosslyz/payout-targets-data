@@ -3736,6 +3736,8 @@ secure-dfadmin.deriv.com
 smarttrader.deriv.com
 547702041
 com.tinder
+dashboard.algolia.com
+www.algolia.com
 1142114207
 1257641454
 1343620481

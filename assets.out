@@ -59,6 +59,8 @@
 *.akhwien.at
 *.aleenote.cn
 *.aleenote.com
+*.algolia.net
+*.algolianet.com
 *.amazon.ae
 *.amazon.ca
 *.amazon.cl
@@ -3417,6 +3419,7 @@ d-you Wallet iOS Test
 dash.ai
 dash.cloudflare.com
 dash.dropbox.com
+dashboard.algolia.com
 dashboard.doppler.com
 dashboard.mergify.com
 dashboard.plaid.com
@@ -8369,6 +8372,7 @@ www.ad.nl
 www.ad.nl/abonnementen
 www.agentprocessing.com
 www.airbnb.com
+www.algolia.com
 www.am.monespacesante.fr
 www.amazon.*
 www.analvids.com
