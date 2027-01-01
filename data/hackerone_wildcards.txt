@@ -204,7 +204,6 @@ analytics-*.8x8.com
 *.packet8.net
 *.chalet.8x8.com/ws/v1
 qm-*.8x8.com
-vcc-*.8x8.com
 *.pipopay.com
 *.soundon.global
 *.tiktok.com
