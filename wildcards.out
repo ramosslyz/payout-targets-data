@@ -219,6 +219,7 @@
 *.dailyadvent.com
 *.dancecentral.com
 *.das.eu
+*.data.api.platform.here.com
 *.dbt.com
 *.dbtlabs.com
 *.dcfgateway.marriott.com
@@ -381,6 +382,8 @@
 *.happening.dev
 *.harmonixmusic.com
 *.harmonyremote.com
+*.here.com
+*.hereapi.com
 *.hey.bild.de
 *.hey.com
 *.hicloudcam.com
@@ -519,6 +522,7 @@
 *.mercadopago.com.mx
 *.mercadopago.com.pe
 *.mercadopago.com.uy
+*.metrics.platform.here.com
 *.metronome.com
 *.mevo.com
 *.mgs.marriott.com
@@ -632,7 +636,6 @@
 *.paddypower.com
 *.paddypower.it
 *.parknshop.com
-*.parool.nl
 *.paydiant.com
 *.paylution.com
 *.payoneer.com
@@ -651,6 +654,7 @@
 *.pipopay.com
 *.plannthat.com
 *.platacard.mx
+*.platform.here.com
 *.platformservices.io
 *.playstation.com
 *.playstation.net
@@ -721,6 +725,7 @@
 *.rocketleague.com
 *.rockstargames.com
 *.romwe.com
+*.router.hereapi.com
 *.rtbscale.com
 *.runnr.in
 *.s-cloud.net
@@ -738,6 +743,7 @@
 *.sc-auth.net (all subdomains, authentication services)
 *.sc-core.net
 *.sc-corp.net
+*.scbe.api.here.com
 *.scopely.com
 *.scopely.io
 *.sec-tunnel.com
@@ -813,6 +819,7 @@
 *.stripchat.com
 *.stripe.com
 *.stylebook.de
+*.subp-router.hereapi.com
 *.super.xyz
 *.superbet.com
 *.superbet.gr

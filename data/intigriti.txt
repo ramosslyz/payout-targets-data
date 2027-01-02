@@ -101,10 +101,23 @@ https://community.exoscale.com/
 https://over.fluvius.be
 www.fluvius.be   
 www-a.fluvius.be  
-myaccount.parool.nl
-shop.parool.nl
-www.parool.nl
-www.parool.nl/abonnementen
+HERE WeGo iOS
+HERE WeGo Android
+registry.service.api.platform.here.com
+search.hereapi.com
+transit.hereapi.com
+vector.hereapi.com
+mobilitygraph.hereapi.com
+account.api.here.com
+account.here.com
+listing.here.com
+mapcreator.here.com
+xyz.api.here.com
+api.naksha.here.com
+interactive.data.api.platform.here.com
+Leaked/Compromised Employee Credentials
+Leaked Service Credentials
+All other related services owned by HERE
 https://www.kuleuven.be/sapredir/huisvesting
 www.iciparisxl.nl
 www.iciparisxl.be

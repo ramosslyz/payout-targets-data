@@ -41,7 +41,14 @@
 sos-*.exo.io
 sks-*.exo.io
 *.internal.exoscale.ch
-*.parool.nl
+*.data.api.platform.here.com
+*.metrics.platform.here.com
+*.platform.here.com
+*.router.hereapi.com
+*.subp-router.hereapi.com
+*.hereapi.com
+*.scbe.api.here.com
+*.here.com
 *.iciparisxl.lu
 *.iciparisxl.nl
 *.iciparisxl.be
